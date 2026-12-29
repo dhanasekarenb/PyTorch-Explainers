@@ -1,0 +1,271 @@
+.tc-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+.tc-field select {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+}
+.tc-letter button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+}
+.tc-letter button:hover,
+.tc-letter button[data-open] {
+  outline: 1.5px solid var(--ink);
+}
+.tc-letter button[data-on] {
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 750;
+}
+.tc-share button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid var(--control);
+  background: none;
+  cursor: pointer;
+}
+.tc-share button:hover,
+.tc-share button[data-over],
+.tc-share button[data-open] {
+  outline: 1.5px solid var(--ink);
+}
+.tc-share i {
+  position: absolute;
+  inset: 1px 0;
+  background: var(--share);
+  transform-origin: 0 0;
+}
+.tc-share span {
+  position: relative;
+  margin-left: auto;
+  padding: 0 4px;
+  border-radius: 3px;
+  background: var(--board);
+  color: var(--ink);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.tc-flow {
+  fill: var(--share);
+  opacity: 0.55;
+  transition: opacity 320ms ease-out;
+}
+.tc-flow[data-off] {
+  opacity: 0.07;
+}
+.tc-time {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  outline: 1px solid var(--line);
+  cursor: pointer;
+}
+.tc-time:hover,
+.tc-time[data-active] {
+  outline: 2px solid var(--ink);
+}
+.tc-time:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.tc-time .snd-picture {
+  pointer-events: none;
+}
+.tc-later {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--board);
+  opacity: 0.72;
+}
+.tc-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--soft);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.tc-heading b {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+}
+.tc-side {
+  display: flex;
+  justify-content: flex-end;
+  color: var(--soft);
+  font-size: 12px;
+}
+.tc-now {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+  opacity: 0.6;
+}
+.tc-say {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+.tc-say label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.tc-say input {
+  flex: 1;
+  accent-color: var(--ink);
+}
+.tc-verdict {
+  min-height: 3.9em;
+}
+.tc-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.tc-keys .xp-key {
+  font-size: 12px;
+}
+.tc-card-text {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+.tc-card-note {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+.tc-row {
+  width: 100%;
+  margin-bottom: 8px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.tc-row td {
+  border: 1px solid var(--line);
+  padding: 4px 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  text-align: center;
+}
+.tc-under {
+  display: flex;
+  margin: 2px 0 6px;
+}
+.tc-under span {
+  flex: 1;
+  color: var(--soft);
+  font-size: 12px;
+  text-align: center;
+}
+.tc-under span[data-on] {
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 700;
+}
+.tc-tabs {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0 4px;
+}
+.tc-tabs button {
+  flex: 1;
+  min-height: 28px;
+  padding: 2px 6px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
+  background: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+.tc-tabs button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--panel);
+}
+.tc-coins {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+.tc-coins figure {
+  margin: 0;
+  text-align: center;
+}
+.tc-coins figure > span {
+  position: relative;
+  display: block;
+  width: 140px;
+  height: 140px;
+}
+.tc-coins figcaption {
+  margin-top: 4px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.tc-ends {
+  display: flex;
+  justify-content: space-between;
+  color: var(--soft);
+  font-size: 11px;
+}
+.tc-play {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 8px;
+}
+.tc-table {
+  overflow-x: auto;
+}
+.tc-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9688rem;
+}
+.tc-table th,
+.tc-table td {
+  padding: 0.45rem 0.9rem 0.45rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+.tc-table td:last-child,
+.tc-table th:last-child {
+  padding-right: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.tc-table tbody tr:last-child > * {
+  font-weight: 700;
+}

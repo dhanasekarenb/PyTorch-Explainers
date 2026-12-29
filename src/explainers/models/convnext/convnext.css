@@ -1,0 +1,317 @@
+.cx-photos .xp-choice button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: none;
+  line-height: 0;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.cx-photos .xp-choice button:hover,
+.cx-photos .xp-choice button[aria-checked='true'] {
+  opacity: 1;
+}
+.cx-photos .xp-choice button[aria-checked='true'] {
+  border-color: var(--ink);
+}
+.cx-photos canvas {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+}
+.cx-cut {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+}
+.cx-cut .xp-btn {
+  white-space: nowrap;
+}
+.cx-hop {
+  fill: none;
+  stroke: var(--wire-on);
+  stroke-width: 1.4;
+  transition: opacity 320ms ease-out;
+}
+.cx-hop[data-on] {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+}
+.cx-hop[data-dim] {
+  opacity: 0.13;
+}
+.cx-hop[data-gone] {
+  stroke-dasharray: 3 5;
+}
+.cx-scale {
+  display: flex;
+  justify-content: space-between;
+  color: var(--soft);
+  font-size: 11px;
+}
+.cx-avg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: 1px solid var(--control);
+}
+.cx-out {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.15;
+  text-align: left;
+  cursor: pointer;
+}
+.cx-out:hover,
+.cx-out[data-on] {
+  color: var(--ink);
+  font-weight: 700;
+}
+.cx-out i {
+  display: block;
+  height: 7px;
+  min-width: 1px;
+  background: currentColor;
+  transform-origin: left;
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.cx-now {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+/* Cards */
+.cx-tabs {
+  margin-bottom: 12px;
+}
+.cx-tabs .xp-choice button,
+.cx-off .xp-choice button {
+  min-height: 30px;
+  padding: 2px 11px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.cx-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.cx-shown {
+  display: grid;
+  justify-items: center;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.35;
+}
+.cx-shown > .nx-neuron {
+  margin-bottom: 5px;
+}
+.cx-shown b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.cx-op {
+  margin-bottom: 36px;
+  font-size: 22px;
+  font-weight: 700;
+}
+.cx-eq {
+  margin-top: 8px;
+  font: 500 13px/1.7 var(--mono);
+  text-align: center;
+}
+.cx-eq b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.cx-mix {
+  display: block;
+  cursor: crosshair;
+}
+.cx-mix path {
+  stroke-linejoin: round;
+}
+.cx-verdict {
+  min-height: 42px;
+  margin: 12px 0 8px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.cx-small {
+  color: var(--soft);
+  font-size: 12px;
+}
+.cx-why {
+  width: 100%;
+  border-collapse: collapse;
+  font: 500 12.5px/1.2 var(--mono);
+}
+.cx-why th {
+  padding-bottom: 5px;
+  color: var(--soft);
+  font: 500 12px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+  text-align: right;
+}
+.cx-why td {
+  padding: 2px 0;
+  text-align: right;
+}
+.cx-why th:first-child,
+.cx-why td:first-child {
+  text-align: left;
+}
+.cx-why tr[data-now] td {
+  background: var(--sunk);
+}
+.cx-why tr[data-sum] td {
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+.cx-mini {
+  position: relative;
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+}
+/* Article. It is a grid, where nothing can float: the photo and the text beside it get a flow of their own. */
+.cx-intro {
+  display: flow-root;
+}
+.cx-photo-big {
+  float: right;
+  width: 9rem;
+  margin: 0 0 1rem 1.5rem;
+}
+.cx-photo-big canvas {
+  width: 100%;
+  border-radius: 8px;
+}
+.cx-scroll {
+  overflow-x: auto;
+}
+.cx-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.cx-table th,
+.cx-table td {
+  padding: 0.55rem 0.75rem 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+/* ConvNeXt only */
+.cx-brace {
+  border: 1.5px solid var(--control);
+  border-bottom: 0;
+}
+.cx-number button {
+  padding: 2px 5px;
+}
+.cx-clip {
+  overflow: hidden;
+}
+.cx-colors {
+  display: grid;
+  grid-template-columns: 60px 136px 8px 160px 50px 1fr;
+  gap: 10px 7px;
+  align-items: center;
+}
+.cx-colors > div:not(.cx-shown) {
+  display: contents;
+}
+.cx-colors > .cx-shown {
+  grid-area: 1 / 6 / 4 / 7;
+}
+.cx-colors .cx-eq {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.cx-numbers {
+  display: grid;
+}
+.cx-numbers i {
+  font: 500 11px/19px var(--mono);
+  text-align: center;
+}
+.cx-op--scale {
+  white-space: nowrap;
+  font: 500 13px/1.4 var(--mono);
+  text-align: center;
+}
+.cx-flows {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.cx-flows section {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.cx-flows section[data-own] {
+  border: 2px solid var(--ink);
+  padding: 7px 9px;
+}
+.cx-flows h3 {
+  font-size: 14px;
+}
+.cx-flows p {
+  color: var(--soft);
+  font-size: 12px;
+}
+.cx-flows ol {
+  display: grid;
+  gap: 4px;
+  margin: 7px 0;
+  padding: 0;
+  list-style: none;
+}
+.cx-flows li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 6px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.35;
+}
+.cx-flows li b {
+  font-weight: 600;
+}
+.cx-flows li small {
+  width: 100%;
+  font-size: 11.5px;
+}
+.cx-flows li[data-role] {
+  border-color: var(--control);
+  background: var(--sunk);
+}
+.cx-flows li[data-role='places'],
+.cx-flows li[data-role='both'] {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+/* On a phone the title and the close button stay on the screen. */
+@media (max-width: 760px) {
+  .nx:has(.cx-photos) .nx-card-head {
+    max-width: calc((100vw - 24px) / 0.62 - 32px);
+  }
+}

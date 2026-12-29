@@ -1,0 +1,227 @@
+.cl-shot {
+  position: relative;
+  display: block;
+  flex: none;
+  overflow: hidden;
+}
+.cl-shot canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.cl-shot > i {
+  position: absolute;
+  width: 14.4%;
+  height: 14.4%;
+  background: #0d1117;
+}
+.cl-photo {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.cl-photo:hover,
+.cl-word:hover,
+.cl-cell:hover {
+  outline: 2px solid var(--ink);
+}
+.cl-lines {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #fff8 1px, transparent 1px) 0 0 / 14.2857% 100%, linear-gradient(#fff8 1px, transparent 1px) 0 0 / 100% 14.2857%;
+}
+.cl-word {
+  display: block;
+  width: 100%;
+  height: 18px;
+  padding: 0 7px;
+  border: 1px solid var(--control);
+  border-radius: 5px;
+  background: var(--panel);
+  color: var(--ink);
+  font: 500 12px/16px var(--mono);
+  text-align: right;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.cl-word[data-end] {
+  border-style: dashed;
+}
+.cl-row {
+  overflow: hidden;
+  padding: 0 8px 0 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 500 13px/32px 'Atkinson Hyperlegible Next Variable', sans-serif;
+  text-align: right;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.cl-row:hover {
+  text-decoration: underline;
+}
+.cl-row[aria-pressed='true'] {
+  font-weight: 700;
+}
+.cl-cell {
+  display: block;
+  width: 48px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  font: 500 12.5px/32px var(--mono);
+  text-align: center;
+  cursor: pointer;
+}
+.cl-cell[aria-pressed='true'] {
+  outline: 3px solid var(--focus);
+}
+.cl-head {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.cl-head[aria-pressed='true'] {
+  outline: 3px solid var(--focus);
+}
+.cl-fan path {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 2;
+}
+.cl-fan [data-kind='photo'],
+.cl-fan [data-kind='text'] {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+.cl-fan [data-kind='text'] {
+  stroke: var(--share);
+}
+.cl-fan [data-kind='other'] {
+  stroke: var(--control);
+  opacity: 0.55;
+}
+.cl-fan [data-kind='arc'] {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.cl-fan text,
+.cl-dots text {
+  fill: var(--ink);
+  font: 500 12px/1 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.cl-says {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.cl-says b {
+  font-family: var(--mono);
+}
+.cl-says p {
+  margin: 0;
+}
+.cl-plain {
+  font-family: 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.cl-share {
+  display: inline-block;
+  min-width: 66px;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.cl-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-bottom: 10px;
+}
+.cl-look {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+.cl-gap {
+  margin-top: 10px;
+}
+.cl-strip {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+.cl-scale {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.cl-scale label {
+  flex: 1;
+}
+.cl-scale input {
+  display: block;
+  width: 100%;
+  accent-color: var(--focus);
+}
+.cl-scale output {
+  font-family: var(--mono);
+  font-weight: 700;
+}
+.cl-learn {
+  margin: 10px auto;
+  border-spacing: 3px;
+}
+.cl-learn td {
+  width: 56px;
+  height: 34px;
+  border-radius: 4px;
+  font: 500 13px/1 var(--mono);
+  text-align: center;
+}
+.cl-learn td[data-own] {
+  outline: 2px solid var(--ink);
+}
+.cl-letters {
+  display: grid;
+  margin-bottom: 10px;
+  color: var(--soft);
+  font-size: 12.5px;
+}
+.cl-orders {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.cl-orders p {
+  margin: 4px 0;
+}
+.cl-dots path {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 2;
+}
+.cl-dots path[data-kind='normal'] {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+.cl-dots path[data-kind='other'] {
+  stroke: var(--neg);
+  stroke-width: 3;
+}
+.cl-dots circle {
+  fill: var(--pos);
+  opacity: 0.55;
+}
+.cl-dots circle[data-now] {
+  stroke: var(--ink);
+  stroke-width: 2;
+  opacity: 1;
+}

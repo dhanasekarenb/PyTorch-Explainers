@@ -1,0 +1,138 @@
+.kr-joint {
+  pointer-events: all;
+  cursor: pointer;
+}
+.kr-name {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  width: 100%;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: inherit;
+  font-size: 11.5px;
+  line-height: 22px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.kr-name[data-low] {
+  color: var(--soft);
+}
+.kr-name:hover,
+.kr-name[aria-pressed='true'] {
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 700;
+}
+.kr-choose {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+.kr-choose select {
+  min-height: 32px;
+  padding: 0 8px;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+}
+.kr-way {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+  font-family: var(--mono);
+  font-size: 13px;
+  text-align: left;
+}
+.kr-way :is(th, td) {
+  padding: 3px 6px;
+  font-weight: 400;
+}
+.kr-way thead th {
+  color: var(--soft);
+  font-family: inherit;
+  font-size: 12px;
+}
+.kr-way b {
+  padding: 0 5px;
+  border-radius: 3px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.kr-bars {
+  display: grid;
+  flex: 1;
+  gap: 1px;
+}
+.kr-bars button {
+  display: grid;
+  grid-template-columns: 92px 1fr 36px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 5px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ink);
+  font-size: 12.5px;
+  line-height: 20px;
+  text-align: left;
+  cursor: pointer;
+}
+.kr-bars button > :last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.kr-bars button[data-low] {
+  color: var(--soft);
+}
+.kr-bars button:hover,
+.kr-bars button[aria-pressed='true'] {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.kr-bar {
+  position: relative;
+  height: 9px;
+}
+.kr-bar i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--pos);
+}
+.kr-bar i[data-minus] {
+  background: var(--neg);
+}
+.kr-bar u {
+  position: absolute;
+  top: -5px;
+  bottom: -5px;
+  border-left: 1.5px dashed currentColor;
+}
+.kr-run {
+  flex: 1;
+}
+.kr-run table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+.kr-run :is(th, td) {
+  padding: 4px 4px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 400;
+}
+.kr-top {
+  z-index: 3;
+  pointer-events: none;
+}

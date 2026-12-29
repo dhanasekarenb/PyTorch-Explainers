@@ -1,0 +1,24 @@
+/* Shared by RetinaNet and FCOS. */
+.pyr-size {
+  text-align: center;
+}
+.pyr-size b {
+  display: inline;
+  margin-right: 3px;
+}
+.pyr-pic {
+  overflow: hidden;
+  cursor: crosshair;
+}
+.pyr-add {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.pyr-add > span {
+  padding-bottom: 20px;
+  font: 600 18px/1 var(--mono);
+}
+.sd-shown[data-off] .pyr-pic {
+  opacity: 0.2;
+}

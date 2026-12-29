@@ -1,0 +1,1 @@
+{"arrays":{"share":{"lo":0.0,"hi":1.0,"offset":0,"shape":[30,9,16,16],"type":"u16"},"n1":{"offset":138240,"shape":[30,16,16],"type":"f32"},"n2":{"offset":168960,"shape":[30,16,16],"type":"f32"},"inner":{"offset":199680,"shape":[30,16,6],"type":"f32"}},"meta":{}}

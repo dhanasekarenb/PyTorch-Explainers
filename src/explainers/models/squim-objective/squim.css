@@ -1,0 +1,323 @@
+.sqo-pic {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  outline: 1px solid var(--line);
+  cursor: pointer;
+}
+.sqo-pic:hover,
+.sqo-pic[data-active] {
+  outline: 2px solid var(--ink);
+}
+.sqo-pic:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.sqo-pic .snd-picture {
+  pointer-events: none;
+}
+.sqo-tabs {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0 4px;
+}
+.sqo-tabs button {
+  flex: 1;
+  min-height: 28px;
+  padding: 2px 6px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
+  background: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+.sqo-tabs button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--panel);
+}
+.sqo-article-table {
+  overflow-x: auto;
+}
+.sqo-article-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9688rem;
+}
+.sqo-article-table th,
+.sqo-article-table td {
+  padding: 0.45rem 0.9rem 0.45rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+.sqo-article-table td:last-child,
+.sqo-article-table th:last-child {
+  padding-right: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.sqo-article-table tbody tr:last-child > * {
+  font-weight: 700;
+}
+.sqo-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.sqo-keys .xp-key {
+  font-size: 12px;
+}
+.sqo-card-text {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+.sqo-card-note {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+.sqo-under,
+.sqo-play {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sqo-play {
+  margin-top: 8px;
+}
+.sqo-say {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.sqo-say input {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.sqo-compare {
+  width: 100%;
+  border-collapse: collapse;
+}
+.sqo-compare th,
+.sqo-compare td {
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  font-weight: 400;
+}
+.sqo-compare tbody th {
+  padding-left: 0;
+  text-align: left;
+}
+.sqo-compare td {
+  font-family: var(--mono);
+}
+.sqo-compare td[data-on] {
+  font-weight: 700;
+}
+.sqo-compare thead th {
+  color: var(--soft);
+  font-size: 12px;
+}
+.sqo-into {
+  fill: none;
+  stroke: var(--control);
+  stroke-width: 1.5;
+  opacity: 0.7;
+  transition: opacity 320ms ease-out;
+}
+.sqo-into[data-state='on'] {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  opacity: 1;
+}
+.sqo-into[data-state='off'] {
+  opacity: 0.1;
+}
+.sqo-chip {
+  min-height: 24px;
+  padding: 2px 8px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 12px;
+  cursor: pointer;
+}
+.sqo-chip:hover,
+.sqo-chip[data-active] {
+  outline: 2px solid var(--ink);
+}
+.sqo-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+.sqo-in b,
+.sqo-in small {
+  display: block;
+  line-height: 1.3;
+}
+.sqo-in small {
+  color: var(--soft);
+  font-size: 11px;
+}
+.sqo-pieces {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--soft);
+  font-size: 11px;
+}
+.sqo-chip {
+  flex: none;
+}
+.sqo-score {
+  display: grid;
+  align-content: space-between;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.sqo-score:hover,
+.sqo-score[data-active],
+.sqo-chart:hover,
+.sqo-chart[data-active] {
+  outline: 2px solid var(--ink);
+}
+.sqo-score > span:first-child {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.sqo-score b {
+  font-size: 14px;
+}
+.sqo-score strong {
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+.sqo-score small {
+  color: var(--soft);
+  font-size: 11px;
+}
+.sqo-gauge {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  color: var(--soft);
+  font-size: 11px;
+}
+.sqo-gauge > span {
+  position: relative;
+  width: 100%;
+  height: 10px;
+  background: var(--sunk);
+}
+.sqo-gauge i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--share);
+}
+.sqo-gauge u {
+  position: absolute;
+  top: -4px;
+  width: 3px;
+  height: 18px;
+  margin-left: -1px;
+  background: var(--ink);
+  outline: 1px solid var(--panel);
+}
+.sqo-gauge em {
+  font-style: normal;
+}
+.sqo-chart {
+  display: grid;
+  gap: 2px;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink);
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+.sqo-levels path {
+  stroke: var(--line);
+}
+.sqo-levels rect {
+  fill: var(--mark);
+  opacity: 0.45;
+}
+.sqo-levels polyline {
+  fill: none;
+  stroke: var(--share);
+  stroke-width: 2;
+}
+.sqo-levels .sqo-true {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+.sqo-levels circle {
+  fill: var(--share);
+}
+.sqo-levels text {
+  fill: var(--soft);
+  font-size: 11px;
+}
+.sqo-compare thead th {
+  color: var(--soft);
+  font-size: 12px;
+}
+.sqo-compare tr[data-on] > * {
+  color: var(--ink);
+  font-weight: 700;
+}
+.sqo-table {
+  display: flex;
+  gap: 14px;
+}
+.sqo-table > div:first-child {
+  position: relative;
+  flex: none;
+}
+.sqo-table i {
+  position: absolute;
+  outline: 2px solid var(--mark);
+  box-shadow: 0 0 0 3px var(--ink);
+}
+.sqo-cut rect {
+  fill: var(--sunk);
+}
+.sqo-cut text {
+  fill: var(--soft);
+  font-size: 11px;
+}
+.sqo-cut g[data-on] rect {
+  fill: var(--mark);
+}
+.sqo-cut g[data-on] text {
+  fill: var(--mark-ink);
+}
+.sqo-cut path {
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.sqo-pix canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}

@@ -1,0 +1,576 @@
+.ef-photos .xp-choice button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: none;
+  line-height: 0;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.ef-photos .xp-choice button:hover,
+.ef-photos .xp-choice button[aria-checked='true'] {
+  opacity: 1;
+}
+.ef-photos .xp-choice button[aria-checked='true'] {
+  border-color: var(--ink);
+}
+.ef-photos canvas {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+}
+.ef-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+}
+.ef-status .xp-btn {
+  white-space: nowrap;
+}
+
+/* Board. The stage box hides what sticks out but can still be scrolled when a part gets the focus. Clipping cannot. */
+.nx:has(.ef-photos) .nx-stage-size {
+  overflow: clip;
+}
+.ef-skip {
+  fill: none;
+  stroke: var(--wire-on);
+  stroke-width: 1.6;
+  transition: opacity 320ms ease-out;
+}
+.ef-skip[data-faint] {
+  opacity: 0.12;
+}
+.ef-thin {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.ef-thin:hover {
+  outline: 2px solid var(--ink);
+}
+.ef-thin:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.ef-bar-dial {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--sunk);
+  transition: opacity 320ms ease-out;
+}
+.ef-bar-dial i {
+  position: absolute;
+  inset: 0;
+  background: var(--share);
+  transform-origin: bottom;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ef-thin-map {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--panel);
+  transition: opacity 320ms ease-out;
+}
+.ef-bar-dial[data-faint],
+.ef-thin-map[data-faint] {
+  opacity: 0.13;
+}
+.ef-count {
+  color: var(--soft);
+  font-size: 12px;
+  text-align: center;
+}
+.ef-stage button {
+  width: 100%;
+  padding: 2px 0;
+  white-space: nowrap;
+}
+.ef-stage button[data-open] {
+  border-color: var(--ink);
+}
+.ef-stage button[data-open] b {
+  font-weight: 750;
+}
+.ef-title {
+  color: var(--soft);
+  font-size: 13px;
+  text-align: center;
+  white-space: nowrap;
+}
+.ef-title b {
+  color: var(--ink);
+}
+.ef-dial {
+  display: block;
+}
+.ef-dial-track {
+  fill: var(--panel);
+  stroke: color-mix(in srgb, var(--share) 18%, var(--sunk));
+  stroke-width: 4;
+}
+.ef-dial-fill {
+  fill: none;
+  stroke: var(--share);
+  stroke-width: 4;
+  transition: stroke-dasharray 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ef-dial text {
+  fill: var(--ink);
+  font: 600 10.5px var(--mono);
+  letter-spacing: -0.07em;
+}
+.ef-dial-button {
+  display: block;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+.ef-dial-button:hover,
+.ef-dial-button[data-active] {
+  box-shadow: 0 0 0 2px var(--ink);
+}
+.ef-plus {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--panel);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+}
+.ef-scale {
+  display: flex;
+  justify-content: space-between;
+  color: var(--soft);
+  font-size: 11px;
+}
+.ef-out {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.1;
+  text-align: left;
+  cursor: pointer;
+}
+.ef-out:hover,
+.ef-out[data-on] {
+  color: var(--ink);
+  font-weight: 700;
+}
+.ef-out i {
+  display: block;
+  height: 7px;
+  min-width: 1px;
+  background: currentColor;
+  transform-origin: left;
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ef-now {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+.ef-sizes {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+.ef-sizes button {
+  display: grid;
+  gap: 5px;
+  padding: 6px 8px 4px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--soft);
+  font-size: 12px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ef-sizes button:hover,
+.ef-sizes button[data-on] {
+  background: var(--sunk);
+}
+.ef-sizes b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.ef-outline {
+  display: block;
+  fill: color-mix(in srgb, var(--ink) 62%, var(--panel));
+}
+.ef-outline-photo {
+  fill: none;
+  stroke: var(--control);
+}
+.ef-outline-over rect {
+  fill: none;
+  stroke: var(--mark);
+  stroke-width: 2.5;
+}
+
+/* Cards */
+.ef-tabs {
+  margin-bottom: 10px;
+}
+.ef-tabs .xp-choice button,
+.ef-hold .xp-choice button {
+  min-height: 30px;
+  padding: 2px 11px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.ef-hold {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+.ef-hold .xp-label {
+  font-size: 13px;
+}
+.ef-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ef-under {
+  justify-content: center;
+  gap: 36px;
+  margin-top: 6px;
+}
+.ef-shown {
+  display: grid;
+  justify-items: center;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.35;
+}
+.ef-shown > .nx-neuron {
+  margin-bottom: 5px;
+}
+.ef-shown b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.ef-pic {
+  overflow: hidden;
+}
+.ef-eq {
+  margin-top: 6px;
+  font: 500 13px/1.65 var(--mono);
+  text-align: center;
+}
+.ef-eq > span {
+  color: var(--soft);
+  font: 400 12px/1.4 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.ef-eq b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.ef-op {
+  font-size: 20px;
+  font-weight: 700;
+}
+.ef-op--dial {
+  color: var(--share);
+  font: 600 14px var(--mono);
+  white-space: nowrap;
+}
+.ef-curve text,
+.ef-chart text,
+.ef-runs text {
+  fill: var(--soft);
+  font-size: 11.5px;
+}
+.ef-curve {
+  display: block;
+  margin: 4px auto 0;
+}
+.ef-cells {
+  display: grid;
+  gap: 3px;
+}
+.ef-cells span {
+  display: grid;
+  font: 500 11px/15px var(--mono);
+  text-align: center;
+}
+.ef-cells i,
+.ef-table-sum i {
+  font-style: normal;
+}
+.ef-conv {
+  display: grid;
+  grid-template-columns: 372px 1fr;
+  gap: 20px;
+}
+.ef-colors {
+  display: grid;
+  gap: 10px;
+}
+.ef-colors > div {
+  display: grid;
+  grid-template-columns: 90px 140px 1fr;
+  align-items: center;
+  gap: 14px;
+}
+.ef-colors code {
+  font: 500 14px var(--mono);
+}
+.ef-side {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+}
+.ef-one {
+  display: grid;
+  grid-template-columns: 1fr 250px;
+  gap: 18px;
+}
+.ef-table-sum {
+  width: 100%;
+  align-self: start;
+  border-collapse: collapse;
+  font: 500 12.5px/1.2 var(--mono);
+}
+.ef-table-sum th {
+  padding-bottom: 5px;
+  color: var(--soft);
+  font: 500 12px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+  text-align: right;
+}
+.ef-table-sum td {
+  padding: 2px 0 2px 8px;
+  text-align: right;
+}
+.ef-table-sum th:first-child,
+.ef-table-sum td:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+.ef-table-sum tbody tr {
+  transition: opacity 200ms ease-out;
+}
+.ef-table-sum tr[data-now] td {
+  background: var(--sunk);
+}
+.ef-table-sum tr[data-sum] td {
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+.ef-table-sum td i {
+  display: inline-block;
+  min-width: 58px;
+  padding: 3px 4px;
+}
+.ef-bar-cell {
+  position: relative;
+  width: 84px;
+}
+.ef-bar {
+  position: absolute;
+  top: 25%;
+  height: 50%;
+  min-width: 1px;
+}
+.ef-mini {
+  position: relative;
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.ef-how {
+  display: grid;
+  grid-template-columns: 140px 258px 1fr;
+  gap: 12px;
+}
+.ef-how section {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  transition: opacity 240ms ease-out;
+}
+.ef-how section:nth-child(4) {
+  grid-column: 1 / 3;
+}
+.ef-how section:nth-child(4) {
+  justify-self: center;
+}
+.ef-how section[data-off] {
+  opacity: 0.25;
+}
+.ef-how h3 {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+}
+.ef-hidden {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  width: 256px;
+}
+.ef-hidden button {
+  width: 19px;
+  height: 19px;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+}
+.ef-hidden button:hover,
+.ef-hidden button[aria-pressed='true'] {
+  outline: 2px solid var(--ink);
+}
+.ef-photo-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 2px;
+  font: 500 12.5px/1.2 var(--mono);
+  text-align: center;
+}
+.ef-photo-table th {
+  color: var(--soft);
+  font: 500 13px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.ef-photo-table tbody th {
+  text-align: left;
+  white-space: nowrap;
+}
+.ef-photo-table canvas {
+  border-radius: 3px;
+  vertical-align: middle;
+}
+.ef-photo-table td {
+  height: 28px;
+}
+.ef-photo-table th[data-now],
+.ef-photo-table tr[data-now] th {
+  color: var(--ink);
+  font-weight: 800;
+}
+.ef-photo-table td[data-now] {
+  box-shadow: 0 0 0 2px var(--mark);
+}
+.ef-verdict {
+  min-height: 42px;
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.ef-photo-table + .ef-verdict {
+  min-height: 0;
+}
+.ef-sorted {
+  display: block;
+  margin: 8px auto 0;
+}
+.ef-runs {
+  display: block;
+  margin-top: 4px;
+}
+.ef-seven {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+.ef-seven span {
+  display: grid;
+  place-items: center;
+  height: 32px;
+  font: 500 12px/1 var(--mono);
+}
+.ef-drawing {
+  display: grid;
+  align-items: end;
+  height: 150px;
+}
+.ef-facts {
+  display: grid;
+  grid-template-columns: 1fr 230px;
+  align-items: center;
+  gap: 36px;
+  margin-top: 12px;
+}
+.ef-facts .ef-table-sum td {
+  padding: 4px 0;
+}
+.ef-facts .ef-table-sum td:first-child {
+  font: 400 13px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+
+/* Article. It is a grid, where nothing can float: the photo and the text beside it get a flow of their own. */
+.ef-intro {
+  display: flow-root;
+}
+.ef-intro > p + p {
+  margin-top: 1rem;
+}
+.ef-photo-big {
+  float: right;
+  width: 9rem;
+  margin: 0 0 1rem 1.5rem;
+}
+.ef-photo-big canvas {
+  width: 100%;
+  border-radius: 8px;
+}
+.ef-table td {
+  white-space: nowrap;
+}
+.ef-scroll {
+  overflow-x: auto;
+}
+.ef-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ef-table th,
+.ef-table td {
+  padding: 0.55rem 0.75rem 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+[data-reduced-motion] .ef-bar-dial i,
+[data-reduced-motion] .ef-dial-fill {
+  transition: none;
+}
+/* On a phone the board is drawn at 0.62 and a card is wider than the screen: keep its title and buttons on the screen. */
+@media (max-width: 760px) {
+  .nx:has(.ef-photos) .nx-card-head {
+    max-width: calc((100vw - 40px) / 0.62);
+  }
+}
+/* The stage takes a click on any svg as a click on empty space. Drawings in buttons and cards must not count as that. */
+.nx:has(.ef-photos) :is([data-nav], .nx-card) svg {
+  pointer-events: none;
+}

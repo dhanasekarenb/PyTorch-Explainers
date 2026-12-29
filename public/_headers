@@ -1,0 +1,9 @@
+# Response headers on Cloudflare Pages.
+# No other site may put these pages in a frame, plugins are off, and file types are never guessed.
+# The site needs no camera, microphone or location, so it gives up the right to ask for them.
+/*
+  Content-Security-Policy: frame-ancestors 'none'; object-src 'none'; base-uri 'self'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

@@ -1,0 +1,253 @@
+.rg-lane {
+  height: 100%;
+  border: 1.5px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+}
+.rg-lane-name {
+  color: var(--soft);
+  font-size: 11.5px;
+  line-height: 13px;
+  text-align: center;
+  white-space: nowrap;
+}
+.rg-lane-name b {
+  color: var(--ink);
+}
+.rg-button {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  padding: 6px 9px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--soft);
+  font-size: 12.5px;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+.rg-button:hover,
+.rg-button[data-on] {
+  border-color: var(--ink);
+  background: var(--sunk);
+}
+.rg-button b {
+  color: var(--ink);
+}
+.rg-chart {
+  display: block;
+  overflow: visible;
+}
+.rg-chart rect {
+  fill: color-mix(in srgb, var(--ink) 24%, var(--panel));
+  transition: y 240ms cubic-bezier(0.16, 1, 0.3, 1), height 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.rg-chart rect[data-odd] {
+  fill: color-mix(in srgb, var(--ink) 38%, var(--panel));
+}
+.rg-chart rect[data-now] {
+  fill: var(--mark);
+  stroke: var(--ink);
+}
+.rg-chart path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.8;
+}
+.rg-chart circle {
+  fill: var(--panel);
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.rg-chart circle[data-now] {
+  fill: var(--ink);
+}
+.rg-chart text {
+  fill: var(--ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+.rg-members .xp-choice button {
+  padding: 2px 8px;
+}
+.rg-rule {
+  display: grid;
+  grid-template-columns: 560px 1fr;
+  gap: 24px;
+}
+.rg-key {
+  margin-top: 6px;
+  color: var(--soft);
+  font-size: 12.5px;
+}
+.rg-key i {
+  display: inline-block;
+  width: 18px;
+  margin-left: 6px;
+  border-top: 2px solid var(--ink);
+  vertical-align: middle;
+}
+.rg-key i[data-line] {
+  margin-left: 0;
+}
+.rg-key i[data-bar] {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  background: color-mix(in srgb, var(--ink) 38%, var(--panel));
+}
+.rg-steps {
+  min-height: 64px;
+  text-align: left;
+}
+.rg-numbers {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  font-size: 13.5px;
+}
+.rg-numbers label > span:first-child {
+  display: flex;
+  justify-content: space-between;
+}
+.rg-numbers b {
+  font-variant-numeric: tabular-nums;
+}
+.rg-range {
+  position: relative;
+  display: block;
+  height: 30px;
+}
+.rg-range input {
+  width: 100%;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.rg-range i {
+  position: absolute;
+  bottom: 0;
+  width: 1.5px;
+  height: 7px;
+  background: var(--soft);
+}
+.rg-range i[data-now] {
+  width: 4px;
+  height: 10px;
+  margin-left: -1px;
+  background: var(--ink);
+}
+.rg-dial {
+  display: block;
+}
+.rg-dial circle {
+  fill: var(--panel);
+  stroke: var(--line);
+  stroke-width: 4;
+}
+.rg-dial circle[data-on] {
+  fill: none;
+  stroke: var(--share);
+}
+.rg-dial text {
+  fill: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+.rg-dial-button {
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+.rg-dial-button:hover,
+.rg-dial-button[data-on] {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+.rg-dial-button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.rg-dials {
+  display: grid;
+  grid-template-columns: 116px 1fr 116px 124px;
+  align-items: center;
+  gap: 16px;
+}
+.rg-dials code {
+  color: var(--ink);
+  font: 500 12.5px/1.4 var(--mono);
+}
+.rg-sorted {
+  display: block;
+  margin-top: 12px;
+}
+.rg-sorted rect {
+  fill: var(--share);
+  opacity: 0.55;
+}
+.rg-sorted rect[data-now] {
+  fill: var(--mark);
+  stroke: var(--ink);
+  opacity: 1;
+}
+.rg-matrix {
+  display: grid;
+  gap: 4px;
+  align-items: center;
+  font-size: 12.5px;
+  text-align: center;
+}
+.rg-matrix button {
+  display: grid;
+  height: 42px;
+  place-content: center;
+  border: 1.5px solid var(--control);
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.rg-matrix button small {
+  font-size: 11px;
+  font-weight: 400;
+}
+.rg-matrix button:hover {
+  border-color: var(--ink);
+}
+.rg-matrix button[aria-pressed='true'] {
+  outline: 3px solid var(--mark);
+  border-color: var(--ink);
+}
+.rg-moved {
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 700;
+}
+[data-reduced-motion] .rg-chart rect {
+  transition: none;
+}
+.rg-members .xp-choice button[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 700;
+}
+.rg-members .xp-label {
+  min-width: 150px;
+}
+/* The board takes a click on a drawing for a click on empty space, so the button itself has to get it. */
+.rg-button svg,
+.rg-dial-button svg {
+  pointer-events: none;
+}

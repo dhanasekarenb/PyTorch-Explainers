@@ -1,0 +1,167 @@
+/* Card parts shared by the small trained picture models: U-Net, VAE and GAN. */
+.un-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 14px;
+}
+.un-shown {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+}
+.un-shown b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.un-pic {
+  position: relative;
+  overflow: hidden;
+  outline: 1px solid var(--line);
+  touch-action: pan-x pan-y;
+}
+.un-pic[role='application'] {
+  cursor: crosshair;
+}
+.un-pic:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.un-mark {
+  position: absolute;
+  min-width: 4px;
+  min-height: 4px;
+  outline: 1.5px solid #14181f;
+  box-shadow: 0 0 0 3px #ffd83d;
+  pointer-events: none;
+}
+.un-cells {
+  display: grid;
+  gap: 3px;
+}
+.un-cells span {
+  display: grid;
+  overflow: hidden;
+  border-radius: 3px;
+  font: 500 11.5px/18px var(--mono);
+  text-align: center;
+}
+.un-cells i {
+  font-style: normal;
+}
+.un-cells [data-out] i:first-child {
+  background: var(--sunk);
+  color: var(--soft);
+}
+.un-table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  font: 500 12.5px/1.2 var(--mono);
+}
+.un-table th {
+  padding-bottom: 4px;
+  color: var(--soft);
+  font: 500 12px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+  text-align: right;
+}
+.un-table td {
+  padding: 2px 0;
+  text-align: right;
+}
+.un-table th + th,
+.un-table td + td {
+  padding-left: 12px;
+}
+.un-table th:first-child,
+.un-table td:first-child {
+  text-align: left;
+}
+.un-table tr[data-sum] td {
+  padding-top: 5px;
+  border-top: 1px solid var(--line);
+}
+.un-table button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 1px 8px 1px 2px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.un-table button:hover {
+  background: var(--sunk);
+}
+.un-table button[aria-pressed='true'] {
+  border-color: var(--mark-ink);
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.un-mini {
+  position: relative;
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+}
+.un-eq {
+  margin-top: 10px;
+  font: 500 13.5px/1.7 var(--mono);
+  text-align: center;
+}
+.un-eq b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.un-thumbs .xp-choice button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: none;
+  line-height: 0;
+  overflow: hidden;
+  opacity: 0.6;
+}
+.un-thumbs .xp-choice button:hover,
+.un-thumbs .xp-choice button[aria-checked='true'] {
+  opacity: 1;
+}
+.un-thumbs .xp-choice button[aria-checked='true'] {
+  border-color: var(--ink);
+}
+.un-thumbs .xp-choice span {
+  position: relative;
+  display: block;
+  width: 38px;
+  height: 38px;
+}
+.un-scroll {
+  overflow-x: auto;
+}
+.un-read {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.un-read th,
+.un-read td {
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+/* On a phone the card is wider than the screen; its title and close button stay in reach. */
+@media (max-width: 760px) {
+  .nx-card .nx-card-head {
+    max-width: 540px;
+  }
+}

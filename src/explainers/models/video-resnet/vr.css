@@ -1,0 +1,142 @@
+/* Space and time have their own colours, away from those of the values. */
+.nx:has(.vr-board) {
+  --vr-space: #6f9a1a;
+  --vr-time: #e58a00;
+}
+[data-theme='dark'] .nx:has(.vr-board) {
+  --vr-space: #a3cf4a;
+  --vr-time: #ffb340;
+}
+.vr-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+.vr-kind::before {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--vr-space);
+  content: '';
+}
+.vr-kind--time::before {
+  background: var(--vr-time);
+}
+.vr-foot {
+  display: grid;
+  justify-items: center;
+  color: var(--soft);
+}
+.vr-foot small {
+  font-size: 11px;
+  line-height: 1.25;
+}
+.vr-frame {
+  outline: 1.5px solid var(--board);
+}
+.vr-skip {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+.vr-skip[data-faint] {
+  opacity: 0.1;
+}
+.vr-short {
+  color: var(--soft);
+  font-size: 12px;
+  text-align: center;
+}
+.vr-plus,
+.vr-op {
+  font-weight: 700;
+}
+.vr-plus {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--panel);
+  font-size: 14px;
+  line-height: 1;
+}
+.vr-op {
+  font-size: 18px;
+}
+.vr-steps {
+  display: block;
+  color: var(--soft);
+  font-size: 10.5px;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
+}
+.vr-strip {
+  color: var(--soft);
+  font-size: 13px;
+}
+.vr-pair {
+  display: grid;
+  gap: 4px;
+}
+.vr-time {
+  margin-top: 10px;
+}
+.vr-time td .vd-tile + .vd-tile {
+  margin-left: 2px;
+}
+.vr-cubes {
+  align-items: end;
+  margin-bottom: 14px;
+}
+.vr-cubes .vr-op {
+  align-self: center;
+}
+.vr-cube {
+  stroke: var(--panel);
+  stroke-width: 1.2;
+}
+.vr-order {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: 3px;
+  margin-bottom: 14px;
+}
+.vr-order span {
+  color: var(--soft);
+  font-size: 11px;
+  text-align: center;
+}
+.vr-freeze {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: 3px;
+  margin-top: 10px;
+}
+.vr-freeze button {
+  display: flex;
+  align-items: end;
+  height: 52px;
+  padding: 0;
+  border: 0;
+  background: var(--sunk);
+  cursor: pointer;
+}
+.vr-freeze i {
+  width: 100%;
+  background: var(--share);
+}
+.vr-freeze button[data-now] {
+  outline: 2.5px solid var(--ink);
+}
+.vr-freeze p {
+  grid-column: 1 / -1;
+  color: var(--soft);
+  font-size: 12.5px;
+}

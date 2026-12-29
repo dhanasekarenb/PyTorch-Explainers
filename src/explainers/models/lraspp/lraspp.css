@@ -1,0 +1,138 @@
+/* Two ways through the head, each with a colour and a name. The rest comes from fcn.css. */
+.lr-board {
+  --lr-wide: #0b8f9e;
+  --lr-early: #c46a00;
+}
+[data-theme='dark'] .lr-board {
+  --lr-wide: #45cfdd;
+  --lr-early: #ffb340;
+}
+.lr-way {
+  fill: none;
+  stroke-width: 3;
+  stroke-linejoin: round;
+  transition: opacity 320ms ease-out;
+}
+.lr-way[data-faint] {
+  opacity: 0.1;
+}
+.lr-way[data-off] {
+  stroke-dasharray: 2 6;
+}
+.lr-way-name {
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.lr-op {
+  color: var(--soft);
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  pointer-events: none;
+}
+.lr-dial {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 3px 4px;
+  border: 1px solid var(--control);
+  background: var(--panel);
+  color: var(--ink);
+  font: 600 12px/1 var(--mono, monospace);
+  cursor: pointer;
+}
+.lr-dial i {
+  display: block;
+  height: 7px;
+  margin-bottom: 4px;
+  background: color-mix(in srgb, var(--lr-wide) 20%, transparent);
+}
+.lr-dial i b {
+  display: block;
+  height: 100%;
+  background: var(--lr-wide);
+  transform-origin: left;
+  transition: transform 320ms ease-out;
+}
+.lr-dial:hover,
+.lr-dial[data-active] {
+  outline: 2px solid var(--ink);
+}
+.lr-dial:focus-visible {
+  outline: 3px solid var(--focus);
+}
+.lr-split {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: center;
+}
+.lr-all {
+  display: grid;
+  grid-template-columns: repeat(8, 21px);
+  gap: 1px;
+}
+.lr-all i {
+  height: 14px;
+}
+.lr-all i[data-now] {
+  outline: 3px solid #ffd83d;
+  box-shadow: 0 0 0 4px var(--ink);
+  z-index: 1;
+}
+.lr-times {
+  font-size: 18px;
+  white-space: nowrap;
+}
+.lr-sum,
+.lr-sum > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.lr-sum > div > span {
+  margin-bottom: 38px;
+  font-size: 22px;
+}
+.lr-cost section + section {
+  margin-top: 14px;
+}
+.lr-cost h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+.lr-cost section > div {
+  display: grid;
+  grid-template-columns: 92px 1fr 112px;
+  gap: 10px;
+  align-items: center;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.lr-cost section > div > span:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.lr-cost em {
+  height: 11px;
+  background: var(--line, rgb(128 128 128 / 0.2));
+}
+.lr-cost u {
+  display: block;
+  height: 100%;
+  background: var(--soft);
+}
+.lr-cost [data-own] {
+  font-weight: 750;
+}
+.lr-cost [data-own] u {
+  background: var(--lr-early);
+}
+@media (prefers-reduced-motion: reduce) {
+  .lr-way,
+  .lr-dial i b {
+    transition: none;
+  }
+}

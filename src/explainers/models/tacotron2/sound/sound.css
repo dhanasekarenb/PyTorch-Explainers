@@ -1,0 +1,226 @@
+/* Shared sound parts. */
+.snd-picture {
+  position: relative;
+  overflow: hidden;
+}
+.snd-picture[data-seek] {
+  cursor: pointer;
+}
+.snd-picture canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.snd-picture--cells canvas {
+  image-rendering: pixelated;
+}
+.snd-marker {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--ink);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--mark) 85%, transparent);
+  visibility: hidden;
+  pointer-events: none;
+}
+.snd-window {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  min-width: 3px;
+  border: 1.5px solid var(--ink);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--mark) 75%, transparent);
+  pointer-events: none;
+}
+.snd-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 3px 9px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.snd-play[data-small] {
+  min-width: 26px;
+  min-height: 26px;
+  padding: 2px 6px;
+}
+.snd-play svg {
+  flex: none;
+}
+.snd-play:hover {
+  background: var(--sunk);
+}
+.snd-play[data-on] {
+  border-color: var(--ink);
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.snd-play:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.snd-volume {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+.snd-volume input {
+  width: 6rem;
+  accent-color: var(--ink);
+}
+.snd-axis {
+  position: relative;
+  height: 20px;
+  color: var(--soft);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.snd-axis span {
+  position: absolute;
+  top: 5px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.snd-axis span::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  height: 4px;
+  border-left: 1px solid var(--control);
+}
+.snd-pieces {
+  position: relative;
+}
+.snd-pieces button {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: linear-gradient(to top, color-mix(in srgb, var(--share) 28%, var(--panel)) calc(100% * var(--fill)), var(--panel) 0);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+.snd-pieces button[data-tight] {
+  font-size: 9px;
+  border-color: transparent;
+}
+.snd-pieces button:hover {
+  border-color: var(--ink);
+}
+.snd-pieces button[data-on] {
+  z-index: 1;
+  border-color: var(--ink);
+  background: var(--mark);
+  color: var(--mark-ink);
+  overflow: visible;
+}
+.snd-pieces button[data-dim] {
+  opacity: 0.4;
+}
+.snd-pieces button:focus-visible {
+  z-index: 2;
+  outline-offset: 1px;
+}
+.snd-credit {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.snd-sum {
+  width: 100%;
+  border-collapse: collapse;
+  line-height: 1.3;
+}
+.snd-sum td,
+.snd-sum th {
+  padding: 2px 6px 2px 0;
+  font-weight: 400;
+  text-align: left;
+  vertical-align: baseline;
+}
+.snd-sum td {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.snd-sum td:first-child {
+  width: 2.6em;
+  color: var(--soft);
+  text-align: right;
+}
+.snd-sum td:nth-child(2) {
+  width: 5.5em;
+  text-align: right;
+  padding-right: 12px;
+}
+.snd-sum tr[data-off] {
+  opacity: 0.15;
+}
+.snd-sum tr[data-now] {
+  background: color-mix(in srgb, var(--mark) 40%, transparent);
+}
+.snd-sum tr[data-result] > * {
+  border-top: 1.5px solid var(--ink);
+  font-weight: 700;
+}
+.snd-pick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+  font-size: 13px;
+}
+.snd-pick input {
+  flex: 1;
+  min-width: 60px;
+  accent-color: var(--ink);
+}
+.snd-pick b {
+  min-width: 4.5em;
+  font-variant-numeric: tabular-nums;
+}
+.snd-chart {
+  display: block;
+  overflow: visible;
+}
+.snd-chart polyline {
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+.snd-chart circle {
+  stroke: var(--panel);
+  stroke-width: 1.5;
+}
+.snd-chart text {
+  fill: var(--soft);
+  font-size: 11px;
+}
+.snd-chart-line {
+  stroke: var(--control);
+  stroke-dasharray: 4 3;
+}

@@ -1,0 +1,152 @@
+.sa-photo {
+  position: relative;
+  display: block;
+  flex: none;
+  overflow: hidden;
+  line-height: 0;
+}
+.sa-photo[data-live] {
+  cursor: crosshair;
+  touch-action: pan-x pan-y;
+}
+.sa-photo img,
+.sa-mask {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}
+.sa-point {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border: 2px solid #14181f;
+  border-radius: 50%;
+  background: #ffd83d;
+  color: #14181f;
+  font: 700 17px/16px var(--mono);
+  text-align: center;
+  pointer-events: none;
+}
+.sa-point[data-no] {
+  background: #ff7062;
+}
+.sa-board:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.sa-frame {
+  border: 1.5px dashed var(--control);
+  border-radius: 12px;
+  pointer-events: none;
+}
+.sa-tag {
+  padding: 2px 10px;
+  border-radius: 20px;
+  background: var(--sunk);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.sa-tag b {
+  font-family: var(--mono);
+}
+.sa-small {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  line-height: 0;
+  cursor: pointer;
+}
+.sa-small:hover,
+.sa-score:hover {
+  outline: 2px solid var(--ink);
+}
+.sa-small[data-best] {
+  outline: 3px solid var(--focus);
+}
+.sa-score {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 12.5px;
+  text-align: left;
+  cursor: pointer;
+}
+.sa-score[data-active] {
+  outline: 3px solid var(--ink);
+}
+.sa-score strong {
+  font: 700 18px/1.1 var(--mono);
+}
+.sa-score small {
+  color: var(--soft);
+}
+.sa-says {
+  display: grid;
+  gap: 9px;
+  justify-items: start;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.sa-says p {
+  margin: 0;
+}
+.sa-away {
+  padding: 8px 10px;
+  border: 1px dashed var(--control);
+  border-radius: 8px;
+  color: var(--soft);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+.sa-away button {
+  margin-top: 6px;
+}
+.sa-plain {
+  font-family: 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.sa-share {
+  display: inline-block;
+  min-width: 58px;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.sa-two {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+.sa-gap {
+  margin-top: 10px;
+}
+.sa-which button {
+  margin: 0 4px;
+}
+.sa-grid {
+  display: grid;
+  gap: 2px;
+  margin-top: 8px;
+}
+.sa-grid button {
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  font: 500 11px/20px var(--mono);
+  cursor: pointer;
+}
+.sa-grid button[data-in] {
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+.sa-grid button[aria-pressed='true'],
+.sa-grid button:hover {
+  outline: 2px solid var(--focus);
+}

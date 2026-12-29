@@ -1,0 +1,123 @@
+.ga-plain {
+  font-family: 'Atkinson Hyperlegible Next Variable', sans-serif !important;
+  text-align: left !important;
+}
+.un-table + p {
+  margin-top: 12px;
+}
+.ga-many {
+  display: grid;
+  grid-template-columns: repeat(8, 62px);
+  justify-content: space-between;
+  gap: 6px 0;
+  margin: 6px 0 12px;
+}
+.ga-many button,
+.ga-film button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.ga-many button:hover,
+.ga-film button:hover .ga-frame {
+  outline: 2px solid var(--ink);
+}
+.ga-many button[aria-pressed='true'],
+.ga-film button[aria-pressed='true'] .ga-frame {
+  outline: 3px solid var(--focus);
+}
+.ga-film {
+  display: flex;
+  gap: 10px;
+}
+.ga-film button {
+  display: grid;
+  gap: 4px;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+}
+.ga-film button[aria-pressed='true'] {
+  color: var(--ink);
+  font-weight: 700;
+}
+.ga-frame {
+  position: relative;
+  display: block;
+  width: 92px;
+  height: 92px;
+}
+.ga-verdict {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--control);
+  border-radius: 9px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+.ga-verdict:hover {
+  outline: 2px solid var(--ink);
+}
+.ga-verdict strong {
+  font: 700 21px/1.1 var(--mono);
+}
+.ga-verdict small {
+  color: var(--soft);
+  font-size: 12px;
+}
+.ga-bar {
+  position: relative;
+  height: 9px;
+  border-radius: 5px;
+  background: var(--sunk);
+  overflow: hidden;
+}
+.ga-bar i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--share, #8a5cc7);
+}
+.ga-bar::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 2px;
+  background: var(--ink);
+}
+.ga-graph text {
+  fill: var(--soft);
+  font: 500 11.5px/1 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.ga-graph path {
+  fill: none;
+  stroke-width: 2;
+}
+.ga-real {
+  stroke: var(--ink);
+}
+.ga-fake {
+  stroke: var(--neg);
+}
+.ga-graph .ga-half {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.ga-graph .ga-now {
+  stroke: var(--focus);
+  stroke-width: 2;
+}
+.ga-key-real {
+  fill: var(--ink) !important;
+}
+.ga-key-fake {
+  fill: var(--neg) !important;
+}

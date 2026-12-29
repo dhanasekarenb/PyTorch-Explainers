@@ -1,0 +1,434 @@
+.vg-photos .xp-choice button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: none;
+  line-height: 0;
+  opacity: 0.55;
+  overflow: hidden;
+}
+.vg-photos .xp-choice button:hover,
+.vg-photos .xp-choice button[aria-checked='true'] {
+  opacity: 1;
+}
+.vg-photos canvas {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+}
+.vg-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+}
+.vg-out {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: left;
+  cursor: pointer;
+}
+.vg-out:hover,
+.vg-out[data-on] {
+  color: var(--ink);
+  font-weight: 700;
+}
+.vg-out i {
+  display: block;
+  height: 8px;
+  min-width: 1px;
+  background: var(--share);
+  transform-origin: left;
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.nx {
+  --vg-weight: rgb(1 102 94);
+}
+[data-theme='dark'] .nx {
+  --vg-weight: rgb(90 212 192);
+}
+
+.vg-cap {
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+}
+.vg-cap b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.vg-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.vg-col {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+}
+.vg-kernel {
+  display: grid;
+  gap: 2px;
+}
+.vg-kernel span {
+  display: grid;
+  grid-template-rows: 14px 13px;
+  font: 500 10.5px/14px var(--mono);
+  text-align: center;
+}
+.vg-kernel i {
+  font-style: normal;
+  overflow: hidden;
+}
+.vg-eq {
+  margin-top: 10px;
+  font: 500 14px/1.7 var(--mono);
+  text-align: center;
+}
+.vg-eq b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.vg-mix {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 22px;
+}
+.vg-mix-row {
+  display: grid;
+  grid-template-columns: 84px 14px 34px 14px 48px 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 4px 8px 4px 4px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  text-align: center;
+}
+button.vg-mix-row {
+  cursor: pointer;
+}
+button.vg-mix-row:hover {
+  background: var(--sunk);
+}
+button.vg-mix-row[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--mark) 30%, transparent);
+}
+.vg-mix-row > :last-child {
+  justify-self: end;
+}
+.vg-mix-row.vg-cap {
+  padding-block: 0 3px;
+}
+.vg-mix-map {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: start;
+}
+.vg-mix-map small {
+  font: 500 11px/1 var(--mono);
+}
+.vg-mix-rest {
+  grid-column: 1 / 5;
+  justify-self: start;
+  padding-left: 4px;
+  font-size: 13px;
+  text-align: left;
+}
+.vg-why {
+  width: 100%;
+  border-collapse: collapse;
+  font: 500 12.5px/1.25 var(--mono);
+}
+.vg-why th {
+  padding: 0 6px 5px;
+  color: var(--soft);
+  font: 500 12px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+  white-space: nowrap;
+  text-align: right;
+}
+.vg-why td {
+  padding: 4px 6px;
+  text-align: right;
+  white-space: nowrap;
+}
+.vg-why th:first-child,
+.vg-why td:first-child {
+  text-align: left;
+}
+.vg-why tr[data-on] td {
+  background: color-mix(in srgb, var(--mark) 30%, transparent);
+}
+.vg-why tr[data-wait] td {
+  color: color-mix(in srgb, var(--soft) 80%, transparent);
+}
+.vg-why tr[data-wait] .vg-side i {
+  opacity: 0.35;
+}
+.vg-why tr[data-sum] td {
+  border-top: 1px solid var(--line);
+}
+.vg-why .vg-side {
+  position: relative;
+  width: 90px;
+}
+.vg-side i {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+}
+.vg-hide {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.vg-verdict {
+  min-height: 2.8em;
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.vg-lead {
+  display: flow-root;
+}
+.vg-lead > * + * {
+  margin-top: 1rem;
+}
+.vg-lead > .vg-photo-big {
+  float: right;
+  width: 9rem;
+  margin: 0 0 1rem 1.5rem;
+}
+.vg-photo-big canvas {
+  width: 100%;
+  border-radius: 8px;
+}
+.vg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.vg-table th,
+.vg-table td {
+  padding: 0.55rem 0.75rem 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.vg-scroll {
+  overflow-x: auto;
+}
+.vg-status .xp-btn {
+  white-space: nowrap;
+}
+.vg-nine {
+  display: grid;
+  grid-template-columns: repeat(3, 38px);
+  gap: 1px;
+}
+.vg-nine i {
+  font: 500 10.5px/19px var(--mono);
+  text-align: center;
+}
+.vg-first {
+  display: grid;
+  grid-template-columns: 44px 116px 12px 116px 12px 116px 44px;
+  align-items: center;
+  gap: 8px 5px;
+}
+.vg-first-row {
+  display: contents;
+}
+.vg-first-row > span {
+  text-align: center;
+}
+.vg-first-row > .xp-num {
+  text-align: right;
+}
+.vg-kernel {
+  grid-template-columns: repeat(3, 54px);
+}
+.vg-four {
+  display: grid;
+  grid-template-columns: repeat(2, 50px);
+  gap: 3px;
+}
+.vg-four span {
+  display: grid;
+  place-items: center;
+  height: 42px;
+  font: 500 13px/1 var(--mono);
+}
+.vg-four span[data-max] {
+  outline: 2.5px solid var(--ink);
+}
+/* The photo and the patch one cell sees. */
+.vg-eye {
+  position: relative;
+  line-height: 0;
+}
+.vg-patch canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--sunk);
+  outline: 1px solid var(--line);
+  image-rendering: pixelated;
+}
+.vg-says {
+  margin-top: 6px;
+  color: var(--soft);
+  font-size: 12.5px;
+  line-height: 1.35;
+  text-align: center;
+}
+.vg-says b {
+  color: var(--ink);
+}
+.vg-sees {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.vg-sees:hover {
+  color: var(--ink);
+}
+.vg-sees .vg-eye,
+.vg-sees canvas {
+  width: 46px;
+  height: 46px;
+}
+/* Every weight of the network on one line, to scale. */
+.vg-budget {
+  display: flex;
+  gap: 1px;
+  width: 100%;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.vg-budget span {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--vg-weight) 24%, var(--panel));
+  color: var(--ink);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.vg-budget span[data-conv] {
+  background: var(--vg-weight);
+}
+.vg-budget:hover span:not([data-conv]) {
+  background: color-mix(in srgb, var(--vg-weight) 34%, var(--panel));
+}
+.vg-gone {
+  background: repeating-linear-gradient(135deg, var(--board) 0 3px, var(--control) 3px 4px);
+  outline: 1px solid var(--control);
+  pointer-events: none;
+}
+.vg-stack {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 12px 0 14px;
+}
+.vg-stack > div {
+  display: grid;
+  gap: 4px;
+}
+.vg-stack small {
+  color: var(--soft);
+  font-size: 12px;
+}
+.vg-grid rect {
+  fill: var(--sunk);
+  stroke: var(--control);
+  stroke-width: 0.5;
+  transition: fill 260ms ease-out;
+}
+.vg-grid[data-on] rect {
+  fill: var(--mark);
+  stroke: var(--mark-ink);
+}
+.vg-cone path {
+  fill: none;
+  stroke: var(--line);
+}
+.vg-cone[data-on] path {
+  stroke: var(--ink);
+}
+.vg-ask {
+  margin-bottom: 8px;
+}
+.vg-try {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+}
+.vg-try th {
+  color: var(--soft);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.vg-try tbody th {
+  padding-right: 6px;
+  text-align: right;
+}
+.vg-try button {
+  width: 100%;
+  min-height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  font: 600 14px/1 var(--mono);
+  cursor: pointer;
+}
+.vg-try button:hover,
+.vg-try button[aria-pressed='true'] {
+  outline: 2.5px solid var(--ink);
+  outline-offset: 1px;
+}
+@media (max-width: 760px) {
+  .vg-status {
+    flex-wrap: wrap;
+  }
+}
+/* On a phone some cards are wider than the screen. Their title and close button stay on it. */
+@media (max-width: 760px) {
+  .nx:has(.vg-photos) .nx-card-head {
+    max-width: 540px;
+  }
+}

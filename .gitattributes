@@ -1,0 +1,5 @@
+# Data files are binary: never change their bytes or show them as text.
+*.bin binary
+*.wav binary
+*.jpg binary
+*.ogg binary

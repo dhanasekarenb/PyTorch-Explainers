@@ -1,0 +1,1 @@
+{"arrays":{"share":{"offset":0,"shape":[4,4,28,28],"type":"f32"},"score":{"offset":50176,"shape":[4,28,4],"type":"f32"},"weight":{"offset":51968,"shape":[4,28,4],"type":"f32"},"chance":{"offset":53760,"shape":[28,65],"type":"f32"}},"meta":{}}

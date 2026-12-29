@@ -1,0 +1,118 @@
+.wl-said {
+  position: relative;
+  height: 20px;
+}
+.wl-said span {
+  position: absolute;
+  top: 0;
+  box-sizing: border-box;
+  height: 20px;
+  border-top: 2px solid var(--ink);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 19px;
+  text-align: center;
+  white-space: nowrap;
+}
+.wl-said span[data-missed] {
+  border-color: var(--neg);
+  color: var(--neg);
+}
+.wl-curve polyline {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.wl-score {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.wl-score th {
+  padding: 4px 0;
+  border-top: 1px solid var(--line);
+  font-weight: 500;
+  text-align: left;
+}
+.wl-score td {
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+  text-align: right;
+}
+.wl-view {
+  border: 2px solid var(--ink);
+  background: color-mix(in srgb, var(--mark) 30%, transparent);
+  pointer-events: none;
+}
+.wl-cone button {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 11px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.wl-cone button i {
+  position: absolute;
+  top: 1px;
+  bottom: 1px;
+  background: color-mix(in srgb, var(--mark) 78%, var(--ink));
+}
+.wl-cone button:hover i,
+.wl-cone button[data-on] i {
+  background: var(--ink);
+}
+.wl-cone button span {
+  position: absolute;
+  top: -1px;
+  padding: 0 6px;
+  color: var(--soft);
+  font-size: 10.5px;
+  line-height: 13px;
+  white-space: nowrap;
+}
+.wl-cone button[data-on] span {
+  color: var(--ink);
+  font-weight: 700;
+}
+.wl-grow {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.wl-grow th,
+.wl-grow td {
+  padding: 2px 8px 2px 0;
+  text-align: right;
+  white-space: nowrap;
+}
+.wl-grow thead th {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 500;
+}
+.wl-grow tbody th {
+  font-weight: 500;
+  text-align: left;
+}
+.wl-grow thead th:first-child {
+  text-align: left;
+}
+.wl-grow .xp-link {
+  min-height: 0;
+  padding: 1px 6px 1px 0;
+  font-size: 13px;
+}
+.wl-grow td:last-child {
+  width: 130px;
+}
+.wl-grow td i {
+  display: block;
+  height: 9px;
+  background: color-mix(in srgb, var(--mark) 78%, var(--ink));
+}

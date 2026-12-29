@@ -1,0 +1,1 @@
+{"arrays":{"vectors":{"offset":0,"shape":[960,5,16],"type":"f32"},"top":{"offset":307200,"shape":[960,26],"type":"f32"},"h1":{"offset":407040,"shape":[960,32],"type":"f32"},"h2":{"offset":529920,"shape":[960,16],"type":"f32"},"p":{"offset":591360,"shape":[960],"type":"f32"}},"meta":{}}

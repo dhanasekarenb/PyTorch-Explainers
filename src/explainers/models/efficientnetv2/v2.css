@@ -1,0 +1,259 @@
+/* The two kinds */
+.e2-kind {
+  display: grid;
+  align-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 2px 10px 4px;
+  border: 0;
+  border-bottom: 3px solid var(--ink);
+  border-radius: 6px 6px 0 0;
+  background: var(--sunk);
+  color: var(--soft);
+  font-size: 12.5px;
+  line-height: 1.25;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  cursor: pointer;
+}
+.e2-kind[data-split] {
+  border-bottom-color: var(--share);
+}
+.e2-kind:hover {
+  background: var(--panel);
+}
+.e2-kind b {
+  color: var(--ink);
+  font-size: 14px;
+}
+.e2-switch {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.4;
+  stroke-dasharray: 5 5;
+}
+.e2-switch[data-faint] {
+  opacity: 0.2;
+}
+.e2-size button {
+  width: 100%;
+  padding: 1px 0;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--soft);
+  font-size: 11.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.e2-size button:hover {
+  background: var(--sunk);
+}
+.e2-size button[data-open] {
+  border-color: var(--ink);
+}
+.e2-size b {
+  display: block;
+  color: var(--ink);
+  font-size: 13px;
+}
+.e2-side {
+  color: var(--soft);
+  font-size: 12.5px;
+  line-height: 1.25;
+}
+.e2-thin {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.e2-thin:hover {
+  outline: 2px solid var(--ink);
+  z-index: 1;
+}
+.e2-thin:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+  z-index: 1;
+}
+.e2-thin > span {
+  position: absolute;
+  transition: opacity 320ms ease-out;
+}
+.e2-thin-dial {
+  background: var(--sunk);
+}
+.e2-thin-dial i {
+  position: absolute;
+  inset: 0;
+  background: var(--share);
+  transform-origin: bottom;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.e2-thin [data-faint] {
+  opacity: 0.13;
+}
+.e2-count {
+  color: var(--soft);
+  font-size: 10.5px;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+.e2-title {
+  color: var(--soft);
+  text-align: center;
+  white-space: nowrap;
+}
+.e2-title b {
+  color: var(--ink);
+}
+.e2-ask {
+  width: 100%;
+  min-height: 24px;
+  padding: 2px 8px;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 12.5px;
+  line-height: 1.2;
+  text-align: left;
+  cursor: pointer;
+}
+.e2-ask:hover {
+  background: var(--sunk);
+}
+.e2-bars {
+  pointer-events: none;
+}
+.e2-chart rect,
+.e2-fill {
+  fill: var(--ink);
+}
+.e2-chart rect[data-other] {
+  fill: none;
+  stroke: var(--control);
+  stroke-width: 1.2;
+}
+.e2-chart text {
+  fill: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+}
+.e2-chart text tspan {
+  fill: var(--soft);
+  font-weight: 400;
+}
+.e2-chart g {
+  transition: opacity 320ms ease-out;
+}
+.e2-chart [data-faint] {
+  opacity: 0.13;
+}
+.e2-pale {
+  fill: var(--control);
+}
+.e2-here {
+  fill: var(--sunk);
+}
+
+/* Cards */
+.e2-hold {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+.e2-hold .xp-label {
+  font-size: 13px;
+}
+.e2-hold .xp-choice button {
+  min-height: 30px;
+  padding: 2px 11px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.e2-runs .m3-runs g > text {
+  font-size: 10px;
+}
+.e2-fused {
+  display: grid;
+  grid-template-columns: 262px 190px 1fr;
+  gap: 18px;
+}
+.e2-cells {
+  margin-top: 10px;
+}
+.e2-kinds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.e2-kinds section {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.e2-kinds section[data-real] {
+  border-color: var(--ink);
+}
+.e2-kinds h3 {
+  margin: 0 0 4px;
+  font-size: 14.5px;
+}
+.e2-kinds h3 span {
+  color: var(--soft);
+  font-size: 12.5px;
+  font-weight: 400;
+}
+.e2-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+.e2-table th,
+.e2-table td {
+  padding: 5px 8px 5px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.e2-table thead th {
+  color: var(--soft);
+  font-weight: 500;
+}
+.e2-table small {
+  display: block;
+  color: var(--soft);
+  font-weight: 400;
+}
+.e2-table tfoot tr > * {
+  border: 0;
+  font-weight: 700;
+}
+.e2-mix {
+  table-layout: fixed;
+  font-size: 13.5px;
+}
+.e2-mix th,
+.e2-mix td {
+  padding: 10px 12px 10px 8px;
+}
+.e2-mix [data-now] {
+  background: var(--sunk);
+}
+.e2-bar {
+  display: block;
+  height: 5px;
+  min-width: 1px;
+  margin-top: 3px;
+  background: var(--ink);
+}
+[data-reduced-motion] .e2-thin-dial i {
+  transition: none;
+}

@@ -1,0 +1,69 @@
+.be-four {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.be-four > div {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+}
+.be-four h3 {
+  font-size: 15px;
+}
+.be-sees {
+  min-height: 62px;
+  font-size: 13px;
+  line-height: 1.75;
+}
+.be-sees span {
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+.be-sees [data-gone] {
+  color: transparent;
+  background: var(--sunk);
+}
+.be-sees [data-hidden] {
+  padding: 1px 8px;
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 750;
+}
+.be-list {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.be-list li {
+  display: grid;
+  grid-template-columns: 74px 1fr 44px;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+}
+.be-list li b {
+  overflow: hidden;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.be-list li[data-real] b {
+  font-weight: 800;
+  text-decoration: underline;
+}
+.be-list li span {
+  height: 9px;
+  background: var(--sunk);
+}
+.be-list li i {
+  display: block;
+  height: 100%;
+  background: var(--share);
+  transform-origin: left;
+}
+.be-list li small {
+  font: 500 11.5px/1 var(--mono);
+}

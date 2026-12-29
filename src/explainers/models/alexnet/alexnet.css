@@ -1,0 +1,335 @@
+.ax-photos .xp-choice button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: none;
+  line-height: 0;
+  opacity: 0.55;
+  overflow: hidden;
+}
+.ax-photos .xp-choice button:hover,
+.ax-photos .xp-choice button[aria-checked='true'] {
+  opacity: 1;
+}
+.ax-photos canvas {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+}
+.ax-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+}
+.ax-out {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: left;
+  cursor: pointer;
+}
+.ax-out:hover,
+.ax-out[data-on] {
+  color: var(--ink);
+  font-weight: 700;
+}
+.ax-out i {
+  display: block;
+  height: 8px;
+  min-width: 1px;
+  background: var(--share);
+  transform-origin: left;
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ax-dot {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--ink);
+  border-radius: 5px;
+  background: var(--panel);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+}
+/* A square whose area is the number of weights in the layer above it. */
+.ax-weight {
+  display: grid;
+  align-content: end;
+  justify-items: center;
+  gap: 4px;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--soft);
+  font-size: 11.5px;
+  line-height: 1.1;
+  cursor: pointer;
+}
+.ax-weight:hover {
+  color: var(--ink);
+}
+.ax-weight span {
+  position: relative;
+  display: block;
+  outline: 1px dashed transparent;
+}
+.ax-weight span[data-cut] {
+  outline-color: var(--control);
+}
+.ax-weight i {
+  position: absolute;
+  inset: 0;
+  background: var(--ax-weight);
+  transform-origin: 50% 100%;
+  transition: transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.nx {
+  --ax-weight: rgb(1 102 94);
+}
+[data-theme='dark'] .nx {
+  --ax-weight: rgb(90 212 192);
+}
+
+.ax-cap {
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+}
+.ax-cap b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.ax-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ax-row--tight {
+  gap: 7px;
+}
+.ax-op {
+  padding-top: 18px;
+  font-size: 18px;
+}
+.ax-col {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+}
+.ax-kernel {
+  display: grid;
+  gap: 2px;
+}
+.ax-kernel span {
+  display: grid;
+  grid-template-rows: 14px 13px;
+  font: 500 10.5px/14px var(--mono);
+  text-align: center;
+}
+.ax-kernel i {
+  font-style: normal;
+  overflow: hidden;
+}
+.ax-three {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  gap: 3px;
+}
+.ax-three span {
+  display: grid;
+  place-items: center;
+  height: 34px;
+  font: 500 12px/1 var(--mono);
+}
+.ax-three span[data-max] {
+  outline: 2.5px solid var(--ink);
+}
+.ax-eq {
+  margin-top: 10px;
+  font: 500 14px/1.7 var(--mono);
+  text-align: center;
+}
+.ax-eq b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.ax-mix {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 22px;
+}
+.ax-mix-row {
+  display: grid;
+  grid-template-columns: 84px 14px 34px 14px 48px 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 4px 8px 4px 4px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  text-align: center;
+}
+button.ax-mix-row {
+  cursor: pointer;
+}
+button.ax-mix-row:hover {
+  background: var(--sunk);
+}
+button.ax-mix-row[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--mark) 30%, transparent);
+}
+.ax-mix-row > :last-child {
+  justify-self: end;
+}
+.ax-mix-row.ax-cap {
+  padding-block: 0 3px;
+}
+.ax-mix-map {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: start;
+}
+.ax-mix-map small {
+  font: 500 11px/1 var(--mono);
+}
+.ax-mix-rest {
+  grid-column: 1 / 5;
+  justify-self: start;
+  padding-left: 4px;
+  font-size: 13px;
+  text-align: left;
+}
+.ax-why {
+  width: 100%;
+  border-collapse: collapse;
+  font: 500 12.5px/1.25 var(--mono);
+}
+.ax-why th {
+  padding: 0 6px 5px;
+  color: var(--soft);
+  font: 500 12px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+  white-space: nowrap;
+  text-align: right;
+}
+.ax-why td {
+  padding: 4px 6px;
+  text-align: right;
+  white-space: nowrap;
+}
+.ax-why th:first-child,
+.ax-why td:first-child {
+  text-align: left;
+}
+.ax-why tr[data-on] td {
+  background: color-mix(in srgb, var(--mark) 30%, transparent);
+}
+.ax-why tr[data-wait] td {
+  color: color-mix(in srgb, var(--soft) 80%, transparent);
+}
+.ax-why tr[data-wait] .ax-side i {
+  opacity: 0.35;
+}
+.ax-why tr[data-sum] td {
+  border-top: 1px solid var(--line);
+}
+.ax-why--plain {
+  font: 500 14px/1.3 'Atkinson Hyperlegible Next Variable', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.ax-why .ax-side {
+  position: relative;
+  width: 90px;
+}
+.ax-side i {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+}
+.ax-hide {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.ax-cut {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.ax-cut .xp-choice-row {
+  display: grid;
+  grid-template-columns: 118px 1fr;
+  align-items: center;
+}
+.ax-cut .xp-label {
+  font-size: 13px;
+}
+.ax-cut .xp-choice {
+  justify-self: start;
+}
+.ax-cut .xp-choice button {
+  min-width: 0;
+  min-height: 30px;
+  padding: 3px 10px;
+  font-size: 13px;
+}
+.ax-verdict {
+  min-height: 2.8em;
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.ax-lead {
+  display: flow-root;
+}
+.ax-lead > * + * {
+  margin-top: 1rem;
+}
+.ax-lead > .ax-photo-big {
+  float: right;
+  width: 9rem;
+  margin: 0 0 1rem 1.5rem;
+}
+.ax-photo-big canvas {
+  width: 100%;
+  border-radius: 8px;
+}
+.ax-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ax-table th,
+.ax-table td {
+  padding: 0.55rem 0.75rem 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.ax-scroll {
+  overflow-x: auto;
+}
+.ax-status .xp-btn {
+  white-space: nowrap;
+}

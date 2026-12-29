@@ -1,0 +1,454 @@
+.fr-photos .xp-choice button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: none;
+  line-height: 0;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.fr-photos .xp-choice button:hover,
+.fr-photos .xp-choice button[aria-checked='true'] {
+  opacity: 1;
+}
+.fr-photos .xp-choice button[aria-checked='true'] {
+  border-color: var(--ink);
+}
+.fr-photos img {
+  border-radius: 4px;
+}
+.fr-slider {
+  display: grid;
+  gap: 2px;
+  font-size: 0.875rem;
+}
+.fr-slider b {
+  font-variant-numeric: tabular-nums;
+}
+.fr-slider input {
+  width: 9.5rem;
+  height: 1.25rem;
+  margin: 0;
+  accent-color: var(--ink);
+}
+
+/* Photo with boxes */
+.fr-photo {
+  position: relative;
+  flex: none;
+  background: var(--panel);
+  touch-action: manipulation;
+}
+.fr-photo > img,
+.fr-photo > svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fr-photo > svg {
+  overflow: hidden;
+}
+.fr-photo[data-faded] > img {
+  opacity: 0.4;
+}
+.fr-box {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: none;
+  outline: 2px solid #111827;
+  outline-offset: -2px;
+  box-shadow: inset 0 0 0 3.5px #fff;
+  cursor: pointer;
+}
+.fr-box span {
+  z-index: 2;
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 0 5px 1px;
+  background: #111827;
+  color: #fff;
+  font-size: 12px;
+  line-height: 16px;
+  white-space: nowrap;
+}
+.fr-box[data-low] span {
+  top: auto;
+  bottom: 0;
+}
+.fr-box[data-above] span {
+  top: auto;
+  bottom: 100%;
+}
+.fr-box[data-right] span {
+  left: auto;
+  right: 0;
+}
+.fr-box[data-quiet]:not(:hover, [data-on], :focus-visible) span {
+  display: none;
+}
+.fr-box:hover,
+.fr-box[data-on],
+.fr-box:focus-visible {
+  outline: 3px solid #111827;
+  box-shadow: inset 0 0 0 6px var(--mark);
+}
+.fr-box:hover span,
+.fr-box[data-on] span,
+.fr-box:focus-visible span {
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 700;
+}
+.fr-panel {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.fr-panel:hover .fr-photo,
+.fr-panel[data-on] .fr-photo {
+  outline: 2px solid var(--ink);
+}
+
+/* Board */
+.fr-brace {
+  border: 1.5px solid var(--control);
+  border-bottom: 0;
+}
+.fr-brace-name {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+.fr-tag {
+  color: var(--soft);
+  font-size: 11px;
+  text-align: center;
+  white-space: nowrap;
+}
+.fr-fate {
+  display: block;
+  width: 100%;
+  min-height: 40px;
+  padding: 0 3px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 15px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.fr-fate b {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+.fr-fate i {
+  display: block;
+  height: 6px;
+  margin: 1px 0;
+  background: var(--share);
+  transform-origin: left;
+}
+.fr-fate:hover,
+.fr-fate[data-on] {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.fr-fate:hover b,
+.fr-fate[data-on] b {
+  color: var(--mark-ink);
+}
+.fr-answers {
+  display: grid;
+  gap: 2px;
+  font-size: 13px;
+}
+.fr-answers button {
+  display: grid;
+  grid-template-columns: 92px 1fr 48px;
+  align-items: center;
+  gap: 8px;
+  min-height: 26px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.fr-answers button:hover,
+.fr-answers button[data-on] {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.fr-answers i {
+  display: block;
+  height: 7px;
+  background: var(--share);
+  transform-origin: left;
+}
+.fr-answers p {
+  padding: 4px;
+  color: var(--soft);
+}
+.fr-path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.5;
+}
+.fr-path[data-lost] {
+  stroke-dasharray: 5 5;
+}
+.fr-under {
+  stroke: var(--mark);
+  stroke-width: 6;
+  fill: none;
+}
+
+/* Cards */
+.fr-tabs {
+  margin-bottom: 12px;
+}
+.fr-tabs .xp-choice button,
+.fr-small .xp-choice button {
+  min-height: 30px;
+  padding: 2px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.fr-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.fr-row[data-top] {
+  align-items: flex-start;
+}
+.fr-shown {
+  display: grid;
+  justify-items: center;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: center;
+}
+.fr-shown > :first-child {
+  margin-bottom: 5px;
+}
+.fr-shown b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.fr-op {
+  margin-bottom: 34px;
+  font-size: 22px;
+  font-weight: 700;
+}
+.fr-eq {
+  margin-top: 8px;
+  font: 500 13px/1.7 var(--mono);
+  text-align: center;
+}
+.fr-eq b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.fr-text {
+  font-size: 14px;
+  line-height: 1.45;
+}
+.fr-text + .fr-text {
+  margin-top: 8px;
+}
+.fr-mix {
+  display: block;
+  cursor: crosshair;
+}
+.fr-mix path {
+  stroke-linejoin: round;
+}
+.fr-sum {
+  width: 100%;
+  border-collapse: collapse;
+  font: 500 12.5px/1.25 var(--mono);
+}
+.fr-sum th {
+  padding: 0 6px 5px 0;
+  color: var(--soft);
+  font: 500 12px/1.2 'Atkinson Hyperlegible Next Variable', sans-serif;
+  text-align: right;
+}
+.fr-sum td {
+  white-space: nowrap;
+  padding: 3px 6px 3px 0;
+  text-align: right;
+}
+.fr-sum th:last-child,
+.fr-sum td:last-child {
+  padding-right: 0;
+}
+.fr-sum th:first-child,
+.fr-sum td:first-child {
+  text-align: left;
+}
+.fr-sum tr[data-now] td {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.fr-sum tr[data-total] td {
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+.fr-picks {
+  display: grid;
+  gap: 3px;
+}
+.fr-picks button {
+  display: grid;
+  gap: 3px;
+  width: 100%;
+  padding: 5px 7px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+.fr-picks button:hover {
+  background: var(--sunk);
+}
+.fr-picks button[aria-pressed='true'] {
+  background: var(--sunk);
+  outline: 1.5px solid var(--ink);
+}
+.fr-picks[data-across] {
+  grid-template-columns: repeat(5, 1fr);
+  margin-bottom: 8px;
+}
+.fr-picks i {
+  display: block;
+  height: 6px;
+  background: var(--share);
+  transform-origin: left;
+}
+.fr-verdict {
+  min-height: 42px;
+  margin: 10px 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.fr-numbers {
+  position: relative;
+  display: grid;
+  font: 500 10.5px/1 var(--mono);
+}
+.fr-numbers span {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+}
+.fr-numbers span[data-on] {
+  outline: 2px solid var(--ink);
+  box-shadow: 0 0 0 4px var(--mark);
+  z-index: 1;
+}
+.fr-runs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.fr-runs th,
+.fr-runs td {
+  padding: 5px 8px 5px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.fr-runs thead th {
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 500;
+}
+.fr-runs tr[data-on] {
+  background: var(--sunk);
+  font-weight: 700;
+}
+.fr-runs button {
+  white-space: nowrap;
+  min-width: 44px;
+  min-height: 26px;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: none;
+  cursor: pointer;
+}
+.fr-runs tr[data-on] button {
+  border: 2px solid var(--ink);
+}
+
+/* Article */
+.fr-scroll {
+  overflow-x: auto;
+}
+.fr-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.fr-table th,
+.fr-table td {
+  padding: 0.55rem 0.75rem 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+@media (max-width: 760px) {
+  .fr-slider input {
+    width: 8rem;
+  }
+}
+.fr-pick {
+  padding: 2px 6px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.fr-pick:hover {
+  border-color: var(--control);
+}
+.fr-pick[aria-pressed='true'] {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.fr-over {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fr-step {
+  width: 100%;
+  margin-top: 8px;
+  accent-color: var(--ink);
+}

@@ -1,0 +1,296 @@
+.ct-pic {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  outline: 1px solid var(--line);
+  cursor: pointer;
+}
+.ct-pic:hover,
+.ct-pic[data-active] {
+  outline: 2px solid var(--ink);
+}
+.ct-pic:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.ct-pic .snd-picture {
+  pointer-events: none;
+}
+.ct-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--soft);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.ct-heading b {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+}
+.ct-tabs {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0 4px;
+}
+.ct-tabs button {
+  flex: 1;
+  min-height: 28px;
+  padding: 2px 6px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
+  background: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+.ct-tabs button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--panel);
+}
+.ct-table {
+  overflow-x: auto;
+}
+.ct-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9688rem;
+}
+.ct-table th,
+.ct-table td {
+  padding: 0.45rem 0.9rem 0.45rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+.ct-table td:last-child,
+.ct-table th:last-child {
+  padding-right: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ct-table tbody tr:last-child > * {
+  font-weight: 700;
+}
+.ct-side {
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.3;
+}
+.ct-side--right {
+  text-align: right;
+}
+.ct-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.ct-keys .xp-key {
+  font-size: 12px;
+}
+.ct-card-text {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+.ct-card-note {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+.ct-filter {
+  display: grid;
+  grid-template-columns: 92px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px 0 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--soft);
+  font-size: 11px;
+  text-align: left;
+  cursor: pointer;
+}
+.ct-filter b {
+  color: var(--ink);
+  font-family: var(--mono);
+  font-weight: 600;
+}
+.ct-filter:hover,
+.ct-filter[data-active] {
+  outline: 2px solid var(--ink);
+}
+.ct-shape {
+  display: block;
+}
+.ct-shape polyline {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.ct-shape path {
+  stroke: var(--line);
+}
+.ct-stack span {
+  display: block;
+  color: var(--soft);
+  font-size: 11px;
+  text-align: center;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  border-right: 2px solid var(--line);
+}
+.ct-taps {
+  transition: opacity 320ms ease-out;
+}
+.ct-taps[data-dim] {
+  opacity: 0.08;
+}
+.ct-taps path {
+  stroke: var(--ink);
+  stroke-width: 1;
+  opacity: 0.55;
+}
+.ct-taps circle {
+  fill: var(--mark);
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+.ct-taps g[data-on] circle {
+  stroke-width: 2.5;
+}
+.ct-times {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--panel);
+  font-size: 15px;
+  line-height: 1;
+}
+.ct-under,
+.ct-play {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ct-play {
+  margin-top: 8px;
+}
+.ct-near {
+  outline: 1px solid var(--line);
+}
+.ct-legend {
+  display: flex;
+  gap: 18px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.ct-legend span::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 3px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: var(--line);
+}
+.ct-legend span[data-c='true']::before {
+  background: var(--ink);
+}
+.ct-legend span[data-c='out']::before {
+  background: var(--share);
+}
+.ct-scores {
+  display: grid;
+  gap: 2px;
+}
+.ct-scores > div {
+  padding: 2px 6px;
+  border-left: 4px solid transparent;
+}
+.ct-scores > div[data-on] {
+  border-left-color: var(--mark);
+  background: var(--panel);
+}
+.ct-scores b {
+  font-size: 12px;
+}
+.ct-scores button {
+  display: grid;
+  grid-template-columns: 112px 250px 1fr;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ink);
+  font-size: 11.5px;
+  text-align: left;
+  cursor: pointer;
+}
+.ct-scores button:hover {
+  outline: 1.5px solid var(--ink);
+}
+.ct-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  text-align: right;
+  white-space: nowrap;
+}
+.ct-zero {
+  stroke: var(--control);
+  stroke-dasharray: 2 2;
+}
+.ct-gain {
+  stroke: var(--share);
+  stroke-width: 3;
+}
+.ct-before {
+  fill: var(--panel);
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.ct-after {
+  fill: var(--share);
+}
+.ct-say {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.ct-say input {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.ct-verdict {
+  min-height: 5.6em;
+  margin-top: 14px;
+}
+.ct-card-label {
+  margin: 6px 0 2px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.ct-bars path {
+  stroke: var(--control);
+}
+.ct-rounds {
+  display: flex;
+  margin-bottom: 6px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.ct-rounds span {
+  flex: 1;
+  text-align: center;
+}

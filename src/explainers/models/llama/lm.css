@@ -1,0 +1,123 @@
+.lm-note {
+  color: var(--soft);
+  font-size: 13.5px;
+}
+.lm-more {
+  justify-self: start;
+  min-height: 0;
+  padding: 3px 10px;
+  font-size: 13px;
+}
+.lm-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.lm-rope {
+  display: grid;
+  grid-template-columns: 170px 170px 1fr;
+  gap: 18px;
+  margin: 12px 0 10px;
+}
+.lm-dial {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 4px;
+  margin: 0;
+  font-size: 13.5px;
+  text-align: center;
+}
+.lm-dial figcaption span {
+  display: block;
+  color: var(--soft);
+  font-size: 12.5px;
+}
+.lm-two {
+  font: 500 12.5px/1.5 var(--mono);
+}
+.lm-slide {
+  display: grid;
+  grid-template-columns: 126px 1fr 52px;
+  align-items: center;
+  gap: 10px;
+  min-height: 30px;
+  font-size: 14px;
+}
+.lm-slide input {
+  width: 100%;
+}
+.lm-slide output {
+  font: 600 13px/1 var(--mono);
+}
+.lm-groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.lm-groups section {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+}
+.lm-groups .tf-strip {
+  display: block;
+}
+.lm-groups .tf-strip > span:empty {
+  display: none;
+}
+.lm-groups button {
+  display: grid;
+  grid-template-columns: 60px 1fr 58px;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border: 1.5px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+  font-size: 13.5px;
+  text-align: left;
+  cursor: pointer;
+}
+.lm-groups button:hover {
+  background: var(--sunk);
+}
+.lm-groups button[aria-pressed='true'] {
+  border-color: var(--ink);
+}
+.lm-groups button b {
+  text-align: right;
+}
+.lm-count {
+  width: auto;
+  margin-top: 14px;
+}
+.lm-count :is(td, th) {
+  padding-left: 22px;
+}
+.lm-count tbody th {
+  padding-left: 0;
+  font-family: var(--sans, inherit);
+  text-align: left;
+}
+.lm-turn {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.lm-turn h3 {
+  font-size: 15px;
+}
+.lm-best li {
+  grid-template-columns: 74px 1fr 48px;
+}
+.lm-out {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.lm-out span {
+  color: var(--soft);
+}

@@ -1,0 +1,112 @@
+.rt2-grid {
+  position: relative;
+  cursor: crosshair;
+}
+.rt2-grid:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.rt2-grid svg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.rt2-line {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.rt2-way {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.rt2-way[data-rest] {
+  stroke-width: 1.5;
+  opacity: 0.35;
+}
+.rt2-here {
+  fill: var(--mark);
+  stroke: var(--ink);
+  stroke-width: 2;
+}
+.rt2-row {
+  overflow: hidden;
+  color: var(--soft);
+  font-size: 13px;
+  text-align: right;
+  white-space: nowrap;
+}
+.rt2-row[data-on] {
+  color: var(--ink);
+  font-weight: 750;
+}
+.rt2-say {
+  font-size: 15px;
+}
+.rt2-say mark {
+  padding: 1px 7px;
+  border-radius: 5px;
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 750;
+}
+.rt2-list {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+}
+.rt2-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.rt2-pick {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: none;
+  color: var(--soft);
+  font-size: 13px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.rt2-pick:hover {
+  background: var(--sunk);
+}
+.rt2-pick[data-on] {
+  border-color: var(--ink);
+  background: var(--mark);
+  color: var(--mark-ink);
+  font-weight: 750;
+}
+.rt2-pick[data-later] {
+  opacity: 0.45;
+}
+.rt2-join .w2-picks button {
+  grid-template-columns: 62px 1fr 78px;
+  white-space: nowrap;
+}
+.rt2-join .w2-picks b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rt2-join .w2-terms .w2-bar {
+  width: 44px;
+  min-width: 44px;
+}
+.rt2-join .w2-terms {
+  font-size: 12px;
+}
+.rt2-join .w2-terms .w2-how {
+  padding-right: 4px;
+  font-size: 11px;
+}

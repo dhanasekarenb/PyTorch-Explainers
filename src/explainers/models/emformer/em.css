@@ -1,0 +1,125 @@
+.em-cover {
+  background: var(--page, var(--panel));
+  opacity: 0.78;
+  pointer-events: none;
+}
+.em-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border: 2px solid var(--ink);
+  pointer-events: none;
+}
+.em-zone[data-zone='past'] {
+  border-color: var(--share);
+  background: color-mix(in srgb, var(--share) 12%, transparent);
+}
+.em-zone[data-zone='own'] {
+  background: color-mix(in srgb, var(--mark) 42%, transparent);
+}
+.em-zone[data-zone='ahead'] {
+  border-style: dashed;
+}
+.em-zone span {
+  position: absolute;
+  bottom: calc(100% + 3px);
+  color: var(--ink);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.em-stairs {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.em-stairs path {
+  fill: none;
+  stroke: var(--soft);
+  stroke-width: 1;
+}
+.em-word {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.em-word[data-later] {
+  opacity: 0.25;
+}
+.em-ways {
+  display: grid;
+  grid-template-columns: 112px 1fr 88px;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 28px;
+  padding: 0 8px;
+  border: 1.5px solid transparent;
+  border-radius: 6px;
+  background: none;
+  color: var(--ink);
+  font-size: 13px;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.em-ways:hover {
+  background: var(--sunk);
+}
+.em-ways[data-on] {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--mark) 30%, var(--panel));
+}
+.em-ways span {
+  height: 12px;
+  background: var(--sunk);
+}
+.em-ways i {
+  display: block;
+  height: 100%;
+  background: var(--share);
+}
+.em-ways small {
+  color: var(--soft);
+  font-size: 12px;
+  text-align: right;
+}
+.em-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  height: 92px;
+}
+.em-bars button {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--sunk);
+  cursor: pointer;
+}
+.em-bars button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.em-bars button i {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--share);
+}
+.em-bars button[data-zone='own'] {
+  background: color-mix(in srgb, var(--mark) 45%, var(--panel));
+}
+.em-bars button[data-zone='ahead'] {
+  margin-left: 4px;
+  outline: 1.5px dashed var(--ink);
+}
+.em-bars button[aria-pressed='true'] {
+  outline: 2.5px solid var(--ink);
+}

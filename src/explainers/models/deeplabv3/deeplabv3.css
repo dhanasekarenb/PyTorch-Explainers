@@ -1,0 +1,89 @@
+/* One colour per branch, always next to its name. The rest comes from fcn.css. */
+.dl-board {
+  --dl-0: #6f8f12;
+  --dl-1: #d97f00;
+  --dl-2: #c9408f;
+  --dl-3: #0b8f9e;
+  --dl-4: #65707f;
+}
+[data-theme='dark'] .dl-board {
+  --dl-0: #a9cf4a;
+  --dl-1: #ffb340;
+  --dl-2: #f58ac8;
+  --dl-3: #45cfdd;
+  --dl-4: #a3afbf;
+}
+.dl-flow {
+  transition: opacity 320ms ease-out;
+}
+.dl-flow path {
+  fill: none;
+  stroke-linecap: round;
+}
+.dl-flow[data-off] {
+  stroke-dasharray: 2 6;
+  opacity: 0.3;
+}
+.dl-flow[data-faint] {
+  opacity: 0.07;
+}
+.dl-lane {
+  color: var(--soft);
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+.dl-lane b {
+  color: var(--ink);
+  font-weight: 750;
+}
+.dl-lane i,
+.dl-chip i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  margin-right: 5px;
+  border-radius: 2px;
+}
+.dl-place {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.dl-place > span {
+  position: relative;
+  overflow: hidden;
+}
+.dl-place:hover > span {
+  outline: 2px solid var(--ink);
+}
+.dl-place:focus-visible {
+  outline: 3px solid var(--focus);
+}
+.dl-place .fn-mark {
+  box-shadow: 0 0 0 2px #ffd83d;
+}
+.dl-gone {
+  display: grid;
+  place-items: center;
+  border: 1.5px dashed var(--control);
+  color: var(--ink);
+  font-weight: 700;
+  pointer-events: none;
+}
+.dl-pile {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.dl-pile i {
+  flex: 1;
+}
+.dl-split {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: center;
+}

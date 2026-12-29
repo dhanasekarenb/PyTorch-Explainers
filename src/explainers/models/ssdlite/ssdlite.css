@@ -1,0 +1,99 @@
+.sl-row {
+  justify-content: space-between;
+}
+.sl-row > :last-child {
+  flex: none;
+}
+.sl-pic {
+  overflow: hidden;
+  cursor: crosshair;
+}
+.sl-nine {
+  display: grid;
+  grid-template-columns: repeat(3, 56px);
+  gap: 3px;
+}
+.sl-nine span {
+  display: grid;
+  font: 500 11px/17px var(--mono);
+  text-align: center;
+}
+.sl-nine i {
+  font-style: normal;
+}
+.sl-first {
+  margin: 0 0 8px;
+}
+.sl-mix tr[data-sum] td {
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+}
+.sl-cost {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.sl-cost th,
+.sl-cost td {
+  padding: 7px 10px 7px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.sl-cost thead th {
+  padding-top: 0;
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 500;
+}
+.sl-cost small {
+  display: block;
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 400;
+}
+.sl-cost td:last-child {
+  width: 170px;
+  padding-right: 0;
+}
+.sl-bill td {
+  width: 150px;
+}
+.sl-bar {
+  display: block;
+  height: 8px;
+  margin-top: 5px;
+  background: var(--control);
+  transform-origin: left;
+}
+.sl-bar[data-real] {
+  background: var(--ink);
+}
+.sl-strip {
+  display: grid;
+  grid-template-columns: 56px 1fr 84px;
+  gap: 5px 10px;
+  align-items: center;
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--panel);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+.sl-strip:hover,
+.sl-strip[data-on] {
+  outline: 2px solid var(--ink);
+}
+.sl-strip b {
+  grid-column: 1 / -1;
+}
+.sl-strip .sl-bar {
+  margin: 0;
+}
+.sl-strip .sl-line {
+  display: contents;
+}

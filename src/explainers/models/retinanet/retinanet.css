@@ -1,0 +1,99 @@
+.rt-plot label {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+}
+.rt-plot output {
+  font: 600 13px/1 var(--mono);
+}
+.rt-plot input {
+  width: 100%;
+  margin: 0;
+}
+.rt-plot svg {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+.rt-plot text {
+  fill: var(--soft);
+  font-size: 11px;
+}
+.rt-axis,
+.rt-plain,
+.rt-focal {
+  fill: none;
+  stroke: var(--control);
+}
+.rt-plain {
+  stroke: var(--soft);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+.rt-focal {
+  stroke: var(--share);
+  stroke-width: 3;
+}
+.rt-table {
+  width: 100%;
+  margin-top: 6px;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.rt-table th,
+.rt-table td {
+  padding: 4px 10px 4px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 400;
+  text-align: left;
+}
+.rt-table thead th {
+  color: var(--soft);
+  font-size: 12px;
+}
+.rt-table td:nth-child(n + 3) {
+  width: 120px;
+}
+.rt-bar {
+  display: block;
+  height: 5px;
+  margin-top: 2px;
+  background: var(--share);
+  transform-origin: left;
+}
+.rt-strip {
+  display: grid;
+  grid-template-columns: 74px 1fr 44px;
+  gap: 5px 10px;
+  align-items: center;
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--panel);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+.rt-strip:hover,
+.rt-strip[data-on] {
+  outline: 2px solid var(--ink);
+}
+.rt-strip b,
+.rt-strip small {
+  grid-column: 1 / -1;
+}
+.rt-strip small {
+  color: var(--soft);
+  font-size: 12px;
+}
+.rt-strip > span {
+  display: contents;
+}
+.rt-strip .rt-bar {
+  height: 8px;
+  margin: 0;
+}

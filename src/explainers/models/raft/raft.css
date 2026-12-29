@@ -1,0 +1,426 @@
+.rf-pairs .xp-choice button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: none;
+  line-height: 0;
+  overflow: hidden;
+  opacity: 0.55;
+}
+.rf-pairs .xp-choice button:hover,
+.rf-pairs .xp-choice button[aria-checked='true'] {
+  opacity: 1;
+}
+.rf-pairs .xp-choice button[aria-checked='true'] {
+  border-color: var(--ink);
+}
+.rf-pairs canvas {
+  width: 60px;
+  height: 40px;
+}
+.rf-made {
+  font-size: 0.9375rem;
+}
+
+/* Pictures */
+.rf-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.rf-canvas--cells {
+  image-rendering: pixelated;
+}
+.rf-frame {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  outline: 1px solid var(--line);
+  overflow: hidden;
+}
+button.rf-frame {
+  cursor: pointer;
+}
+button.rf-frame:hover {
+  outline: 2px solid var(--ink);
+}
+button.rf-frame:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.rf-over {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.rf-over path {
+  fill: none;
+  stroke: #14181f;
+  stroke-width: 1.5;
+}
+.rf-over circle {
+  fill: #14181f;
+}
+.rf-spot {
+  position: absolute;
+  min-width: 7px;
+  min-height: 7px;
+  outline: 2px solid #14181f;
+  box-shadow: 0 0 0 4px var(--mark);
+  pointer-events: none;
+}
+.rf-spot[data-soft] {
+  outline: 1.5px dashed #fff;
+  outline-offset: 5px;
+  box-shadow: none;
+}
+.rf-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border: 2px solid #14181f;
+  border-radius: 50%;
+  background: var(--mark);
+  pointer-events: none;
+}
+
+/* Board */
+.rf-box {
+  display: grid;
+  place-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+.rf-box b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.rf-box:hover {
+  background: var(--sunk);
+}
+.rf-side {
+  color: var(--soft);
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+.rf-times {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--ink);
+  border-radius: 5px;
+  background: var(--panel);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+}
+.rf-loop {
+  display: flex;
+  align-items: baseline;
+  align-content: start;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1.5px solid var(--control);
+  border-radius: 14px;
+  color: var(--soft);
+  pointer-events: none;
+}
+.rf-loop b {
+  color: var(--ink);
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.rf-wheel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--soft);
+  font-size: 12px;
+}
+.rf-bars {
+  display: block;
+  overflow: visible;
+}
+.rf-bars text {
+  fill: var(--soft);
+  font-size: 11px;
+  text-anchor: middle;
+}
+.rf-bars text[data-strong] {
+  fill: var(--ink);
+  font-weight: 700;
+}
+.rf-bars .rf-bar-value {
+  fill: var(--ink);
+  font-family: var(--mono);
+}
+.rf-bar {
+  fill: var(--share);
+  opacity: 0.4;
+}
+g[data-now] > .rf-bar {
+  opacity: 1;
+}
+
+/* Cards */
+.rf-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.rf-row--top {
+  align-items: center;
+  margin-top: 10px;
+}
+.rf-shown {
+  display: grid;
+  flex: none;
+  justify-items: center;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: center;
+}
+.rf-shown > :first-child {
+  margin-bottom: 5px;
+}
+.rf-shown b {
+  color: var(--ink);
+  font-size: 13px;
+}
+.rf-pic {
+  position: relative;
+  overflow: hidden;
+  outline: 1px solid var(--line);
+  touch-action: pan-x pan-y;
+}
+.rf-pic:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.rf-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-bottom: 12px;
+}
+.rf-tabs .xp-choice button {
+  min-width: 0;
+  min-height: 30px;
+  padding: 2px 11px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.rf-tabs .xp-label {
+  font-size: 13px;
+}
+.rf-kernel {
+  display: grid;
+  grid-template-columns: repeat(7, 45px);
+  gap: 2px;
+}
+.rf-kernel span {
+  display: grid;
+  font: 500 10.5px/14px var(--mono);
+  text-align: center;
+}
+.rf-kernel i,
+.rf-seven i {
+  font-style: normal;
+}
+.rf-seven {
+  display: grid;
+  grid-template-columns: repeat(7, 39px);
+  gap: 2px;
+}
+.rf-seven i {
+  font: 500 11.5px/30px var(--mono);
+  text-align: center;
+}
+.rf-seven i[data-now] {
+  outline: 2.5px solid var(--ink);
+}
+.rf-eq {
+  margin-top: 10px;
+  font: 500 13px/1.7 var(--mono);
+  text-align: center;
+}
+.rf-eq--side {
+  flex: 1;
+  margin: 0;
+}
+.rf-eq b {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--mark);
+  color: var(--mark-ink);
+  white-space: nowrap;
+}
+.rf-list {
+  display: grid;
+  flex: 1;
+  gap: 6px;
+}
+.rf-list p {
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.rf-list p:last-child {
+  border: 0;
+}
+.rf-code {
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  align-items: center;
+  margin-top: 6px;
+  color: var(--soft);
+  font-size: 12.5px;
+}
+.rf-code > div {
+  position: relative;
+  height: 20px;
+  cursor: crosshair;
+}
+.rf-table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+  font: 500 12.5px/1.25 var(--mono);
+}
+.rf-row--top .rf-table {
+  width: 350px;
+  margin: 0;
+}
+.rf-table--gap {
+  margin-top: 12px;
+}
+.rf-table th,
+.rf-table td {
+  padding: 2.5px 0 2.5px 8px;
+  text-align: right;
+}
+.rf-table th {
+  color: var(--soft);
+  font: 500 12.5px/1.25 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.rf-table th:first-child,
+.rf-table td:first-child {
+  padding-left: 4px;
+  font-family: 'Atkinson Hyperlegible Next Variable', sans-serif;
+  text-align: left;
+}
+.rf-table tr[data-now] td {
+  background: var(--sunk);
+}
+.rf-table tr[data-sum] > * {
+  padding-top: 5px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+.rf-tile {
+  display: inline-block;
+  min-width: 52px;
+  padding: 3px 5px;
+  font: 500 12px/1.1 var(--mono);
+  text-align: center;
+}
+.rf-in {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+}
+.rf-in li {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.rf-in b {
+  font-family: var(--mono);
+}
+.rf-slider {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.rf-shift {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--sunk);
+}
+.rf-shift > div {
+  width: 100%;
+  height: 100%;
+}
+.rf-sizes {
+  width: 180px;
+  border-collapse: collapse;
+  font: 500 12px/1.25 var(--mono);
+}
+.rf-sizes th {
+  font-weight: 500;
+  text-align: left;
+}
+.rf-sizes td {
+  text-align: right;
+}
+.rf-sizes tr[data-now] > * {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.rf-verdict {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* Article */
+.rf-scroll {
+  overflow-x: auto;
+}
+.rf-facts {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.rf-facts th,
+.rf-facts td {
+  padding: 0.55rem 0.75rem 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+.rf-facts thead th {
+  white-space: normal;
+}
+@media (max-width: 760px) {
+  .rf-made {
+    display: none;
+  }
+  .rf-board .nx-card-head {
+    max-width: 536px;
+  }
+}

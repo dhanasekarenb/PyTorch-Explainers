@@ -1,0 +1,368 @@
+/* The whole-network view. Quiet white board, black title bar, colour only in values and flows. */
+.nx {
+  --board: #fafafa;
+  --wire: #d9dce1;
+  --wire-on: #4b5563;
+  min-height: 100vh;
+  background: var(--panel);
+}
+[data-theme='dark'] .nx {
+  --board: #14181f;
+  --wire: #2f3743;
+  --wire-on: #b6c0cd;
+}
+.nx-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem 1rem;
+  min-height: 3.1rem;
+  padding: 0.3rem 1.25rem;
+  background: #1f2126;
+  color: #fff;
+}
+.nx-bar h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.nx-bar p {
+  color: #d5d9df;
+  font-size: 1.0625rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nx-bar nav {
+  display: flex;
+  gap: 1.1rem;
+  margin-left: auto;
+}
+.nx-bar nav > * {
+  padding: 0.5rem 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 0.9375rem;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+.nx-bar :focus-visible {
+  outline-color: #ffd83d;
+}
+.nx-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.25rem;
+  min-height: 3.4rem;
+  padding: 0.4rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+.nx-controls-kind {
+  margin-left: auto;
+}
+
+.nx-stage {
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: var(--board);
+  border-bottom: 1px solid var(--line);
+}
+.nx-stage-size {
+  margin: 0 auto;
+  /* clip, not hidden: a hidden box can still be scrolled when a part gets focus, which shifts the board. */
+  overflow: clip;
+}
+.nx-board {
+  position: relative;
+  transform-origin: 0 0;
+  font-size: 13px;
+  line-height: 1.3;
+}
+.nx-at {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition:
+    transform 520ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 320ms ease-out;
+}
+.nx-at[data-dim] {
+  opacity: 0.13;
+}
+.nx-at[data-hidden] {
+  opacity: 0;
+  visibility: hidden;
+}
+.nx-label {
+  display: grid;
+  justify-items: center;
+  color: var(--soft);
+  text-align: center;
+}
+.nx-label b {
+  font-size: 13px;
+  font-weight: 500;
+}
+.nx-label small {
+  display: block;
+  font-size: 11px;
+}
+.nx-label button {
+  padding: 2px 8px;
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  cursor: pointer;
+}
+.nx-label button:hover {
+  background: var(--sunk);
+}
+.nx-label--strong {
+  color: var(--ink);
+}
+.nx-label--strong b {
+  font-weight: 750;
+}
+.nx-note {
+  color: var(--soft);
+  font-size: 12px;
+  font-style: italic;
+}
+.nx-note b {
+  color: var(--ink);
+}
+
+.nx-pixels {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+.nx-neuron {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: var(--panel);
+  outline: 1px solid transparent;
+}
+button.nx-neuron {
+  cursor: pointer;
+}
+button.nx-neuron:hover,
+.nx-neuron[data-active] {
+  outline: 2px solid var(--ink);
+}
+.nx-neuron:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.nx-window {
+  position: absolute;
+  min-width: 3px;
+  min-height: 3px;
+  outline: 1.5px solid var(--ink);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--mark) 75%, transparent);
+  pointer-events: none;
+}
+
+.nx-wires {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+.nx-wires--over {
+  pointer-events: none;
+}
+.nx-wire {
+  fill: none;
+  stroke: var(--wire);
+  stroke-width: 1;
+  transition:
+    opacity 320ms ease-out,
+    stroke 160ms ease-out;
+}
+.nx-wire[data-state='on'] {
+  stroke: var(--wire-on);
+  stroke-width: 1.5;
+}
+.nx-wire[data-state='off'] {
+  opacity: 0.12;
+}
+.nx-wire[data-flow] {
+  stroke-dasharray: 5 4;
+  animation: nx-flow 700ms linear infinite;
+}
+@keyframes nx-flow {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+
+.nx-card {
+  z-index: 5;
+  /* Its own layer: on the board's layer Chromium can cut a line of text in two where its drawing tiles meet. */
+  backface-visibility: hidden;
+  padding: 12px 16px 14px;
+  border-radius: 10px;
+  background: var(--panel);
+  box-shadow: 0 8px 28px rgb(15 20 30 / 0.2);
+  font-size: 14px;
+}
+[data-theme='dark'] .nx-card {
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.55);
+  outline: 1px solid var(--line);
+}
+.nx-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.nx-card-head h2 {
+  flex: 1;
+  font-size: 18px;
+}
+.nx-card-play {
+  min-height: 28px;
+  padding: 2px 10px;
+  border: 1px solid var(--control);
+  border-radius: 7px;
+  background: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+.nx-close {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  cursor: pointer;
+}
+.nx-close:hover,
+.nx-card-play:hover {
+  background: var(--sunk);
+}
+.nx-card-foot {
+  margin-top: 10px;
+  color: var(--soft);
+  font-size: 13px;
+}
+
+.nx-tour {
+  position: fixed;
+  z-index: 20;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  display: grid;
+  gap: 0.6rem;
+  width: min(23rem, calc(100vw - 2.5rem));
+  padding: 1rem 1.1rem;
+  border-radius: 12px;
+  background: var(--panel);
+  box-shadow: 0 10px 36px rgb(15 20 30 / 0.28);
+  font-size: 0.9688rem;
+  line-height: 1.5;
+}
+[data-theme='dark'] .nx-tour {
+  box-shadow: 0 10px 36px rgb(0 0 0 / 0.6);
+  outline: 1px solid var(--line);
+}
+.nx-tour[data-left] {
+  right: auto;
+  left: 1.25rem;
+}
+.nx-tour h2 {
+  flex: 1;
+  font-size: 1.125rem;
+}
+.nx-tour-head,
+.nx-tour-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.nx-tour-text {
+  min-height: 5.5rem;
+}
+.nx-tour-foot span {
+  color: var(--soft);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+.nx-tour-open {
+  position: fixed;
+  z-index: 20;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  min-height: 2.75rem;
+  padding: 0.4rem 1.1rem;
+  border: 0;
+  border-radius: 10px;
+  background: #1f2126;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+[data-theme='dark'] .nx-tour-open {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.nx-article {
+  display: grid;
+  gap: 1rem;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem 8rem;
+}
+.nx-article h2 {
+  margin-top: 1.75rem;
+  font-size: 1.75rem;
+}
+.nx-article h2:first-child {
+  margin-top: 0;
+}
+.nx-credit {
+  margin-top: 2rem;
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+[data-reduced-motion] .nx-wire[data-flow] {
+  animation: none;
+}
+@media (max-width: 760px) {
+  .nx-bar {
+    flex-wrap: wrap;
+  }
+  .nx-bar p {
+    display: none;
+  }
+  .nx-bar nav {
+    gap: 0.8rem;
+    margin-left: 0;
+    width: 100%;
+  }
+  .nx-tour,
+  .nx-tour[data-left] {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    width: auto;
+  }
+  .nx-tour-text {
+    min-height: 0;
+  }
+}

@@ -1,0 +1,88 @@
+.wh-side {
+  display: grid;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.wh-side p {
+  margin: 0;
+}
+.wh-side b {
+  display: block;
+  font-size: 13px;
+}
+.wh-side mark,
+.wh-text mark {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.wh-mid {
+  text-align: center;
+}
+.wh-turn > * ,
+.wh-turn {
+  writing-mode: horizontal-tb;
+}
+.wh-turn {
+  rotate: -90deg;
+}
+.wh-see {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.4;
+  opacity: 0.75;
+}
+.wh-see--now {
+  stroke-dasharray: 4 4;
+}
+.wh-heads {
+  display: grid;
+  grid-template-columns: 58px repeat(6, 78px);
+  align-items: center;
+  gap: 6px 10px;
+  color: var(--soft);
+  font-size: 13px;
+}
+.wh-heads button {
+  position: relative;
+}
+.wh-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+.wh-row input[type='range'] {
+  flex: 1;
+  min-width: 120px;
+}
+.wh-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.wh-table :is(th, td) {
+  padding: 7px 12px 7px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.wh-table th {
+  color: var(--soft);
+  font-size: 13px;
+  white-space: nowrap;
+}
+.wh-text {
+  margin: 8px 0;
+  font-size: 15px;
+}
+.wh-wide .xp-grid {
+  height: 22px;
+  aspect-ratio: auto !important;
+}
+.wh-wide .xp-grid canvas {
+  height: 100%;
+}

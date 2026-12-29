@@ -1,0 +1,1 @@
+{"arrays":{"mel":{"lo":0.12206489592790604,"hi":1.0,"offset":0,"shape":[80,135],"type":"u16"},"streams":{"offset":21600,"shape":[11,10,135],"type":"f32"},"helpers":{"offset":81000,"shape":[4,5,135],"type":"f32"},"unsure.dice":{"offset":91800,"shape":[135],"type":"f32"},"unsure.sure":{"offset":92340,"shape":[135],"type":"f32"}},"meta":{}}

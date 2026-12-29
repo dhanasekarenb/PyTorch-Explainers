@@ -1,0 +1,172 @@
+.yo-frame {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  background: rgb(114 114 114);
+}
+.yo-frame img {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.yo-frame img[data-faded] {
+  opacity: 0.6;
+}
+.yo-frame svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.yo-lines {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.35);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.yo-cell {
+  fill: rgb(255 216 61 / 0.35);
+  stroke: #ffd83d;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.yo-dot {
+  fill: #ffd83d;
+  stroke: #14181f;
+  stroke-width: 1.5;
+}
+.yo-grid {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.yo-grid b {
+  font-size: 14.5px;
+}
+.yo-grid .xp-btn {
+  padding: 2px 10px;
+  min-height: 0;
+  font-size: 12.5px;
+}
+.yo-heat {
+  position: relative;
+}
+.yo-heat[data-out] {
+  opacity: 0.25;
+}
+.yo-list {
+  display: grid;
+  gap: 5px;
+}
+.yo-list button {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 12px;
+  align-items: baseline;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 13.5px;
+  text-align: left;
+  cursor: pointer;
+}
+.yo-list button:hover,
+.yo-list button[data-on] {
+  border-color: var(--ink);
+}
+.yo-list span {
+  font-family: var(--mono);
+}
+.yo-list small,
+.yo-list p {
+  margin: 0;
+  color: var(--soft);
+  font-size: 12.5px;
+}
+.yo-side {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.yo-side p {
+  margin: 0;
+}
+.yo-text td,
+.yo-text td:first-child {
+  font-family: 'Atkinson Hyperlegible Next Variable', sans-serif;
+}
+.yo-text [data-lost] {
+  color: var(--neg);
+  font-weight: 700;
+}
+.yo-text tr[data-now] td {
+  background: var(--sunk);
+}
+.yo-px {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  width: 132px;
+}
+.yo-px span {
+  display: grid;
+  place-items: center;
+  height: 22px;
+  font: 700 10.5px/1 var(--mono);
+}
+.yo-four {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.yo-four > div {
+  display: grid;
+  grid-template-columns: repeat(3, 20px);
+}
+.yo-four span {
+  height: 20px;
+}
+.yo-nine {
+  display: grid;
+  grid-template-columns: repeat(3, 58px);
+  gap: 3px;
+}
+.yo-nine span {
+  border-radius: 3px;
+  font: 500 12px/28px var(--mono);
+  text-align: center;
+}
+.yo-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.yo-calc {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 18px;
+}
+.yo-gap {
+  margin-top: 10px;
+}
+.yo-left {
+  text-align: left;
+}
+/* The invisible map over the photo that takes the pointer. */
+.yo-pick {
+  position: absolute;
+  inset: 0;
+}
+.yo-pick canvas,
+.yo-pick .un-mark {
+  opacity: 0;
+}
+.yo-text td:first-child {
+  white-space: nowrap;
+}

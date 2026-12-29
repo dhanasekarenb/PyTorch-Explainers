@@ -1,0 +1,100 @@
+.rx-lane {
+  border: 1.5px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+}
+.rx-lane[data-off] {
+  border-style: dashed;
+  background: repeating-linear-gradient(45deg, transparent 0 7px, color-mix(in srgb, var(--ink) 13%, transparent) 7px 9px);
+}
+.rx-lane-name {
+  color: var(--soft);
+  font-size: 11.5px;
+  line-height: 14px;
+  text-align: center;
+  white-space: nowrap;
+}
+.rx-lane-name b {
+  color: var(--ink);
+}
+.rx-strip,
+.rx-reads > span {
+  display: grid;
+  grid-template-columns: repeat(32, 1fr);
+  gap: 2px;
+}
+.rx-strip i,
+.rx-reads i {
+  height: 13px;
+  border: 1px solid var(--control);
+  background: color-mix(in srgb, var(--ink) 8%, var(--panel));
+}
+.rx-strip i[data-drawn],
+.rx-reads i[data-own] {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.rx-strip i[data-off] {
+  align-self: end;
+  height: 3px;
+}
+.rx-reads {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 13.5px;
+}
+.rx-groups {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  gap: 6px 4px;
+}
+.rx-groups button {
+  display: grid;
+  gap: 2px;
+  justify-items: center;
+  padding: 3px 3px 2px;
+  border: 1.5px solid transparent;
+  border-radius: 6px;
+  background: none;
+  color: var(--soft);
+  font-size: 12px;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.rx-groups button:hover,
+.rx-groups button[aria-pressed='true'] {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.rx-groups button[aria-pressed='true'] {
+  background: var(--mark);
+  color: var(--mark-ink);
+}
+.rx-groups span {
+  position: relative;
+  width: 100%;
+  height: 58px;
+  background: var(--sunk);
+  overflow: hidden;
+}
+.rx-groups i {
+  position: absolute;
+  inset: 0;
+  background: var(--share);
+  transform-origin: bottom;
+}
+.rx-groups span b {
+  position: absolute;
+  inset: 4px 0 auto;
+  margin: auto;
+  width: 18px;
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 18px;
+  text-align: center;
+}
