@@ -14,7 +14,7 @@ const base = only[0]?.startsWith('http') ? only.shift().replace(/\/$/, '') : 'ht
 const todo = Object.entries(crop).filter(([id]) => !only.length || only.includes(id));
 const shoot = async ([id, [x, y, w]]) => {
     const p = await b.newPage({ viewport: { width: 1440, height: 900 }, colorScheme: 'light' });
-    await p.goto(`${base}/#/${id}`);
+    await p.goto(`${base}/${id}/`);
     await p.getByRole('button', { name: 'Close the tour' }).click();
     await p.waitForTimeout(1200);
     const r = await p.locator('.nx-stage-size').boundingBox();

@@ -368,7 +368,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       <Intro photo={photo} credit={credit}>
         <p>
           Wide ResNet names what is in a picture. Sergey Zagoruyko and Nikos Komodakis presented the idea in the paper “Wide Residual Networks” in 2016.
-          At that time people made <a href="#/resnet">ResNets</a> better by stacking more layers, up to a thousand. The authors asked what happens
+          At that time people made <a href="/resnet/">ResNets</a> better by stacking more layers, up to a thousand. The authors asked what happens
           if you use fewer layers and give each one more maps.
         </p>
         <p>
@@ -380,7 +380,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       <p>
         The weights of a layer are the maps it reads times the maps it makes, times 9 for a 3×3 filter. The 1×1 layers of a block have one side in
         the middle, so they double. The 3×3 layer has both sides in the middle, so it becomes four times as large. In total the network has{' '}
-        {millions(wide.params)} weights and ResNet-50 has {millions(plain.params)}: {num(wide.params / plain.params, 1)} times as many. <a href="#/resnext">ResNeXt</a> also doubles the
+        {millions(wide.params)} weights and ResNet-50 has {millions(plain.params)}: {num(wide.params / plain.params, 1)} times as many. <a href="/resnext/">ResNeXt</a> also doubles the
         middle, but splits it into groups to keep the cost down.
       </p>
       <h2>The networks of the paper are different</h2>

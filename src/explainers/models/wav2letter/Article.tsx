@@ -64,8 +64,8 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/wav2vec2">Wav2Vec2</a> also starts from raw sound, but adds attention over the whole recording. <a href="#/deepspeech">DeepSpeech</a> and{' '}
-        <a href="#/conformer">Conformer</a> learned the same digits here in other ways. For convolutions on pictures, see <a href="#/alexnet">AlexNet</a>.
+        <a href="/wav2vec2/">Wav2Vec2</a> also starts from raw sound, but adds attention over the whole recording. <a href="/deepspeech/">DeepSpeech</a> and{' '}
+        <a href="/conformer/">Conformer</a> learned the same digits here in other ways. For convolutions on pictures, see <a href="/alexnet/">AlexNet</a>.
       </p>
       <h2>Recordings</h2>
       <DigitCredit />

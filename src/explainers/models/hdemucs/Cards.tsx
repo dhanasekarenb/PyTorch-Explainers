@@ -203,7 +203,7 @@ function ListenCard(p: Props) {
       <Pick name="Head" value={spot.head} count={m.heads} onChange={(v) => pick({ head: v })} />
       <Moment {...p} />
       <p className="nx-card-foot">
-        Just before this, an <a href="#/lstm">LSTM</a> reads the piece in both directions. This is the first of four places in the model with such a pair. More about attention: <a href="#/transformer">Transformer</a>.
+        Just before this, an <a href="/lstm/">LSTM</a> reads the piece in both directions. This is the first of four places in the model with such a pair. More about attention: <a href="/transformer/">Transformer</a>.
       </p>
     </Card>
   );

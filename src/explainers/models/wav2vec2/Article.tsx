@@ -74,13 +74,13 @@ export function Article({ meta: m }: { meta: Meta }) {
       <p>
         It writes only capital letters, without commas or full stops. It has no dictionary, so it can write words that do not exist, as you can
         see when you silence a moment. It hears the whole recording before it answers. For a model that writes while you talk, see{' '}
-        <a href="#/rnnt">RNN-T</a> and <a href="#/emformer">Emformer</a>.
+        <a href="/rnnt/">RNN-T</a> and <a href="/emformer/">Emformer</a>.
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/hubert">HuBERT</a> has the same layers and learns with another game. <a href="#/transformer">Transformer</a> and{' '}
-        <a href="#/vit">Vision Transformer</a> show attention on words and pictures. <a href="#/wav2letter">Wav2Letter</a>,{' '}
-        <a href="#/deepspeech">DeepSpeech</a> and <a href="#/conformer">Conformer</a> use the same CTC rule.
+        <a href="/hubert/">HuBERT</a> has the same layers and learns with another game. <a href="/transformer/">Transformer</a> and{' '}
+        <a href="/vit/">Vision Transformer</a> show attention on words and pictures. <a href="/wav2letter/">Wav2Letter</a>,{' '}
+        <a href="/deepspeech/">DeepSpeech</a> and <a href="/conformer/">Conformer</a> use the same CTC rule.
       </p>
       <h2>Recordings</h2>
       <SpeechCredit />

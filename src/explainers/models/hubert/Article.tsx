@@ -24,7 +24,7 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>How is it different from Wav2Vec2?</h2>
       <p>
-        The layers are the same: seven convolutions and 12 Transformer blocks. The game is different. <a href="#/wav2vec2">Wav2Vec2</a> has to
+        The layers are the same: seven convolutions and 12 Transformer blocks. The game is different. <a href="/wav2vec2/">Wav2Vec2</a> has to
         pick the right piece out of several and learns its set of pieces along the way. HuBERT gets fixed answers that were made before the
         training, so its task is a plain choice from a list.
       </p>
@@ -60,8 +60,8 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/wav2vec2">Wav2Vec2</a> shows the same layers with a letter layer on top. <a href="#/transformer">Transformer</a> explains
-        attention, which every block uses. <a href="#/rnnt">RNN-T</a> and <a href="#/emformer">Emformer</a> write text while you speak.
+        <a href="/wav2vec2/">Wav2Vec2</a> shows the same layers with a letter layer on top. <a href="/transformer/">Transformer</a> explains
+        attention, which every block uses. <a href="/rnnt/">RNN-T</a> and <a href="/emformer/">Emformer</a> write text while you speak.
       </p>
       <h2>Recordings</h2>
       <SpeechCredit />

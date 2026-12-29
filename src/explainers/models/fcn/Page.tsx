@@ -267,7 +267,7 @@ function Reading({ model, id, classes }: { model: Pack<ModelMeta>; id: string; c
         end the model enlarges once, by 8, with a plain mix of four neighbours.
       </p>
       <p>
-        <a href="#/lraspp">LRASPP</a> does add an earlier, sharper map at the end. <a href="#/deeplabv3">DeepLabV3</a> is all about filters with gaps.
+        <a href="/lraspp/">LRASPP</a> does add an earlier, sharper map at the end. <a href="/deeplabv3/">DeepLabV3</a> is all about filters with gaps.
       </p>
       <h2>The numbers</h2>
       <div className="fn-scroll">

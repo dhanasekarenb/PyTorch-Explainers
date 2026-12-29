@@ -59,8 +59,8 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/rnn">RNN</a> explains a memory that is carried along. <a href="#/emformer">Emformer</a> is made for listening live. <a href="#/wav2letter">Wav2Letter</a> and{' '}
-        <a href="#/conformer">Conformer</a> learned the same digits here in other ways.
+        <a href="/rnn/">RNN</a> explains a memory that is carried along. <a href="/emformer/">Emformer</a> is made for listening live. <a href="/wav2letter/">Wav2Letter</a> and{' '}
+        <a href="/conformer/">Conformer</a> learned the same digits here in other ways.
       </p>
       <h2>Recordings</h2>
       <DigitCredit />

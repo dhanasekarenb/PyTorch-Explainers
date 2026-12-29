@@ -149,7 +149,7 @@ function BlockCard(p: Props) {
       <Pick name="Block" value={b} count={BLOCKS} onChange={(v) => pick({ block: v })} />
       <Moment {...p} />
       <p className="ct-card-note">
-        Around this step, the block first widens 128 rows to 512 and then makes 128 again. The result is added to what came in, as in a <a href="#/resnet">ResNet shortcut</a>.
+        Around this step, the block first widens 128 rows to 512 and then makes 128 again. The result is added to what came in, as in a <a href="/resnet/">ResNet shortcut</a>.
       </p>
       <p className="nx-card-foot">Eight blocks with gaps from 1 to 128 make one round. Three rounds reach 1,531 steps: 765 before and 765 after.</p>
     </Card>

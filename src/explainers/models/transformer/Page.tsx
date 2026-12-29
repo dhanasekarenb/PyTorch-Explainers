@@ -346,7 +346,7 @@ function Article({ meta: m }: { meta: Meta }) {
       </p>
       <p>
         The <b>Vision Transformer</b> is an encoder too. Its tokens are small squares of a picture. You can try one on the{' '}
-        <a href="#/vit">ViT page</a>.
+        <a href="/vit/">ViT page</a>.
       </p>
       <h2>How to use this page</h2>
       <p>

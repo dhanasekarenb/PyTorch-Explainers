@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react';
-import { loadPack, type Pack } from '../engine/pack';
+import { loadPack, peekPack, type Pack } from '../engine/pack';
 import type { Kind } from '../catalog';
 import { colorOf, css, inkOn, maxAbs, num, pct, type Scale } from './color';
+import { AUTHOR, REPO } from '../seo';
 import { useTheme } from './theme';
 
 export * from './color';
@@ -9,11 +10,11 @@ export { reducedMotion, useTheme } from './theme';
 
 /** Loads exported data. While it is missing, render `gate`. */
 export function usePack<M>(path: string): { pack: Pack<M> | null; gate: ReactNode } {
-  const [state, set] = useState<{ path: string; pack?: Pack<M>; failed?: boolean }>({ path });
+  const [state, set] = useState<{ path: string; pack?: Pack<M>; failed?: boolean }>(() => ({ path, pack: peekPack<M>(path) }));
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     let on = true;
-    set({ path });
+    set({ path, pack: peekPack<M>(path) });
     loadPack<M>(path).then(
       (pack) => on && set({ path, pack }),
       () => on && set({ path, failed: true }),
@@ -39,6 +40,18 @@ export function usePack<M>(path: string): { pack: Pack<M> | null; gate: ReactNod
         </p>
       ),
   };
+}
+
+/** The end of every page: who made it, and where to find more. */
+export function Footer() {
+  return (
+    <footer className="xp-foot">
+      <p>
+        Made by {AUTHOR.name}. <a href={AUTHOR.url}>Explore my GitHub</a> for more projects, or read the{' '}
+        <a href={REPO}>source code of this site</a>.
+      </p>
+    </footer>
+  );
 }
 
 const KIND: Record<Kind, string> = { live: 'Live', recorded: 'Recorded', structure: 'Structure only' };

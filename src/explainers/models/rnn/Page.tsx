@@ -572,8 +572,8 @@ function Article({ pack }: { pack: Pack<RnnMeta> }): ReactNode {
       </p>
       <h2>How LSTM and GRU answered it</h2>
       <p>
-        Both add gates: numbers from 0 to 1 that decide what to keep. An <a href="#/lstm">LSTM</a> has a second memory that is changed by
-        adding, so a value can pass many steps almost untouched. A <a href="#/gru">GRU</a> does a similar thing with one memory and fewer gates.
+        Both add gates: numbers from 0 to 1 that decide what to keep. An <a href="/lstm/">LSTM</a> has a second memory that is changed by
+        adding, so a value can pass many steps almost untouched. A <a href="/gru/">GRU</a> does a similar thing with one memory and fewer gates.
         This makes long memory easier to learn, but does not promise it.
       </p>
       <h2>What this model is</h2>

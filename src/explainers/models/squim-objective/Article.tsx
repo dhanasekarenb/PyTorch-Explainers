@@ -27,7 +27,7 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <p>
         SQUIM learned to guess the three results from the noisy sound alone. “Objective” means that it copies formulas. Its sister,{' '}
-        <a href="#/squim-subjective">SQUIM Subjective</a>, copies the opinion of people.
+        <a href="/squim-subjective/">SQUIM Subjective</a>, copies the opinion of people.
       </p>
       <h2>How to use this page</h2>
       <p>
@@ -86,7 +86,7 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <h2>Go on</h2>
       <p>
-        <a href="#/conv-tasnet">Conv-TasNet</a> pulls voices apart, and SI-SDR is how we measured it. <a href="#/lstm">LSTM</a> shows the
+        <a href="/conv-tasnet/">Conv-TasNet</a> pulls voices apart, and SI-SDR is how we measured it. <a href="/lstm/">LSTM</a> shows the
         memory used here.
       </p>
       <h2>Sources</h2>

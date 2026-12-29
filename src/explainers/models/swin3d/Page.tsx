@@ -387,11 +387,11 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
     <>
       <h2>What is Video Swin?</h2>
       <p>
-        Video Swin is a Transformer that names the action in a video. It takes the idea of <a href="#/swin">Swin</a>, small windows that move, and adds time to it. Ze Liu and colleagues described it in “Video Swin Transformer”.
+        Video Swin is a Transformer that names the action in a video. It takes the idea of <a href="/swin/">Swin</a>, small windows that move, and adds time to it. Ze Liu and colleagues described it in “Video Swin Transformer”.
       </p>
       <h2>Boxes in space and time</h2>
       <p>
-        A <a href="#/vit">Vision Transformer</a> lets every token look at every other one. For a clip of 50,176 tokens that is far too much work. Video Swin cuts the clip into boxes of 8 steps, 7 rows and 7 columns. Each token compares itself only with the 392 tokens of its own box.
+        A <a href="/vit/">Vision Transformer</a> lets every token look at every other one. For a clip of 50,176 tokens that is far too much work. Video Swin cuts the clip into boxes of 8 steps, 7 rows and 7 columns. Each token compares itself only with the 392 tokens of its own box.
       </p>
       <h2>Why the boxes move</h2>
       <p>
@@ -416,7 +416,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
           <tbody>
             {compare.map((c) => (
               <tr key={c.name}>
-                <th scope="row">{c.page && c.page !== 'swin3d' ? <a href={`#/${c.page}`}>{c.name}</a> : c.name}</th>
+                <th scope="row">{c.page && c.page !== 'swin3d' ? <a href={`/${c.page}/`}>{c.name}</a> : c.name}</th>
                 <td>{million(c.params)}</td>
                 <td>{c.ops.toFixed(1)}</td>
                 <td>{c.frames}</td>
@@ -453,7 +453,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
         We did not choose the moments by hand: from each clip we took the {FRAMES} frames in the middle, at {model.meta.rate} frames a second.
       </p>
       <p>
-        More to explore: <a href="#/mvit">MViT</a> saves work in another way, by pooling. The <a href="#/transformer">Transformer</a> page explains attention with words.
+        More to explore: <a href="/mvit/">MViT</a> saves work in another way, by pooling. The <a href="/transformer/">Transformer</a> page explains attention with words.
       </p>
       <h2>The clips</h2>
       <Credits clips={clips} />

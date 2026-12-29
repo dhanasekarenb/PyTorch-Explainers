@@ -575,7 +575,7 @@ function Article({ m }: { m: Meta }) {
       <h2>What is Llama?</h2>
       <p>
         Llama is a family of language models from Meta, first published in 2023. Its design became a common pattern, and many open models follow it. It does the same job as{' '}
-        <a href="#/gpt2">GPT-2</a>: read a text and give every possible next piece a chance.
+        <a href="/gpt2/">GPT-2</a>: read a text and give every possible next piece a chance.
       </p>
       <h2>Which model runs here</h2>
       <p>
@@ -653,7 +653,7 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>Go on from here</h2>
       <p>
-        <a href="#/moe">Mixture of experts</a> changes the MLP again. <a href="#/t5">T5</a> uses the distance in another way: it adds a learned value to the score.
+        <a href="/moe/">Mixture of experts</a> changes the MLP again. <a href="/t5/">T5</a> uses the distance in another way: it adds a learned value to the score.
       </p>
     </>
   );

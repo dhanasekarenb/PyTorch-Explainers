@@ -581,7 +581,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       </p>
       <h2>How it differs from ResNet</h2>
       <p>
-        <a href="#/resnet">ResNet</a> adds: the new values are summed with the old ones, and the number of maps stays the same inside a stage.
+        <a href="/resnet/">ResNet</a> adds: the new values are summed with the old ones, and the number of maps stays the same inside a stage.
         DenseNet joins: the new maps are placed next to the old ones, and the pile grows. Adding mixes old and new. Joining keeps both, and
         each later layer chooses by its weights what to read.
       </p>

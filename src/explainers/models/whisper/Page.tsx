@@ -5,7 +5,7 @@ import { pct, usePack } from '../../ui';
 import type { CellAt } from '../transformer/Dots';
 import { AttentionCard, NextCard } from '../gpt2/Cards';
 import { chances, crop, pieceList, plain } from '../gpt2/text';
-import { Credit, PlayButton, Volume, useSounds, useStopOn, type Clip, type Piece, type Picture, type Sound } from '../tacotron2/sound';
+import { Credit, PlayButton, makeSound, Volume, useSounds, useStopOn, type Clip, type Piece, type Picture, type Sound } from '../tacotron2/sound';
 import { Net, type Zoom } from './Net';
 import { ConvCard, CrossCard, EncoderCard, Heard, NoiseCard, OffCard, SoundCard, SumCard, TimesCard } from './cards';
 import { STEP, backs, looks, scoresAt, type Meta, type Run } from './run';
@@ -29,6 +29,8 @@ function Loader({ model }: { model: Pack<Meta> }) {
   useEffect(() => {
     if (pack && sounds) setLast({ p: pack, sound: sounds[0] });
   }, [pack, sounds]);
+  // The prerender step only needs the words, so silence will do.
+  if (import.meta.env.SSR && pack) return <Explainer model={model} p={pack} sound={makeSound([new Float32Array(1)], 16000)} r={r} onRun={setR} />;
   if (failed)
     return (
       <div className="xp-page">
@@ -300,7 +302,7 @@ function Article({ m }: { m: Meta }) {
       <h2>What is Whisper?</h2>
       <p>
         Whisper turns speech into text. OpenAI published it in 2022. It learned from 680,000 hours of sound with text from the internet, in many languages. It is a{' '}
-        <a href="#/transformer">Transformer</a> with both halves: one listens, the other writes.
+        <a href="/transformer/">Transformer</a> with both halves: one listens, the other writes.
       </p>
       <h2>Always 30 seconds</h2>
       <p>
@@ -357,7 +359,7 @@ function Article({ m }: { m: Meta }) {
       />
       <h2>Go on from here</h2>
       <p>
-        <a href="#/t5">T5</a> has the same two halves, but reads text. <a href="#/tacotron2">Tacotron 2</a> goes the other way, from text to speech.
+        <a href="/t5/">T5</a> has the same two halves, but reads text. <a href="/tacotron2/">Tacotron 2</a> goes the other way, from text to speech.
       </p>
     </>
   );

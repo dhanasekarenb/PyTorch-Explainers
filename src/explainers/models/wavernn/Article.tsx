@@ -88,7 +88,7 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <h2>Go on</h2>
       <p>
-        <a href="#/tacotron2">Tacotron2</a> makes the picture that goes in here. <a href="#/gru">GRU</a> shows the memory cell step by step.
+        <a href="/tacotron2/">Tacotron2</a> makes the picture that goes in here. <a href="/gru/">GRU</a> shows the memory cell step by step.
       </p>
       <h2>Sources</h2>
       <Credit

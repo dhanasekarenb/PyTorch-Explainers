@@ -10,13 +10,23 @@ The site is a set of plain files made with React, TypeScript and Vite. There is 
 
 ## Addresses
 
-[App.tsx](../src/explainers/App.tsx) reads the part of the address after `#`:
+[App.tsx](../src/explainers/App.tsx) reads the path of the address:
 
-- `/` or `/#/` is the gallery
-- `/#/resnet` is the explainer with the id `resnet`
+- `/` is the gallery
+- `/resnet/` is the explainer with the id `resnet`
 - an unknown id shows a short message with a link back
 
-Everything is one HTML page, so a host needs no special rules for the addresses. If the code of a page does not load, a message with a "Try again" button appears.
+Old addresses such as `/#/resnet` still work: the page changes them to the new form. The build writes a real HTML file for each address, so a host needs no special rules. If the code of a page does not load, a message with a "Try again" button appears.
+
+## What search engines and AI assistants read
+
+The network is drawn by JavaScript, and many crawlers do not run it. So the last step of the build, [prerender.mjs](../tools/prerender.mjs), draws the words of each page (the article and the tour) with [prerender.tsx](../src/explainers/prerender.tsx) and saves them as `dist/<id>/index.html`. When the app has loaded, it takes the place of these words.
+
+Each file also gets its own title, description, address, link preview and structured data. The texts come from the catalog through [seo.ts](../src/explainers/seo.ts), which also holds the address of the site. If the site moves to another domain, change it there and in `public/robots.txt`.
+
+The same step writes `sitemap.xml` and `llms.txt` from the catalog, so a new explainer is listed without extra work. The build stops if a page cannot be drawn or has fewer than 200 words. While drawing there is no real browser: code that runs before the first paint may not use `window`.
+
+`public/preview.jpg` is the picture of the start page in link previews. `node tools/explainers/preview.mjs` makes it again.
 
 ## The data
 

@@ -88,8 +88,8 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/transformer">Transformer</a> explains attention step by step. <a href="#/wav2vec2">Wav2Vec2</a> uses convolutions first and attention after. <a href="#/wav2letter">Wav2Letter</a>{' '}
-        and <a href="#/deepspeech">DeepSpeech</a> learned the same digits here in other ways.
+        <a href="/transformer/">Transformer</a> explains attention step by step. <a href="/wav2vec2/">Wav2Vec2</a> uses convolutions first and attention after. <a href="/wav2letter/">Wav2Letter</a>{' '}
+        and <a href="/deepspeech/">DeepSpeech</a> learned the same digits here in other ways.
       </p>
       <h2>Recordings</h2>
       <DigitCredit />

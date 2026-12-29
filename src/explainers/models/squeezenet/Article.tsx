@@ -36,7 +36,7 @@ export function Reading({ meta, pixels, credit, ms }: { meta: ModelMeta; pixels:
         )}
         <p>
           SqueezeNet is a network that names what is in a picture. It was made to be small. In 2016, Forrest Iandola and others showed that it
-          reaches the accuracy of <a href="#/alexnet">AlexNet</a> on ImageNet with about 50 times fewer weights.
+          reaches the accuracy of <a href="/alexnet/">AlexNet</a> on ImageNet with about 50 times fewer weights.
         </p>
         <p>
           Small networks are quicker to send to a car or a phone, and they fit on chips with little memory. This page is an example: your browser

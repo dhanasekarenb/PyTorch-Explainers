@@ -10,7 +10,7 @@ export function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: str
       <h2>What is Keypoint R-CNN?</h2>
       <p>
         It finds people and shows how they stand. For each person it gives 17 places: nose, eyes, ears, shoulders, elbows, wrists, hips, knees
-        and ankles. It comes from the same 2017 paper as <a href="#/mask-rcnn">Mask R-CNN</a>. The authors wanted to show that their idea is
+        and ankles. It comes from the same 2017 paper as <a href="/mask-rcnn/">Mask R-CNN</a>. The authors wanted to show that their idea is
         general: replace the mask by 17 maps with one hot cell each, and the network finds joints instead of shapes.
       </p>
       <h2>Why heat, and not two numbers?</h2>
@@ -86,8 +86,8 @@ export function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: str
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/faster-rcnn">Faster R-CNN</a> shows the first half in full. <a href="#/mask-rcnn">Mask R-CNN</a> draws shapes the same way.{' '}
-        <a href="#/resnet">ResNet</a> is the backbone.
+        <a href="/faster-rcnn/">Faster R-CNN</a> shows the first half in full. <a href="/mask-rcnn/">Mask R-CNN</a> draws shapes the same way.{' '}
+        <a href="/resnet/">ResNet</a> is the backbone.
       </p>
       <p className="xp-source">Photo: {credit}.</p>
     </>

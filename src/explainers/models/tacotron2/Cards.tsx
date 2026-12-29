@@ -178,7 +178,7 @@ function CodesCard({ at, model, run, letters, spot, pick, onClose }: Props) {
       <Pick name="Drawn number" value={channel} count={10} onChange={(v) => pick({ channel: v })} />
       <Pick name="Letter" value={spot.letter} count={letters.length} onChange={(v) => pick({ letter: v })} show={(v) => `${show(letters[v])}: ${num(data[v], 2)}`} />
       <p className="nx-card-foot">
-        How an LSTM keeps and forgets is the subject of the <a href="#/lstm">LSTM explainer</a>.
+        How an LSTM keeps and forgets is the subject of the <a href="/lstm/">LSTM explainer</a>.
       </p>
     </Card>
   );
@@ -400,7 +400,7 @@ function FinalCard({ at, model, run, t, spot, pick, setFrame, onClose }: Props) 
   return (
     <Card {...at} w={W + 20} title="First draft + correction" onClose={onClose} playing={sweep.playing} onPlay={sweep.toggle}>
       <Say>
-        The fifth layer writes a correction for every band and frame. It is added to the draft, as in a <a href="#/resnet">ResNet shortcut</a>.
+        The fifth layer writes a correction for every band and frame. It is added to the draft, as in a <a href="/resnet/">ResNet shortcut</a>.
       </Say>
       <Sum lines={lines} at={sweep.at} />
       <p className="tc-card-note">Over this whole picture the average correction is {num(size, 2)}.</p>
@@ -429,7 +429,7 @@ function WaveCard({ at, model, run, t, clip, setFrame, onClose }: Props) {
         <PlayButton clip={clip} name="the sentence">
           Play the sentence
         </PlayButton>
-        <a href="#/wavernn">See how WaveRNN does it</a>
+        <a href="/wavernn/">See how WaveRNN does it</a>
       </div>
     </Card>
   );

@@ -38,7 +38,7 @@ export function Article({ meta }: { meta: GruMeta }) {
       </p>
       <h2>How it differs from an LSTM</h2>
       <p>
-        An <a href="#/lstm">LSTM</a> has three gates and carries two things: a memory and an output. A GRU has two gates and carries one
+        An <a href="/lstm/">LSTM</a> has three gates and carries two things: a memory and an output. A GRU has two gates and carries one
         thing. Its memory is also its output. An LSTM decides separately what to forget and what to store. In a GRU these are one choice:
         whatever is not kept is filled with the new idea. That is why its memory always stays between −1 and 1.
       </p>
@@ -104,7 +104,7 @@ export function Article({ meta }: { meta: GruMeta }) {
       <p>
         A GRU is a good choice when you want a gated memory with fewer weights, for example on a small device. An LSTM has a separate memory
         that can grow past 1, which can help, but costs more weights. Which one scores better depends on the task, so people often try both.
-        A plain <a href="#/rnn">RNN</a> is smaller still, but it has no gates and finds it harder to learn from things far back in the text.
+        A plain <a href="/rnn/">RNN</a> is smaller still, but it has no gates and finds it harder to learn from things far back in the text.
         For large language models, most people now use Transformers.
       </p>
       <h2>What this small model is</h2>

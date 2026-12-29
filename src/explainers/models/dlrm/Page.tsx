@@ -221,7 +221,7 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>Go on from here</h2>
       <p>
-        Tables of learned rows are also the first step in <a href="#/gpt2">GPT-2</a>. There each row stands for a piece of text.
+        Tables of learned rows are also the first step in <a href="/gpt2/">GPT-2</a>. There each row stands for a piece of text.
       </p>
     </>
   );

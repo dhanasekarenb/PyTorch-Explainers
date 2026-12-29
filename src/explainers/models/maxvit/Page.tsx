@@ -462,7 +462,7 @@ function Board({ model, photo, net, id, view, setView, open, setOpen, heads, set
 
 /* ---------------------------------------------------------------- article */
 
-const NICE: Record<string, [name: string, link: string]> = { resnet50: ['ResNet-50', '#/resnet'], efficientnet_b4: ['EfficientNet-B4', '#/efficientnet'], swin_t: ['Swin-T', '#/swin'], vit_b_16: ['ViT-B/16', '#/vit'] };
+const NICE: Record<string, [name: string, link: string]> = { resnet50: ['ResNet-50', '/resnet/'], efficientnet_b4: ['EfficientNet-B4', '/efficientnet/'], swin_t: ['Swin-T', '/swin/'], vit_b_16: ['ViT-B/16', '/vit/'] };
 function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack<PhotoMeta> | null; credit: string }) {
   const { facts, others, kept } = model.meta;
   const table = [...others.map((o) => ({ ...o, nice: NICE[o.name][0], link: NICE[o.name][1] as string | null })), { ...facts, nice: 'MaxViT-T', link: null }];
@@ -492,12 +492,12 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
         patches spread evenly over the photo. Both cost the same, together about 307 thousand pairs.
       </p>
       <p>
-        <a href="#/swin">Swin Transformer</a> has the same small blocks, but solves the borders differently. It moves the blocks a little in every second
+        <a href="/swin/">Swin Transformer</a> has the same small blocks, but solves the borders differently. It moves the blocks a little in every second
         step, so news travels further from block to block. MaxViT's grid jumps across the whole photo at once.
       </p>
       <h2>The convolution and its dials</h2>
       <p>
-        Each block starts with the building part of <a href="#/efficientnet">EfficientNet</a>: make many channels, filter each one on its own, turn each up or
+        Each block starts with the building part of <a href="/efficientnet/">EfficientNet</a>: make many channels, filter each one on its own, turn each up or
         down with a dial, and go back to fewer channels. The dials depend on the photo.
       </p>
       <h2>What the experiment shows</h2>

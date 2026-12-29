@@ -464,7 +464,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
           </div>
         )}
         <p>
-          Inception V3 is a network that names what is in a picture. It is a later version of <a href="#/googlenet">GoogLeNet</a>. Like GoogLeNet it is built
+          Inception V3 is a network that names what is in a picture. It is a later version of <a href="/googlenet/">GoogLeNet</a>. Like GoogLeNet it is built
           from modules with several branches side by side. New is how the branches look around: with small filters, even where a big view is needed.
         </p>
         <p>
@@ -475,7 +475,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       <h2>Why swap big filters for small ones?</h2>
       <p>
         A 7×7 filter sees more than a 3×3 filter, but it has 49 weights per map instead of 9. The trick is to use several small filters, one after
-        the other. The second one reads cells that already looked around, so it sees further than its own size. <a href="#/vgg">VGG</a> does this
+        the other. The second one reads cells that already looked around, so it sees further than its own size. <a href="/vgg/">VGG</a> does this
         with stacks of 3×3 filters.
       </p>
       <p>

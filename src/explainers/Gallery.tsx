@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { ENTRIES, GROUPS, READY } from './catalog';
-import { KindTag } from './ui';
+import { Footer, KindTag } from './ui';
 
 const INVITE: Record<string, string> = {
   resnet: 'The whole of ResNet-50 on one screen. Switch off a shortcut and watch the answer fall apart.',
@@ -86,9 +86,10 @@ export function Gallery() {
   return (
     <div className="xp-page">
       <div className="xp-intro">
-        <h1>See inside the models</h1>
+        <h1>See inside neural networks</h1>
         <p className="xp-lead">
-          Real networks you can open, step through and poke at. Every number on these pages comes from a model built with PyTorch.
+          {READY.length} interactive explainers, from ResNet and LSTM to GPT-2 and Stable Diffusion. Open a real network, step through it and
+          see its maths. Every number on these pages comes from a model built with PyTorch.
         </p>
         <p className="xp-source">
           Inspired by <a href="https://poloclub.github.io/cnn-explainer/">CNN Explainer</a> and{' '}
@@ -99,7 +100,7 @@ export function Gallery() {
       <ul className="xp-ready">
         {READY.map((x) => (
           <li key={x.id}>
-            <a href={`#/${x.id}`}>
+            <a href={`/${x.id}/`}>
               <img src={`/explainers-data/covers/${x.id}.jpg`} alt="" width="480" height="300" />
               <span className="xp-ready-name">
                 {x.name} <KindTag kind={x.kind!} />
@@ -130,7 +131,7 @@ export function Gallery() {
             {g.entries.map((x) => (
               <li key={x.id}>
                 {x.page ? (
-                  <a href={`#/${x.id}`}>{x.name}</a>
+                  <a href={`/${x.id}/`}>{x.name}</a>
                 ) : (
                   <span className="xp-planned">
                     {x.name} <small>planned</small>
@@ -142,6 +143,27 @@ export function Gallery() {
           </ul>
         </section>
       ))}
+      <section className="xp-group xp-questions" aria-labelledby="questions">
+        <h2 id="questions">Questions</h2>
+        <h3>What is PyTorch Explainers?</h3>
+        <p>
+          A free website with {READY.length} interactive pages. Each page draws one neural network on one screen. Click a part and you see the
+          calculation behind it, with real numbers.
+        </p>
+        <h3>Is it made by the Polo Club of Data Science?</h3>
+        <p>
+          No. It is an independent project by one developer, inspired by their CNN Explainer and Transformer Explainer. Those two pages explain
+          a small image network and GPT-2. This site uses the same idea for many more models.
+        </p>
+        <h3>Do I need to install PyTorch?</h3>
+        <p>No. Everything opens in the browser, and there is no account. The code is open source under the MIT licence.</p>
+        <h3>Where should a beginner start?</h3>
+        <p>
+          For pictures, start with <a href="/alexnet/">AlexNet</a>, then <a href="/resnet/">ResNet</a>. For text, start with{' '}
+          <a href="/rnn/">RNN</a>, then <a href="/lstm/">LSTM</a>, <a href="/transformer/">Transformer</a> and <a href="/gpt2/">GPT-2</a>.
+        </p>
+      </section>
+      <Footer />
     </div>
   );
 }

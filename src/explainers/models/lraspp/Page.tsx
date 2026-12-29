@@ -245,19 +245,19 @@ function Reading({ model, id }: { model: Pack<ModelMeta>; id: string }) {
           <p className="xp-source">Photo: {m.photos.find((p) => p.id === id)!.credit}</p>
         </div>
         <p>
-          LRASPP gives every pixel of a photo a name, like <a href="#/fcn">FCN</a> and <a href="#/deeplabv3">DeepLabV3</a>. It is made for phones, so it
+          LRASPP gives every pixel of a photo a name, like <a href="/fcn/">FCN</a> and <a href="/deeplabv3/">DeepLabV3</a>. It is made for phones, so it
           does this with very little work. The name is short for “Lite Reduced Atrous Spatial Pyramid Pooling”.
         </p>
         <p>
           Andrew Howard and his colleagues at Google presented it in 2019 in “Searching for MobileNetV3”, together with the body it sits
-          on, <a href="#/mobilenet-v3">MobileNet V3</a>.
+          on, <a href="/mobilenet-v3/">MobileNet V3</a>.
         </p>
       </div>
       <h2>Two small tricks</h2>
       <p>
         DeepLabV3 looks at each place with five branches and joins them with more filters. LRASPP keeps only the narrowest and the widest look: one 1×1
         filter, and the average of the whole picture. The averages do not become maps here. They become 128 dials that turn the 128 maps down where
-        they do not fit the photo. You may know this from the squeeze and excite blocks in <a href="#/efficientnet">EfficientNet</a>.
+        they do not fit the photo. You may know this from the squeeze and excite blocks in <a href="/efficientnet/">EfficientNet</a>.
       </p>
       <p>
         The second trick brings back detail. The last maps are 16 times smaller than the photo. So the head also takes 40 early maps, which are only 8 times smaller,

@@ -362,7 +362,7 @@ function Article({ m }: { m: Meta }) {
       <h2>What is BERT?</h2>
       <p>
         BERT reads text. Google published it in 2018. The name stands for “bidirectional encoder representations from transformers”. It keeps only the encoder half of the{' '}
-        <a href="#/transformer">Transformer</a>, so every word can look at the words before it and after it.
+        <a href="/transformer/">Transformer</a>, so every word can look at the words before it and after it.
       </p>
       <h2>Learning by filling gaps</h2>
       <p>
@@ -405,7 +405,7 @@ function Article({ m }: { m: Meta }) {
       <p>
         All numbers come from bert-base-uncased with its published weights. It knows no capital letters. For each of three sentences we hid three words, one at a time, and saved those nine
         runs. Your browser rebuilds the shares of all {m.layers * m.heads} heads from the saved queries and keys. GPT-2’s guesses come from the smallest GPT-2, which you can open on{' '}
-        <a href="#/gpt2">its own page</a>.
+        <a href="/gpt2/">its own page</a>.
       </p>
       <div className="tf-scroll">
         <table className="tf-table">
@@ -438,7 +438,7 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>Go on from here</h2>
       <p>
-        <a href="#/gpt2">GPT-2</a> writes from left to right. <a href="#/t5">T5</a> has both halves. The <a href="#/vit">Vision Transformer</a> reads pictures the way BERT reads words.
+        <a href="/gpt2/">GPT-2</a> writes from left to right. <a href="/t5/">T5</a> has both halves. The <a href="/vit/">Vision Transformer</a> reads pictures the way BERT reads words.
       </p>
     </>
   );

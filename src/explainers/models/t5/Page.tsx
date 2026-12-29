@@ -476,7 +476,7 @@ function Article({ m }: { m: Meta }) {
     <>
       <h2>What is T5?</h2>
       <p>
-        T5 stands for “text-to-text transfer transformer”. Google published it in 2019. It keeps both halves of the <a href="#/transformer">Transformer</a>: an encoder that reads and a
+        T5 stands for “text-to-text transfer transformer”. Google published it in 2019. It keeps both halves of the <a href="/transformer/">Transformer</a>: an encoder that reads and a
         decoder that writes. Its idea is simple. Translation, summaries, questions and even yes-or-no judgements all become the same job: read a text, write a text.
       </p>
       <h2>How it learned</h2>
@@ -486,7 +486,7 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>Knowing the order by distance</h2>
       <p>
-        Attention alone does not know which word stands where. GPT-2 and <a href="#/bert">BERT</a> add a learned list for each place. T5 adds one number to the score instead, and that
+        Attention alone does not know which word stands where. GPT-2 and <a href="/bert/">BERT</a> add a learned list for each place. T5 adds one number to the score instead, and that
         number depends only on how far apart two pieces are. There are {m.buckets} values per head, and the six blocks share them.
       </p>
       <h2>What is real on this page</h2>
@@ -530,7 +530,7 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>Go on from here</h2>
       <p>
-        <a href="#/gpt2">GPT-2</a> keeps only the writing half, and <a href="#/bert">BERT</a> only the reading half. <a href="#/whisper">Whisper</a> has both halves too, but reads sound.
+        <a href="/gpt2/">GPT-2</a> keeps only the writing half, and <a href="/bert/">BERT</a> only the reading half. <a href="/whisper/">Whisper</a> has both halves too, but reads sound.
       </p>
     </>
   );

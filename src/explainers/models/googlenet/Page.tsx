@@ -520,7 +520,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
         In 2014 deep networks were hard to train, because the signal that corrects the weights gets weak on its way back to the first layers.
         The authors attached two small extra classifiers in the middle, after 4a and 4d. During training their errors counted too, with less
         weight. When the network is used they are thrown away. They are not run here, and torchvision has no trained weights for them. One
-        year later <a href="#/resnet">ResNet</a> made much deeper networks trainable with shortcuts.
+        year later <a href="/resnet/">ResNet</a> made much deeper networks trainable with shortcuts.
       </p>
       <h2>Next to AlexNet</h2>
       <div className="gn-scroll">
@@ -554,7 +554,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
         five best guesses.
       </p>
       <p>
-        GoogLeNet has {Math.round(alex.params / goog.params)} times fewer weights than <a href="#/alexnet">AlexNet</a> and is right more often. AlexNet keeps most of its weights in
+        GoogLeNet has {Math.round(alex.params / goog.params)} times fewer weights than <a href="/alexnet/">AlexNet</a> and is right more often. AlexNet keeps most of its weights in
         three large layers at the end. GoogLeNet averages each map to one number instead and needs only one such layer. It does more
         multiplications, though: {goog.ops.toFixed(1)} billion per photo against {alex.ops.toFixed(1)} billion.
       </p>

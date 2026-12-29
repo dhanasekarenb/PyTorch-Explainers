@@ -284,7 +284,7 @@ function Add({ model, net, index, row }: Inside) {
         {b.projection
           ? `This block changes the size, so the input ${num(a.skip, 3)} first goes through a 1×1×1 filter that takes every second cell and every second step in time.`
           : 'The input skips the four steps and is added at the end.'}{' '}
-        The block only has to learn a change, as in <a href="#/resnet">ResNet</a>.
+        The block only has to learn a change, as in <a href="/resnet/">ResNet</a>.
       </p>
     </>
   );

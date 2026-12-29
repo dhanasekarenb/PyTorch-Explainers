@@ -523,7 +523,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
           </div>
         )}
         <p>
-          A <a href="#/vit">Vision Transformer</a> cuts a picture into patches and lets every patch look at every other patch. That gets very
+          A <a href="/vit/">Vision Transformer</a> cuts a picture into patches and lets every patch look at every other patch. That gets very
           expensive when patches are small. Swin keeps the idea of attention but makes it local: a patch looks only at the 49 patches in its own
           window. The name stands for “shifted windows”. Ze Liu and colleagues at Microsoft presented it in 2021.
         </p>
@@ -545,7 +545,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       <h2>From small to large, like a convolutional network</h2>
       <p>
         Patch merging joins 2 × 2 patches after each of the first three stages. The maps shrink from 56 to 7 patches on a side, and each patch gets more numbers.{' '}
-        <a href="#/resnet">ResNet</a> has the same pyramid, with the same map sizes. This makes Swin useful for finding objects and labelling pixels too, where small
+        <a href="/resnet/">ResNet</a> has the same pyramid, with the same map sizes. This makes Swin useful for finding objects and labelling pixels too, where small
         details matter.
       </p>
       <h2>What the experiment shows</h2>
@@ -592,7 +592,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       </div>
       <p className="xp-source">
         The structure is read from torchvision's own models. “Right first time” is the share of ImageNet validation photos where the best guess was
-        correct, as published with the weights. You can see the same idea with a wide grid added in <a href="#/maxvit">MaxViT</a>.
+        correct, as published with the weights. You can see the same idea with a wide grid added in <a href="/maxvit/">MaxViT</a>.
       </p>
       <h2>How to use this page</h2>
       <p>

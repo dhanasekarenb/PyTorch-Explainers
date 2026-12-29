@@ -40,7 +40,7 @@ export function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: str
     <>
       <h2>What is Faster R-CNN?</h2>
       <p>
-        A network like <a href="#/resnet">ResNet</a> gives one name for a whole photo. Faster R-CNN says what is in the photo and also where: it draws a
+        A network like <a href="/resnet/">ResNet</a> gives one name for a whole photo. Faster R-CNN says what is in the photo and also where: it draws a
         box around each object. Shaoqing Ren and his colleagues at Microsoft Research presented it in 2015. R-CNN stands for regions with
         convolutional neural network features.
       </p>
@@ -104,8 +104,8 @@ export function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: str
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/mask-rcnn">Mask R-CNN</a> adds the shape of each object, <a href="#/keypoint-rcnn">Keypoint R-CNN</a> the joints of each person. For
-        detectors that skip the first step, see <a href="#/retinanet">RetinaNet</a> and <a href="#/fcos">FCOS</a>.
+        <a href="/mask-rcnn/">Mask R-CNN</a> adds the shape of each object, <a href="/keypoint-rcnn/">Keypoint R-CNN</a> the joints of each person. For
+        detectors that skip the first step, see <a href="/retinanet/">RetinaNet</a> and <a href="/fcos/">FCOS</a>.
       </p>
       <p className="xp-source">Photo: {credit}.</p>
     </>

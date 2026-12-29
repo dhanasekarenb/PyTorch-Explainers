@@ -479,12 +479,12 @@ function Reading({ model, source, credit }: { model: Pack<ModelMeta>; source: HT
           network deeper?
         </p>
         <p>
-          <a href="#/alexnet">AlexNet</a>, two years earlier, began with filters of 11 by 11. VGG11 uses 3 by 3 everywhere. One such filter sees very
+          <a href="/alexnet/">AlexNet</a>, two years earlier, began with filters of 11 by 11. VGG11 uses 3 by 3 everywhere. One such filter sees very
           little, but the next layer looks at the results of the first, so it sees a bit further. After eight convolutions and the poolings between
           them, one cell depends on 134 by 134 pixels.
         </p>
         <p>
-          In the 2014 ImageNet contest VGG came second at naming pictures, behind <a href="#/googlenet">GoogLeNet</a>, and first at finding where
+          In the 2014 ImageNet contest VGG came second at naming pictures, behind <a href="/googlenet/">GoogLeNet</a>, and first at finding where
           the object is. Its plain design made it easy to reuse, and many later systems were first built on it.
         </p>
       </div>

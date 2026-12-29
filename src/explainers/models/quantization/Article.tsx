@@ -98,7 +98,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
       </p>
       <h2>What is real here</h2>
       <p>
-        The model is torchvision's <a href="#/mobilenet-v2">MobileNet V2</a> with its published 8-bit weights, run by PyTorch. Your browser redoes the rounding of the photo, the first
+        The model is torchvision's <a href="/mobilenet-v2/">MobileNet V2</a> with its published 8-bit weights, run by PyTorch. Your browser redoes the rounding of the photo, the first
         layer, all depthwise filters that are drawn, and the shortcut sums, and gets exactly the same whole numbers. The 1×1 layers read up to 960 maps
         each, so their results were saved. Every answer with fewer bits comes from a real run in PyTorch. The file sizes of {mb(files.decimal)}, {mb(files.eight)}{' '}
         and {mb(files.ours)} were measured on disk; the last one is the decimal file after we rounded it ourselves, using only the five photos here to choose

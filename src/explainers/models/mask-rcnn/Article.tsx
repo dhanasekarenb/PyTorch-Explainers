@@ -8,13 +8,13 @@ export function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: str
     <>
       <h2>What is Mask R-CNN?</h2>
       <p>
-        <a href="#/faster-rcnn">Faster R-CNN</a> draws a box around each object. A box is a rough answer: it always holds some background too. Mask
+        <a href="/faster-rcnn/">Faster R-CNN</a> draws a box around each object. A box is a rough answer: it always holds some background too. Mask
         R-CNN also says which pixels belong to the object. Kaiming He and his colleagues at Facebook AI Research presented it in 2017. They
         changed little: they added one small head that draws a mask for each box.
       </p>
       <h2>Each object gets its own mask</h2>
       <p>
-        Networks like <a href="#/fcn">FCN</a> give every pixel of a photo a class. Two spoons that touch would become one patch of “spoon”. Mask R-CNN
+        Networks like <a href="/fcn/">FCN</a> give every pixel of a photo a class. Two spoons that touch would become one patch of “spoon”. Mask R-CNN
         draws every object alone, inside its own box, so they stay two spoons. This is called instance segmentation.
       </p>
       <h2>Why the drawing head has no dense layers</h2>
@@ -26,7 +26,7 @@ export function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: str
       <p>
         Older networks rounded a region to whole cells of the map. For a name, being half a cell off does no harm. For a mask it shifts the
         whole shape by many pixels. The authors replaced the rounding by RoIAlign, which reads between the cells. You can follow one such sum on
-        the page of <a href="#/faster-rcnn">Faster R-CNN</a>, under “Crop”.
+        the page of <a href="/faster-rcnn/">Faster R-CNN</a>, under “Crop”.
       </p>
       <h2>What it gets wrong</h2>
       <p>
@@ -79,8 +79,8 @@ export function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: str
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/faster-rcnn">Faster R-CNN</a> shows the first half in full. <a href="#/keypoint-rcnn">Keypoint R-CNN</a> uses the same idea to find joints.{' '}
-        <a href="#/resnet">ResNet</a> is the backbone.
+        <a href="/faster-rcnn/">Faster R-CNN</a> shows the first half in full. <a href="/keypoint-rcnn/">Keypoint R-CNN</a> uses the same idea to find joints.{' '}
+        <a href="/resnet/">ResNet</a> is the backbone.
       </p>
       <p className="xp-source">Photo: {credit}.</p>
     </>

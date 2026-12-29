@@ -45,6 +45,17 @@ export function readPack<M>(json: { arrays: Record<string, Entry>; meta: M }, bi
 }
 
 const packs = new Map<string, Promise<Pack<unknown>>>();
+const loaded = new Map<string, Pack<unknown>>();
+
+/** Packs that a page asked for before they were there. The prerender step loads these and draws the page again. */
+export const missing = new Set<string>();
+
+/** A pack that is already loaded, without waiting. */
+export function peekPack<M>(path: string): Pack<M> | undefined {
+  const pack = loaded.get(path) as Pack<M> | undefined;
+  if (!pack) missing.add(path);
+  return pack;
+}
 
 /** Loads `/explainers-data/<path>.json` and `.bin` once. A failed load is forgotten, so trying again works. */
 export function loadPack<M>(path: string): Promise<Pack<M>> {
@@ -59,7 +70,10 @@ export function loadPack<M>(path: string): Promise<Pack<M>> {
       readPack<M>(j, b),
     );
     packs.set(path, p as Promise<Pack<unknown>>);
-    p.catch(() => packs.delete(path));
+    p.then(
+      (pack) => loaded.set(path, pack),
+      () => packs.delete(path),
+    );
   }
   return p;
 }

@@ -14,7 +14,7 @@ export function Reading({ model, info }: { model: Pack<SsdMeta>; info: PhotoInfo
       <PhotoIntro info={info}>
         <p>
           SSD finds things in a photo. For each it gives a box and a name. The letters stand for “single shot detector”. Wei Liu and his colleagues
-          presented it in 2016. Earlier networks such as <a href="#/faster-rcnn">Faster R-CNN</a> first propose places and then look at each one
+          presented it in 2016. Earlier networks such as <a href="/faster-rcnn/">Faster R-CNN</a> first propose places and then look at each one
           again. SSD leaves out the second look. All boxes and names come out of one pass.
         </p>
       </PhotoIntro>
@@ -60,8 +60,8 @@ export function Reading({ model, info }: { model: Pack<SsdMeta>; info: PhotoInfo
       <p>
         torchvision's SSD300 has {million(m.published.params)} weights and needs {m.published.ops.toFixed(1)} billion multiplications for one photo. On
         the COCO validation photos it reaches {m.published.map} box mAP, a score from 0 to 100 for finding the right things with boxes that fit well. This is
-        the number published with the weights. See <a href="#/ssdlite">SSDlite</a> for a version small enough for a phone, and{' '}
-        <a href="#/retinanet">RetinaNet</a> and <a href="#/fcos">FCOS</a> for later detectors that also look once.
+        the number published with the weights. See <a href="/ssdlite/">SSDlite</a> for a version small enough for a phone, and{' '}
+        <a href="/retinanet/">RetinaNet</a> and <a href="/fcos/">FCOS</a> for later detectors that also look once.
       </p>
       <h2>When it is wrong</h2>
       <p>

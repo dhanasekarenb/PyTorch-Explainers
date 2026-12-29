@@ -628,8 +628,8 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       </p>
       <h2>Related networks</h2>
       <p>
-        <a href="#/mobilenet-v2">MobileNet V2</a> also builds on depthwise 3×3 layers, but it widens the channels inside each block and adds a
-        shortcut. <a href="#/resnet">ResNet</a> adds its shortcut to all channels too. In ShuffleNet V2 the resting half is the shortcut: it is
+        <a href="/mobilenet-v2/">MobileNet V2</a> also builds on depthwise 3×3 layers, but it widens the channels inside each block and adds a
+        shortcut. <a href="/resnet/">ResNet</a> adds its shortcut to all channels too. In ShuffleNet V2 the resting half is the shortcut: it is
         carried along and joined, not added.
       </p>
       <h2>How to use this page</h2>

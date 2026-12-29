@@ -336,12 +336,12 @@ function Article({ m }: { m: Meta }) {
       <h2>What is it good for?</h2>
       <p>
         You can sort photos into groups that you describe in words, without training again. You can search photos with a sentence. Other models use its
-        arrows too: the first versions of <a href="#/stable-diffusion">Stable Diffusion</a> read your words with a CLIP text tower.
+        arrows too: the first versions of <a href="/stable-diffusion/">Stable Diffusion</a> read your words with a CLIP text tower.
       </p>
       <h2>The two towers</h2>
       <p>
-        Both are transformers with 12 layers. The photo tower is a <a href="#/vit">Vision Transformer</a>. This one is called ViT-B/32, because its patches are
-        32 pixels wide. The sentence tower reads from left to right, like <a href="#/transformer">GPT-style models</a>, and holds at most 77 pieces.
+        Both are transformers with 12 layers. The photo tower is a <a href="/vit/">Vision Transformer</a>. This one is called ViT-B/32, because its patches are
+        32 pixels wide. The sentence tower reads from left to right, like <a href="/transformer/">GPT-style models</a>, and holds at most 77 pieces.
       </p>
       <h2>What we tried</h2>
       <p>

@@ -238,7 +238,7 @@ function Article({ m }: { m: Meta }) {
     <>
       <h2>What is a mixture of experts?</h2>
       <p>
-        In a <a href="#/gpt2">Transformer</a> the MLP holds most of the learned numbers, and every piece of text goes through all of them. A mixture of experts has several MLPs side by side
+        In a <a href="/gpt2/">Transformer</a> the MLP holds most of the learned numbers, and every piece of text goes through all of them. A mixture of experts has several MLPs side by side
         and a small router. The router picks a few for each piece. The network can know more without doing more work for each piece. Many large language models are built this way.
       </p>
       <h2>Are they really experts?</h2>
@@ -293,7 +293,7 @@ function Article({ m }: { m: Meta }) {
       <p className="me-sample">{m.sample}</p>
       <h2>Go on from here</h2>
       <p>
-        <a href="#/llama">Llama</a> shows the other changes in newer language models. <a href="#/lstm">LSTM</a> and <a href="#/rnn">RNN</a> also work through a text step by step.
+        <a href="/llama/">Llama</a> shows the other changes in newer language models. <a href="/lstm/">LSTM</a> and <a href="/rnn/">RNN</a> also work through a text step by step.
       </p>
     </>
   );

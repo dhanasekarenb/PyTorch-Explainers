@@ -21,7 +21,7 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <p>
         SQUIM Subjective guesses this score. It needs a second recording that is clean, but this one may be of anyone, saying anything. Its
-        sister, <a href="#/squim-objective">SQUIM Objective</a>, needs no second recording and copies formulas instead of people.
+        sister, <a href="/squim-objective/">SQUIM Objective</a>, needs no second recording and copies formulas instead of people.
       </p>
       <h2>How to use this page</h2>
       <p>
@@ -93,7 +93,7 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <h2>Go on</h2>
       <p>
-        <a href="#/wav2vec2">Wav2Vec2</a> shows the large network in the middle, trained to write down speech. <a href="#/transformer">Transformer</a> explains
+        <a href="/wav2vec2/">Wav2Vec2</a> shows the large network in the middle, trained to write down speech. <a href="/transformer/">Transformer</a> explains
         attention.
       </p>
       <h2>Sources</h2>

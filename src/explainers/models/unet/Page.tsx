@@ -360,8 +360,8 @@ function Article({ m }: { m: Meta }) {
       <h2>Why the bridges?</h2>
       <p>
         Shrinking throws away where things were exactly. Each bridge carries the maps from before the shrinking to the level of the same size on the way
-        up. There they are laid next to the enlarged maps. <a href="#/densenet">DenseNet</a> joins maps in the same way, while{' '}
-        <a href="#/resnet">ResNet</a> adds them.
+        up. There they are laid next to the enlarged maps. <a href="/densenet/">DenseNet</a> joins maps in the same way, while{' '}
+        <a href="/resnet/">ResNet</a> adds them.
       </p>
       <h2>Does it really need them?</h2>
       <p>
@@ -423,8 +423,8 @@ function Article({ m }: { m: Meta }) {
         Colours: <Key />, for weights <Key scale="weight" low="negative" high="positive" /> and for shares <Key scale="share" />
       </p>
       <p>
-        More networks that answer for every pixel: <a href="#/fcn">FCN</a>, <a href="#/deeplabv3">DeepLabV3</a> and <a href="#/lraspp">LRASPP</a>. A
-        very large U-Net sits inside <a href="#/stable-diffusion">Stable Diffusion</a>.
+        More networks that answer for every pixel: <a href="/fcn/">FCN</a>, <a href="/deeplabv3/">DeepLabV3</a> and <a href="/lraspp/">LRASPP</a>. A
+        very large U-Net sits inside <a href="/stable-diffusion/">Stable Diffusion</a>.
       </p>
     </>
   );

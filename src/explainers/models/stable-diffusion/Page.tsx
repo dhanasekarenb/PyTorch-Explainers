@@ -348,8 +348,8 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>Four parts work together</h2>
       <p>
-        The <a href="#/clip">CLIP</a> text encoder reads the sentence. The <a href="#/unet">U-Net</a> guesses the noise. The scheduler decides how much of it to remove. The decoder of a{' '}
-        <a href="#/vae">VAE</a> turns the hidden picture into pixels. The words reach the picture through attention, as in the <a href="#/transformer">Transformer</a>.
+        The <a href="/clip/">CLIP</a> text encoder reads the sentence. The <a href="/unet/">U-Net</a> guesses the noise. The scheduler decides how much of it to remove. The decoder of a{' '}
+        <a href="/vae/">VAE</a> turns the hidden picture into pixels. The words reach the picture through attention, as in the <a href="/transformer/">Transformer</a>.
       </p>
       <h2>How did it learn?</h2>
       <p>

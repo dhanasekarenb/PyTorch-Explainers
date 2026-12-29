@@ -16,7 +16,7 @@ export function Reading({ model, info }: { model: Pack<FcosMeta>; info: PhotoInf
       <PhotoIntro info={info}>
         <p>
           FCOS finds things in a photo and draws a box around each one. It was presented in 2019. The name is short for “fully convolutional one-stage”:
-          it is made of filters from start to end, and it takes only one look. <a href="#/ssd">SSD</a> and <a href="#/retinanet">RetinaNet</a> start
+          it is made of filters from start to end, and it takes only one look. <a href="/ssd/">SSD</a> and <a href="/retinanet/">RetinaNet</a> start
           from preset boxes and bend them into shape. FCOS showed that a one-look network does well without them.
         </p>
       </PhotoIntro>

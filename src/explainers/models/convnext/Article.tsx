@@ -46,14 +46,14 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
       <p>
         From the outside in: the photo is cut into patches instead of being scanned. Each block does its two jobs apart, first mixing places and
         then mixing maps. The filter that mixes places is large, 7×7 instead of 3×3. The middle of the block is 4 times wider than its ends.
-        There is one layer norm and one GELU per block, where a <a href="#/resnet">ResNet-50</a> block has three batch norms and three ReLUs. A{' '}
-        <a href="#/vit">Vision Transformer</a> block has the same widening, GELU and narrowing in its second half.
+        There is one layer norm and one GELU per block, where a <a href="/resnet/">ResNet-50</a> block has three batch norms and three ReLUs. A{' '}
+        <a href="/vit/">Vision Transformer</a> block has the same widening, GELU and narrowing in its second half.
       </p>
       <h2>Why a large filter is affordable</h2>
       <p>
         The 7×7 filter is depthwise: it reads one map only. In block 2 the filters of all {b.maps} maps have {whole(filter)} weights together, with
         their biases. Widening and narrowing have {whole(widen + narrow)}. So making the filters larger costs little. Depthwise filters are also the
-        trick behind <a href="#/mobilenet-v2">MobileNet V2</a>.
+        trick behind <a href="/mobilenet-v2/">MobileNet V2</a>.
       </p>
       <h2>What happens when it breaks</h2>
       <p>

@@ -141,7 +141,7 @@ function ListenCard(p: Props) {
       <Pick name="Layer" value={m.look.indexOf(spot.layer)} count={m.look.length} onChange={(v) => pick({ layer: m.look[v] })} show={(v) => `${m.look[v] + 1} of 12`} />
       <Moment {...p} />
       <p className="nx-card-foot">
-        We saved the shares of layers {m.look.map((l) => l + 1).join(', ').replace(/, (\d+)$/, ' and $1')}. How such a network learns: <a href="#/wav2vec2">Wav2Vec2</a>.
+        We saved the shares of layers {m.look.map((l) => l + 1).join(', ').replace(/, (\d+)$/, ' and $1')}. How such a network learns: <a href="/wav2vec2/">Wav2Vec2</a>.
       </p>
     </Card>
   );

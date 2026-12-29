@@ -384,7 +384,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
     <>
       <h2>What is Video ResNet?</h2>
       <p>
-        It is a network that names what happens in a short video. It takes a <a href="#/resnet">ResNet</a>, the well-known network for photos, and gives its
+        It is a network that names what happens in a short video. It takes a <a href="/resnet/">ResNet</a>, the well-known network for photos, and gives its
         filters a third direction: time.
       </p>
       <p>
@@ -459,7 +459,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
         We did not choose the moments by hand. From each clip we took the {FRAMES} frames in the middle, at {model.meta.rate} frames a second, the speed used to measure this model.
       </p>
       <p>
-        More to explore: <a href="#/s3d">S3D</a> splits its filters too, and <a href="#/resnet">ResNet</a> explains the shortcuts.
+        More to explore: <a href="/s3d/">S3D</a> splits its filters too, and <a href="/resnet/">ResNet</a> explains the shortcuts.
       </p>
       <h2>The clips</h2>
       <Credits clips={clips} />

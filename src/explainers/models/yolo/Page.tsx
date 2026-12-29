@@ -323,7 +323,7 @@ function Article({ m }: { m: Meta }) {
       <h2>What is YOLO?</h2>
       <p>
         YOLO means You Only Look Once. The first YOLO was published in 2015 by Joseph Redmon and others. Before that, good detectors such as{' '}
-        <a href="#/faster-rcnn">Faster R-CNN</a> first proposed regions and then looked at each of them again. YOLO gives all boxes and names in one pass, and that is fast.
+        <a href="/faster-rcnn/">Faster R-CNN</a> first proposed regions and then looked at each of them again. YOLO gives all boxes and names in one pass, and that is fast.
       </p>
       <h2>One member of a big family</h2>
       <p>
@@ -385,7 +385,7 @@ function Article({ m }: { m: Meta }) {
         </table>
       </div>
       <p>
-        Other detectors to compare: <a href="#/ssd">SSD</a> and <a href="#/retinanet">RetinaNet</a> use preset boxes, <a href="#/fcos">FCOS</a> also works without them.
+        Other detectors to compare: <a href="/ssd/">SSD</a> and <a href="/retinanet/">RetinaNet</a> use preset boxes, <a href="/fcos/">FCOS</a> also works without them.
       </p>
       <p className="xp-source">
         Model: YOLOX-Tiny by Megvii, Apache 2.0, trained on COCO. Photos: {m.photos.map((p) => `${p.id}: ${p.credit}`).join('; ')}.

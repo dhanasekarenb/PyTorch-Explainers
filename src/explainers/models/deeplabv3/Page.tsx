@@ -245,7 +245,7 @@ function Reading({ model, id }: { model: Pack<ModelMeta>; id: string }) {
           <p className="xp-source">Photo: {m.photos.find((p) => p.id === id)!.credit}</p>
         </div>
         <p>
-          DeepLabV3 gives every pixel of a photo a name, like <a href="#/fcn">FCN</a>. Its own idea is in the head: it looks at each place with several
+          DeepLabV3 gives every pixel of a photo a name, like <a href="/fcn/">FCN</a>. Its own idea is in the head: it looks at each place with several
           filters at once, from very narrow to very wide.
         </p>
         <p>
@@ -314,7 +314,7 @@ function Reading({ model, id }: { model: Pack<ModelMeta>; id: string }) {
         without the small extra head that only helps during training.
       </p>
       <p>
-        This version has a small body. <a href="#/fcn">FCN</a> with its ResNet-50 body scores about the same and needs about 14 times as many
+        This version has a small body. <a href="/fcn/">FCN</a> with its ResNet-50 body scores about the same and needs about 14 times as many
         multiplications.
       </p>
       <h2>The experiment: one branch off</h2>
@@ -345,7 +345,7 @@ function Reading({ model, id }: { model: Pack<ModelMeta>; id: string }) {
         model finds nothing it knows, or only a speck.
       </p>
       <p>
-        The model is not always right. In the photo with the space suit it calls the model of a spacecraft a bottle, and so does <a href="#/lraspp">LRASPP</a>.
+        The model is not always right. In the photo with the space suit it calls the model of a spacecraft a bottle, and so does <a href="/lraspp/">LRASPP</a>.
       </p>
     </>
   );

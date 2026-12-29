@@ -1,0 +1,5 @@
+# Search engines and AI assistants are welcome here.
+User-agent: *
+Allow: /
+
+Sitemap: https://pytorch-explainers.pages.dev/sitemap.xml

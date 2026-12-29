@@ -445,7 +445,7 @@ function Article({ m }: { m: Meta }) {
         Add a piece, run it again, and it writes. It learned this from about 8 million web pages.
       </p>
       <p>
-        It keeps only the decoder half of the <a href="#/transformer">Transformer</a>, without cross-attention. The question and the answer are one
+        It keeps only the decoder half of the <a href="/transformer/">Transformer</a>, without cross-attention. The question and the answer are one
         text. GPT stands for “generative pre-trained transformer”.
       </p>
       <h2>Why the mask matters</h2>
@@ -504,8 +504,8 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>Go on from here</h2>
       <p>
-        <a href="#/bert">BERT</a> reads in both directions. <a href="#/llama">Llama</a> shows what changed in newer models.{' '}
-        <a href="#/lstm">LSTM</a> is how text was often written before.
+        <a href="/bert/">BERT</a> reads in both directions. <a href="/llama/">Llama</a> shows what changed in newer models.{' '}
+        <a href="/lstm/">LSTM</a> is how text was often written before.
       </p>
     </>
   );

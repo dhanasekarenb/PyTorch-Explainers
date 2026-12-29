@@ -22,7 +22,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
         )}
         <p>
           EfficientNetV2 names what is in a picture. Researchers at Google presented it in 2021. The first version,{' '}
-          <a href="#/efficientnet">EfficientNet V1</a>, was made to need few multiplications. But it turned out to be slow to train. V2 was made to
+          <a href="/efficientnet/">EfficientNet V1</a>, was made to need few multiplications. But it turned out to be slow to train. V2 was made to
           train fast and still stay small.
         </p>
         <p>
@@ -111,7 +111,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
           <tbody>
             {compare.map((c) => (
               <tr key={c.name}>
-                <th scope="row">{c.link ? <a href={`#/${c.link}`}>{c.name}</a> : c.name}</th>
+                <th scope="row">{c.link ? <a href={`/${c.link}/`}>{c.name}</a> : c.name}</th>
                 <td>
                   {c.side} × {c.side}
                 </td>

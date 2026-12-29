@@ -82,8 +82,8 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <h2>Go on</h2>
       <p>
-        <a href="#/conv-tasnet">Conv-TasNet</a> separates voices with the wave alone. <a href="#/lstm">LSTM</a> and{' '}
-        <a href="#/transformer">Transformer</a> explain the two tools used in the middle.
+        <a href="/conv-tasnet/">Conv-TasNet</a> separates voices with the wave alone. <a href="/lstm/">LSTM</a> and{' '}
+        <a href="/transformer/">Transformer</a> explain the two tools used in the middle.
       </p>
       <h2>Sources</h2>
       <Credit

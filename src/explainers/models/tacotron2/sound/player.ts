@@ -117,8 +117,8 @@ const listen = (f: () => void) => {
   listeners.add(f);
   return () => void listeners.delete(f);
 };
-export const usePlaying = () => useSyncExternalStore(listen, () => now);
-export const useVolume = () => useSyncExternalStore(listen, () => volume);
+export const usePlaying = () => useSyncExternalStore(listen, () => now, () => now);
+export const useVolume = () => useSyncExternalStore(listen, () => volume, () => volume);
 /** 0 to 1. */
 export function setVolume(v: number) {
   volume = Math.max(0, Math.min(1, v));

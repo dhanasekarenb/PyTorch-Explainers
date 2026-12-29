@@ -397,8 +397,8 @@ function Article({ m }: { m: Meta }) {
       </p>
       <h2>And today?</h2>
       <p>
-        A GAN makes a picture in one go, which is fast. Many newer picture makers, such as <a href="#/stable-diffusion">Stable Diffusion</a>, remove noise in many
-        steps instead. A <a href="#/vae">VAE</a> trained on the same clothes gives blurrier pictures, but also a map you can walk on.
+        A GAN makes a picture in one go, which is fast. Many newer picture makers, such as <a href="/stable-diffusion/">Stable Diffusion</a>, remove noise in many
+        steps instead. A <a href="/vae/">VAE</a> trained on the same clothes gives blurrier pictures, but also a map you can walk on.
       </p>
       <h2>What is real here</h2>
       <p>

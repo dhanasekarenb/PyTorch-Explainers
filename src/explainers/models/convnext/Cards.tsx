@@ -485,8 +485,8 @@ function Compare(p: StepProps) {
       title="next to its relatives"
       foot={
         <>
-          ConvNeXt splits the work like a Transformer: one step mixes places, the next ones mix maps. The step that mixes places is still a filter with fixed weights, while attention works out its weights anew for every picture. See the <a href="#/resnet">ResNet</a> and{' '}
-          <a href="#/vit">Vision Transformer</a> pages.
+          ConvNeXt splits the work like a Transformer: one step mixes places, the next ones mix maps. The step that mixes places is still a filter with fixed weights, while attention works out its weights anew for every picture. See the <a href="/resnet/">ResNet</a> and{' '}
+          <a href="/vit/">Vision Transformer</a> pages.
         </>
       }
     >

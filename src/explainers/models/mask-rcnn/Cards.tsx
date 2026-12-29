@@ -238,7 +238,7 @@ export function BoxCard({ x, y, model: m, photo, src, thing, next, onClose }: { 
     { value: 2, label: 'Final box', box: thing.box, text: `Moved once more and named: ${m.names[thing.label]}, ${pct(thing.score)}.` },
   ];
   return (
-    <Card x={x} y={y} w={CARD} title={`How ${title(m, thing)} was found`} onClose={onClose} foot={<>This half is Faster R-CNN with a larger backbone. Its explainer shows every sum: <a href="#/faster-rcnn">Faster R-CNN</a>. {next}</>}>
+    <Card x={x} y={y} w={CARD} title={`How ${title(m, thing)} was found`} onClose={onClose} foot={<>This half is Faster R-CNN with a larger backbone. Its explainer shows every sum: <a href="/faster-rcnn/">Faster R-CNN</a>. {next}</>}>
       <div className="fr-row" data-top="">
         <PhotoBoxes src={src} size={size} width={size[0] === size[1] ? 260 : 320} faded label="Anchor, proposal and final box" boxes={steps.map((s) => ({ box: s.box, strong: s.value === step, dash: s.value < step, faint: s.value > step }))} />
         <div className="fr-picks" style={{ flex: 1 }}>

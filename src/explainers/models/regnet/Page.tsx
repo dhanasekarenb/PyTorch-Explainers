@@ -407,8 +407,8 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       </p>
       <h2>What is in a block?</h2>
       <p>
-        A block is close to one of <a href="#/resnext">ResNeXt</a>: a 1×1 layer, a 3×3 layer in groups, another 1×1 layer, and a shortcut. But there is no squeeze in the middle. All
-        three layers have the same width. RegNetY adds a dial for every map, known as squeeze and excitation. You also find it in <a href="#/efficientnet">EfficientNet</a>.
+        A block is close to one of <a href="/resnext/">ResNeXt</a>: a 1×1 layer, a 3×3 layer in groups, another 1×1 layer, and a shortcut. But there is no squeeze in the middle. All
+        three layers have the same width. RegNetY adds a dial for every map, known as squeeze and excitation. You also find it in <a href="/efficientnet/">EfficientNet</a>.
         In this library, RegNetY-400MF with dials scores {own.top1.toFixed(1)}% and RegNetX-400MF without them {twin.top1.toFixed(1)}%, at nearly the same number of multiplications. They also differ in
         shape, so the dials are not the only reason.
       </p>

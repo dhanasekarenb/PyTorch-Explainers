@@ -17,9 +17,9 @@ export function Reading({ model, info }: { model: Pack<LiteMeta>; info: PhotoInf
       <h2>What is SSDlite?</h2>
       <PhotoIntro info={info}>
         <p>
-          SSDlite finds things in a photo and is small enough for a phone. It follows the plan of <a href="#/ssd">SSD</a>: one look, six map sizes and
-          preset boxes. It was presented in 2018, in the same paper as <a href="#/mobilenet-v2">MobileNet V2</a>. The version on this page uses{' '}
-          <a href="#/mobilenet-v3">MobileNet V3</a> to find the patterns.
+          SSDlite finds things in a photo and is small enough for a phone. It follows the plan of <a href="/ssd/">SSD</a>: one look, six map sizes and
+          preset boxes. It was presented in 2018, in the same paper as <a href="/mobilenet-v2/">MobileNet V2</a>. The version on this page uses{' '}
+          <a href="/mobilenet-v3/">MobileNet V3</a> to find the patterns.
         </p>
       </PhotoIntro>
       <h2>One big step or two small ones</h2>

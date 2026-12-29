@@ -354,11 +354,11 @@ function Article({ m }: { m: Meta }) {
       <h2>What is SAM?</h2>
       <p>
         SAM stands for Segment Anything Model. Meta AI published it in 2023. To segment means to cut out a thing exactly along its edge. Older models such as{' '}
-        <a href="#/mask-rcnn">Mask R-CNN</a> cut out only the kinds of things they were trained for. SAM cuts out whatever you point at, but it does not name it.
+        <a href="/mask-rcnn/">Mask R-CNN</a> cut out only the kinds of things they were trained for. SAM cuts out whatever you point at, but it does not name it.
       </p>
       <h2>One big part, one small part</h2>
       <p>
-        The encoder is a <a href="#/vit">Vision Transformer</a> with {whole(c.encoder)} numbers. It runs once per photo. The decoder has {whole(c.decoder)} numbers and runs for
+        The encoder is a <a href="/vit/">Vision Transformer</a> with {whole(c.encoder)} numbers. It runs once per photo. The decoder has {whole(c.decoder)} numbers and runs for
         every point. That is why SAM feels fast: after the first moment, only the small part works.
       </p>
       <h2>Why three masks?</h2>

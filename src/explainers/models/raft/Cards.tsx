@@ -147,7 +147,7 @@ export function BlockCard({ x, y, model, pair, net, stage, frame, row, onClose }
   const { rows, cols, maps } = net.stages[stage];
   const b = BLOCKS[stage];
   return (
-    <Card x={x} y={y} w={560} title={`Encoder ${b.name}, map ${model.meta.stage[stage][row]}, frame ${frame + 1}`} onClose={onClose} foot={<>Each stage has two such blocks. This is the second one, at the strongest cell of the map. The shortcut works as in <a href="#/resnet">ResNet</a>. Stages 2 and 3 halve the width and height.</>}>
+    <Card x={x} y={y} w={560} title={`Encoder ${b.name}, map ${model.meta.stage[stage][row]}, frame ${frame + 1}`} onClose={onClose} foot={<>Each stage has two such blocks. This is the second one, at the strongest cell of the map. The shortcut works as in <a href="/resnet/">ResNet</a>. Stages 2 and 3 halve the width and height.</>}>
       <div className="rf-row">
         <Shown name="Result" note={b.size}>
           <Pick width={234} rows={rows} cols={cols} label="Result of the block">
@@ -406,7 +406,7 @@ export function UpdateCard({ x, y, model, net, place, step, row, onClose, onRow 
   const after = big(net.guessAt(step, place));
   const add: Vec = [after[0] - before[0], after[1] - before[1]];
   return (
-    <Card x={x} y={y} w={640} title={`Update ${step} at one place`} onClose={onClose} foot={<>All numbers are for the chosen place. The gates work as in a <a href="#/gru">GRU</a>, but each one is a 3×3 convolution, so a place also hears its neighbours. Two more 3×3 convolutions turn all 96 memory maps into the change. Every update uses the same weights.</>}>
+    <Card x={x} y={y} w={640} title={`Update ${step} at one place`} onClose={onClose} foot={<>All numbers are for the chosen place. The gates work as in a <a href="/gru/">GRU</a>, but each one is a 3×3 convolution, so a place also hears its neighbours. Two more 3×3 convolutions turn all 96 memory maps into the change. Every update uses the same weights.</>}>
       <ol className="rf-in">
         <li>
           <b>196</b> match scores around the guess

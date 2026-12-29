@@ -52,7 +52,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
       </p>
       <h2>Why it is called inverted</h2>
       <p>
-        A block of <a href="#/resnet">ResNet-50</a> goes wide, thin, wide, and its shortcut joins the wide ends. MobileNet V2 turns this around: thin,
+        A block of <a href="/resnet/">ResNet-50</a> goes wide, thin, wide, and its shortcut joins the wide ends. MobileNet V2 turns this around: thin,
         wide, thin, with the shortcut between the thin ends. So the maps that have to be kept in memory for the shortcut are few. A block has a
         shortcut only if its maps keep their size and their number, which is true for 10 of the 17 blocks.
       </p>

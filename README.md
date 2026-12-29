@@ -18,12 +18,12 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5200. The gallery is at `/`. Each explainer is at `/#/<id>`, for example `/#/resnet`.
+Open http://localhost:5200. The gallery is at `/`. Each explainer is at `/<id>/`, for example `/resnet/`.
 
 | Command | What it does |
 |---|---|
 | `npm run dev` | Starts the site on port 5200 |
-| `npm run build` | Checks the types and builds the site into `dist` |
+| `npm run build` | Checks the types and builds the site into `dist`, with one HTML file for each explainer |
 | `npm run preview` | Shows the built site |
 | `npm run typecheck` | Checks the types only |
 | `npm run check` | Runs every maths check. It needs only Node |
@@ -178,10 +178,11 @@ More: [docs/numbers-and-checks.md](docs/numbers-and-checks.md).
 ## Project structure
 
 ```text
-index.html                    the only page, with the theme script
+index.html                    the frame of every page, with the theme script
 src/explainers/
   catalog.ts                  the list of all explainers
   App.tsx, Gallery.tsx        routing and the start page
+  seo.ts, prerender.tsx       titles, descriptions and the HTML that search engines read
   engine/                     reading the data, and shared maths
   net/                        the full-screen network view, cards and tour
   ui/                         colours, theme and small parts
@@ -190,6 +191,7 @@ public/explainers-data/<id>/  saved values, photos and sounds
 public/explainers-data/covers the gallery pictures
 tools/explainers/             the Python scripts and the cover script
 tools/check-all.mjs           runs every check
+tools/prerender.mjs           the last step of the build: writes the HTML pages
 docs/                         how it all works
 ```
 

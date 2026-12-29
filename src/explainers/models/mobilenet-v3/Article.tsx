@@ -23,7 +23,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
           in two sizes. This page shows the small one.
         </p>
         <p>
-          It keeps the block of <a href="#/mobilenet-v2">MobileNet V2</a>: make many maps, filter each one alone, and make them few again. What is
+          It keeps the block of <a href="/mobilenet-v2/">MobileNet V2</a>: make many maps, filter each one alone, and make them few again. What is
           new is how the parts were chosen. An automatic search that measured speed on phones picked the rough design. A second method then trimmed
           it layer by layer. And the authors changed the slowest parts by hand.
         </p>
@@ -101,7 +101,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
           <tbody>
             {compare.map((c) => (
               <tr key={c.name}>
-                <th scope="row">{c.link ? <a href={`#/${c.link}`}>{c.name}</a> : c.name}</th>
+                <th scope="row">{c.link ? <a href={`/${c.link}/`}>{c.name}</a> : c.name}</th>
                 <td>{(c.params / 1e6).toFixed(1)} million</td>
                 <td>{whole(c.ops * 1000)} million</td>
                 <td>{c.top1.toFixed(1)}%</td>

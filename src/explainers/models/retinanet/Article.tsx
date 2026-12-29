@@ -16,14 +16,14 @@ export function Reading({ model, info }: { model: Pack<RetinaMeta>; info: PhotoI
       <h2>What is RetinaNet?</h2>
       <PhotoIntro info={info}>
         <p>
-          RetinaNet finds things in a photo and draws a box around each one. It was presented in 2017. Like <a href="#/ssd">SSD</a> it takes only one
-          look, while networks such as <a href="#/faster-rcnn">Faster R-CNN</a> first pick promising places and then look again. One-look networks were
+          RetinaNet finds things in a photo and draws a box around each one. It was presented in 2017. Like <a href="/ssd/">SSD</a> it takes only one
+          look, while networks such as <a href="/faster-rcnn/">Faster R-CNN</a> first pick promising places and then look again. One-look networks were
           fast but less exact. RetinaNet showed that a big part of the gap came from training.
         </p>
       </PhotoIntro>
       <h2>A pyramid where every map knows a lot</h2>
       <p>
-        Inside a <a href="#/resnet">ResNet</a>, fine maps come early and know little about what they show. Coarse maps come late and know much more. A
+        Inside a <a href="/resnet/">ResNet</a>, fine maps come early and know little about what they show. Coarse maps come late and know much more. A
         feature pyramid sends the late knowledge back: the coarse map is made twice as big and added to the finer one. Then the finer one is sent on in
         the same way.
       </p>
@@ -84,7 +84,7 @@ export function Reading({ model, info }: { model: Pack<RetinaMeta>; info: PhotoI
       </div>
       <p className="xp-source">
         Published by torchvision with the weights. Box mAP goes from 0 to 100. RetinaNet also reads much bigger pictures than the other two, so not all
-        of the difference comes from the pyramid and the loss. <a href="#/fcos">FCOS</a> goes on from here and drops the preset boxes.
+        of the difference comes from the pyramid and the loss. <a href="/fcos/">FCOS</a> goes on from here and drops the preset boxes.
       </p>
       <h2>What the experiment shows</h2>
       <p>

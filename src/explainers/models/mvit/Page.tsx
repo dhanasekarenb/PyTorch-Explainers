@@ -378,14 +378,14 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
     <>
       <h2>What is MViT?</h2>
       <p>
-        MViT stands for Multiscale Vision Transformer. It names the action in a video. Like the <a href="#/vit">Vision Transformer</a> it cuts the picture into tokens and lets them look at each other. New is that the number of tokens changes on the way.
+        MViT stands for Multiscale Vision Transformer. It names the action in a video. Like the <a href="/vit/">Vision Transformer</a> it cuts the picture into tokens and lets them look at each other. New is that the number of tokens changes on the way.
       </p>
       <p>
         Haoqi Fan and colleagues at Facebook AI Research and UC Berkeley described the first version in “Multiscale Vision Transformers”. This page shows the second version, in its small size, from “MViTv2: Improved Multiscale Vision Transformers for Classification and Detection”.
       </p>
       <h2>Many small, few rich</h2>
       <p>
-        At the start there are 25,088 tokens with 96 numbers each. They know tiny parts of the picture. At the end there are 392 tokens with 768 numbers each. Networks with filters, such as <a href="#/resnet">ResNet</a>, work in this way too: large maps with simple features first, small maps with rich ones last.
+        At the start there are 25,088 tokens with 96 numbers each. They know tiny parts of the picture. At the end there are 392 tokens with 768 numbers each. Networks with filters, such as <a href="/resnet/">ResNet</a>, work in this way too: large maps with simple features first, small maps with rich ones last.
       </p>
       <h2>Pooling inside attention</h2>
       <p>
@@ -407,7 +407,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
           <tbody>
             {compare.map((c) => (
               <tr key={c.name}>
-                <th scope="row">{c.page && c.page !== 'mvit' ? <a href={`#/${c.page}`}>{c.name}</a> : c.name}</th>
+                <th scope="row">{c.page && c.page !== 'mvit' ? <a href={`/${c.page}/`}>{c.name}</a> : c.name}</th>
                 <td>{million(c.params)}</td>
                 <td>{c.ops.toFixed(1)}</td>
                 <td>{c.frames}</td>
@@ -441,7 +441,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
         We did not choose the moments by hand: from each clip we took the {FRAMES} frames in the middle, at {model.meta.rate} frames a second, the speed used to measure this model.
       </p>
       <p>
-        More to explore: <a href="#/swin3d">Video Swin</a> saves work in another way, with small windows. The <a href="#/transformer">Transformer</a> page explains attention with words.
+        More to explore: <a href="/swin3d/">Video Swin</a> saves work in another way, with small windows. The <a href="/transformer/">Transformer</a> page explains attention with words.
       </p>
       <h2>The clips</h2>
       <Credits clips={clips} />

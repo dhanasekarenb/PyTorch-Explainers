@@ -12,7 +12,7 @@ import {
   type ReactNode,
 } from 'react';
 import type { Kind } from '../catalog';
-import { KindTag, colorOf, maxAbs, reducedMotion, useTheme, type Scale } from '../ui';
+import { Footer, KindTag, colorOf, maxAbs, reducedMotion, useTheme, type Scale } from '../ui';
 import './net.css';
 
 /**
@@ -53,6 +53,8 @@ export function NetPage({
   /** Reading below the network. */
   article: ReactNode;
 }) {
+  // Fixed when the code is built, so the hooks below always run in the same order.
+  if (import.meta.env.SSR) return <Reading title={title} tagline={tagline} tour={tour} article={article} />;
   const { dark, toggle } = useTheme();
   const [step, setStep] = useState<number | null>(0);
   const go = (s: number | null) => {
@@ -65,7 +67,7 @@ export function NetPage({
         <h1>{title}</h1>
         <p>{tagline}</p>
         <nav aria-label="Site">
-          <a href="#/">All explainers</a>
+          <a href="/">All explainers</a>
           <button type="button" onClick={toggle}>
             {dark ? 'Light theme' : 'Dark theme'}
           </button>
@@ -80,11 +82,8 @@ export function NetPage({
       {children}
       <article className="nx-article">
         {article}
-        <p className="nx-credit">
-          The design follows <a href="https://poloclub.github.io/cnn-explainer/">CNN Explainer</a> and{' '}
-          <a href="https://poloclub.github.io/transformer-explainer/">Transformer Explainer</a> by the Polo Club of Data Science at Georgia
-          Tech. This page has its own code and its own models.
-        </p>
+        <Credit />
+        <Footer />
       </article>
       {step === null ? (
         <button type="button" className="nx-tour-open" onClick={() => go(0)}>
@@ -120,6 +119,39 @@ export function NetPage({
         </section>
       )}
     </div>
+  );
+}
+
+function Credit() {
+  return (
+    <p className="nx-credit">
+      The design follows <a href="https://poloclub.github.io/cnn-explainer/">CNN Explainer</a> and{' '}
+      <a href="https://poloclub.github.io/transformer-explainer/">Transformer Explainer</a> by the Polo Club of Data Science at Georgia Tech.
+      This page has its own code and its own models.
+    </p>
+  );
+}
+
+/** The words of a page without the network: what the prerender step saves for search engines and for visitors without JavaScript. */
+function Reading({ title, tagline, tour, article }: { title: string; tagline: string; tour: TourStep[]; article: ReactNode }) {
+  return (
+    <>
+      <div className="xp-intro">
+        <h1>{title}</h1>
+        <p className="xp-lead">{tagline}</p>
+      </div>
+      <article className="xp-reading">
+        {article}
+        <h2>The tour, step by step</h2>
+        {tour.map((s) => (
+          <section key={s.title}>
+            <h3>{s.title}</h3>
+            <div>{s.text}</div>
+          </section>
+        ))}
+        <Credit />
+      </article>
+    </>
   );
 }
 

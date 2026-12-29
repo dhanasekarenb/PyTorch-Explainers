@@ -99,7 +99,7 @@ function BlockCard({ at, base, frame, frames, spot, pick, onClose }: Props) {
       <Say>
         {i ? (
           <>
-            Each of these ten layers looks at one frame and mixes its 128 numbers. The result is added to what was there, as in a <a href="#/resnet">ResNet shortcut</a>.
+            Each of these ten layers looks at one frame and mixes its 128 numbers. The result is added to what was there, as in a <a href="/resnet/">ResNet shortcut</a>.
           </>
         ) : (
           'A filter covers a frame and two frames on each side. It mixes all 80 pitch bands into 128 new numbers.'
@@ -222,7 +222,7 @@ function GruCard(p: Props & { k: 1 | 2 }) {
       <UnitPick {...p} />
       <StepPick {...p} />
       <p className="nx-card-foot">
-        More about these gates: <a href="#/gru">GRU explainer</a>.
+        More about these gates: <a href="/gru/">GRU explainer</a>.
       </p>
     </Card>
   );

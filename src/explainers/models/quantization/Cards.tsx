@@ -631,7 +631,7 @@ export function FairCard({ x, y, model, photo, onClose }: { x: number; y: number
       onClose={onClose}
       foot={
         <>
-          Compare inside a box, not across. The two networks have the same design but were trained in different ways, and the right one is used to giving low shares. The <a href="#/mobilenet-v2">MobileNet V2</a> page uses the decimal file on the right.
+          Compare inside a box, not across. The two networks have the same design but were trained in different ways, and the right one is used to giving low shares. The <a href="/mobilenet-v2/">MobileNet V2</a> page uses the decimal file on the right.
         </>
       }
     >

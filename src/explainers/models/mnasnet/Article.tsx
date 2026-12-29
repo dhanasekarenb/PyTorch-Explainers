@@ -21,7 +21,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
           layer. It is who made the design: a program tried out many networks and kept what worked.
         </p>
         <p>
-          The building block comes from <a href="#/mobilenet-v2">MobileNet V2</a>: make many maps, filter each one alone, and make them few again.
+          The building block comes from <a href="/mobilenet-v2/">MobileNet V2</a>: make many maps, filter each one alone, and make them few again.
           The search decided how to use it in each part of the network.
         </p>
       </div>
@@ -74,7 +74,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
       <h2>Which version is this?</h2>
       <p>
         The paper describes several versions. The best known one, A1, has dials in some groups, also called squeeze and excitation or channel attention.
-        Torchvision's version is B1, which has no dials. You can see dials at work in <a href="#/mobilenet-v3">MobileNet V3</a>, whose large version
+        Torchvision's version is B1, which has no dials. You can see dials at work in <a href="/mobilenet-v3/">MobileNet V3</a>, whose large version
         started from this search. This page shows the half-width version of B1, with {(all.weights / 1e6).toFixed(1)} million weights and{' '}
         {whole(all.mults / 1e6)} million multiplications.
       </p>
@@ -104,7 +104,7 @@ export function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; phot
           <tbody>
             {compare.map((c) => (
               <tr key={c.name}>
-                <th scope="row">{c.link ? <a href={`#/${c.link}`}>{c.name}</a> : c.name}</th>
+                <th scope="row">{c.link ? <a href={`/${c.link}/`}>{c.name}</a> : c.name}</th>
                 <td>{(c.params / 1e6).toFixed(1)} million</td>
                 <td>{whole(c.ops * 1000)} million</td>
                 <td>{c.top1.toFixed(1)}%</td>

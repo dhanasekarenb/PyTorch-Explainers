@@ -78,8 +78,8 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <h2>Go on</h2>
       <p>
-        <a href="#/wavernn">WaveRNN</a> takes the picture from here and makes the sound. <a href="#/lstm">LSTM</a> shows the memory cell
-        used four times in this model. <a href="#/transformer">Transformer</a> uses attention without any LSTM.
+        <a href="/wavernn/">WaveRNN</a> takes the picture from here and makes the sound. <a href="/lstm/">LSTM</a> shows the memory cell
+        used four times in this model. <a href="/transformer/">Transformer</a> uses attention without any LSTM.
       </p>
       <h2>Sources</h2>
       <Credit

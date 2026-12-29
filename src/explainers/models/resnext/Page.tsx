@@ -368,7 +368,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       <Intro photo={photo} credit={credit}>
         <p>
           ResNeXt is a network that names what is in a picture. Saining Xie and colleagues presented it in the paper “Aggregated Residual
-          Transformations for Deep Neural Networks”, published in 2017. It keeps the plan of <a href="#/resnet">ResNet</a>, with its blocks and shortcuts,
+          Transformations for Deep Neural Networks”, published in 2017. It keeps the plan of <a href="/resnet/">ResNet</a>, with its blocks and shortcuts,
           and changes one thing: the 3×3 layer in the middle of each block works in groups.
         </p>
         <p>
@@ -387,10 +387,10 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       </p>
       <h2>The same idea in other networks</h2>
       <p>
-        AlexNet, as first published in 2012, used two groups to split its work over two graphics cards. <a href="#/googlenet">GoogLeNet</a> also has
+        AlexNet, as first published in 2012, used two groups to split its work over two graphics cards. <a href="/googlenet/">GoogLeNet</a> also has
         branches side by side, but each kind of branch was designed by hand. In ResNeXt all branches have the same shape. If every map is a group of its own, you get
-        the depthwise filters of <a href="#/mobilenet-v2">MobileNet V2</a>. <a href="#/shufflenet-v2">ShuffleNet</a> mixes groups by swapping maps instead of using a
-        1×1 layer. <a href="#/regnet">RegNet</a> uses grouped blocks too.
+        the depthwise filters of <a href="/mobilenet-v2/">MobileNet V2</a>. <a href="/shufflenet-v2/">ShuffleNet</a> mixes groups by swapping maps instead of using a
+        1×1 layer. <a href="/regnet/">RegNet</a> uses grouped blocks too.
       </p>
       <h2>Can it miss a group?</h2>
       <p>

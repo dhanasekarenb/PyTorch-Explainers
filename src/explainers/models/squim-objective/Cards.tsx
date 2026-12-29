@@ -226,7 +226,7 @@ function StepCard(p: Props) {
       <Pick name="Step" value={k} count={STEPS} onChange={(v) => pick({ step: v })} show={(v) => `${v + 1} of 4`} />
       <Moment {...p} />
       <p className="nx-card-foot">
-        This is channel {m.mainStep + 1} of 256. It is the same channel in all four steps. How an LSTM remembers: <a href="#/lstm">LSTM</a>.
+        This is channel {m.mainStep + 1} of 256. It is the same channel in all four steps. How an LSTM remembers: <a href="/lstm/">LSTM</a>.
       </p>
     </Card>
   );
@@ -266,7 +266,7 @@ function PoolCard(p: Props) {
       <Pick name="Channel" value={spot.channel} count={IN_BRANCH} onChange={(v) => pick({ channel: v })} show={(v) => `${m.pick[`b${b}`][v] + 1}`} />
       <Moment {...p} />
       <p className="nx-card-foot">
-        A share is e to the power of {num(m.alpha[b], 2)} × value, divided by the sum over all moments. The number {num(m.alpha[b], 2)} is learned. More about attention: <a href="#/transformer">Transformer</a>.
+        A share is e to the power of {num(m.alpha[b], 2)} × value, divided by the sum over all moments. The number {num(m.alpha[b], 2)} is learned. More about attention: <a href="/transformer/">Transformer</a>.
       </p>
     </Card>
   );

@@ -486,7 +486,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
         <p>
           EfficientNet is a family of networks that name what is in a picture. Mingxing Tan and Quoc Le presented it in 2019. The goal was to
           get more right answers from fewer weights and less calculation. The smallest one, B0, has {(sizes[0].params / 1e6).toFixed(1)} million
-          weights. <a href="#/resnet">ResNet-50</a> has 25.6 million.
+          weights. <a href="/resnet/">ResNet-50</a> has 25.6 million.
         </p>
         <p>
           The authors did not design B0 by hand. An automatic search tried many networks built from the same kind of block and looked for a good
@@ -495,7 +495,7 @@ function Reading({ model, photo, credit }: { model: Pack<ModelMeta>; photo: Pack
       </div>
       <h2>Where the block comes from</h2>
       <p>
-        The block comes from <a href="#/mobilenet-v2">MobileNet V2</a>. It makes the maps many, gives each map its own small filter, and then makes
+        The block comes from <a href="/mobilenet-v2/">MobileNet V2</a>. It makes the maps many, gives each map its own small filter, and then makes
         them few again. The shortcut joins the narrow ends. This is the opposite of ResNet-50, where the shortcut joins the wide ends. EfficientNet
         adds one step in the middle, the dials, and uses the smooth SiLU curve.
       </p>

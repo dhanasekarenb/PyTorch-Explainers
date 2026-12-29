@@ -81,7 +81,7 @@ export function ResCard({ x, y, m, t, from, onClose }: Base & { t: Tile; from?: 
         {from && (
           <>
             {' '}
-            The bridge comes from this part: {from}. More about bridges: <a href="#/unet">U-Net</a>.
+            The bridge comes from this part: {from}. More about bridges: <a href="/unet/">U-Net</a>.
           </>
         )}
       </p>
@@ -121,7 +121,7 @@ export function AttentionCard({ x, y, m, t, onClose }: Base & { t: Tile }) {
           </p>
           <p className="st-gap">
             The questions come from the picture, {whole(c)} numbers per place. The keys and values come from the text, 768 numbers per piece. This is called cross attention. How
-            softmax works: <a href="#/transformer">Transformer</a>.
+            softmax works: <a href="/transformer/">Transformer</a>.
           </p>
         </>
       ) : (
@@ -185,7 +185,7 @@ export function DecoderCard({ x, y, m, i, onClose }: Base & { i: number }) {
         </tbody>
       </table>
       <p className="st-gap">
-        The decoder runs once, at the very end. It is one half of a <a href="#/vae">VAE</a>. The other half, the encoder, was used in training to make pictures small.
+        The decoder runs once, at the very end. It is one half of a <a href="/vae/">VAE</a>. The other half, the encoder, was used in training to make pictures small.
       </p>
     </Card>
   );
@@ -272,7 +272,7 @@ export function EncoderCard({ x, y, m, onClose }: Base) {
     <Card x={x} y={y} w={580} title="12 layers read the sentence" onClose={onClose} foot={`${NOT_RUN} The text encoder was not trained for Stable Diffusion. It comes from OpenAI’s CLIP and stayed as it was.`}>
       <p>
         Each layer lets every piece read the pieces before it, with {t.heads} heads. At the end each of the 77 pieces has 768 numbers that also tell something about its
-        sentence. More about it: <a href="#/clip">CLIP</a>.
+        sentence. More about it: <a href="/clip/">CLIP</a>.
       </p>
       <table className="un-table st-table">
         <thead>

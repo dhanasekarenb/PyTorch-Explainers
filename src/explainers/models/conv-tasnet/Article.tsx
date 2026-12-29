@@ -89,8 +89,8 @@ export function Article({ meta: m }: { meta: ModelMeta }) {
       </p>
       <h2>Go on</h2>
       <p>
-        <a href="#/hdemucs">Hybrid Demucs</a> separates the instruments of a song. <a href="#/squim-objective">SQUIM</a> guesses how clean a
-        voice is when nobody has the true recording. <a href="#/resnet">ResNet</a> shows the shortcuts inside every block.
+        <a href="/hdemucs/">Hybrid Demucs</a> separates the instruments of a song. <a href="/squim-objective/">SQUIM</a> guesses how clean a
+        voice is when nobody has the true recording. <a href="/resnet/">ResNet</a> shows the shortcuts inside every block.
       </p>
       <h2>Sources</h2>
       <Credit

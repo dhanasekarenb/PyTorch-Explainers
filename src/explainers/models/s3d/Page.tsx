@@ -421,7 +421,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
     <>
       <h2>What is S3D?</h2>
       <p>
-        S3D names what happens in a video. It is built like <a href="#/googlenet">GoogLeNet</a>, the network for photos with four paths side by side. The filters here also look at time.
+        S3D names what happens in a video. It is built like <a href="/googlenet/">GoogLeNet</a>, the network for photos with four paths side by side. The filters here also look at time.
       </p>
       <p>
         Saining Xie and colleagues at Google and the University of California San Diego described it in “Rethinking Spatiotemporal Feature Learning”. The S stands for separable: one filter for space and time is
@@ -432,7 +432,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
         In this network, the filters that look at space and time have {million(split)} weights. With whole filters in their place it would be {million(whole)}. The whole model has {million(params)}, which is few for a video network.
       </p>
       <p>
-        <a href="#/video-resnet">Video ResNet</a> splits its filters too, but uses the saved weights for more maps in the middle. S3D simply stays small.
+        <a href="/video-resnet/">Video ResNet</a> splits its filters too, but uses the saved weights for more maps in the middle. S3D simply stays small.
       </p>
       <h2>Next to other video models</h2>
       <div className="vd-scroll">
@@ -450,7 +450,7 @@ function Reading({ model, clip }: { model: Pack<ModelMeta>; clip: Pack<ClipMeta>
           <tbody>
             {compare.map((c) => (
               <tr key={c.name}>
-                <th scope="row">{c.page === 's3d' ? c.name : <a href={`#/${c.page}`}>{c.name}</a>}</th>
+                <th scope="row">{c.page === 's3d' ? c.name : <a href={`/${c.page}/`}>{c.name}</a>}</th>
                 <td>{million(c.params)}</td>
                 <td>{c.ops.toFixed(1)}</td>
                 <td>

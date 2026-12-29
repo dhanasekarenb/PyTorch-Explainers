@@ -350,8 +350,8 @@ function Article({ m }: { m: Meta }) {
       <h2>Why is it blurry?</h2>
       <p>
         Two numbers cannot hold every fold of a shirt. When the decoder is not sure, the safest answer is the average of what is possible, and an average
-        looks blurry. Real uses keep many more numbers. <a href="#/stable-diffusion">Stable Diffusion</a> uses such an encoder and decoder to work on
-        small hidden pictures. A <a href="#/gan">GAN</a> makes sharper pictures from the same data, but has no encoder.
+        looks blurry. Real uses keep many more numbers. <a href="/stable-diffusion/">Stable Diffusion</a> uses such an encoder and decoder to work on
+        small hidden pictures. A <a href="/gan/">GAN</a> makes sharper pictures from the same data, but has no encoder.
       </p>
       <h2>What is real here</h2>
       <p>

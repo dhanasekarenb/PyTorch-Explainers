@@ -193,7 +193,7 @@ export function LookCard({ x, y, pack, tower, which, layer, onLayer, onClose }: 
       </div>
       <p className="cl-gap">
         {one ? 'Share = e^score ÷ the sum of all. ' : 'Choose one head to see its scores. '}
-        How a score is made, question times key, is on the <a href="#/transformer">Transformer</a> page.
+        How a score is made, question times key, is on the <a href="/transformer/">Transformer</a> page.
       </p>
     </Card>
   );

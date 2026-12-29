@@ -25,7 +25,7 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>How is it different from CTC?</h2>
       <p>
-        <a href="#/wav2vec2">Wav2Vec2</a> and its CTC rule give one answer per step, and no answer knows about the others. Here the predictor
+        <a href="/wav2vec2/">Wav2Vec2</a> and its CTC rule give one answer per step, and no answer knows about the others. Here the predictor
         tells the joiner what was already written. The experiment shows why that matters: without it, the model repeats every word.
       </p>
       <h2>What is real on this page?</h2>
@@ -73,8 +73,8 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>Related explainers</h2>
       <p>
-        The encoder has its own page: <a href="#/emformer">Emformer</a> shows how it hears in short pieces. The predictor is an{' '}
-        <a href="#/lstm">LSTM</a>. <a href="#/wav2vec2">Wav2Vec2</a> uses the CTC rule instead.
+        The encoder has its own page: <a href="/emformer/">Emformer</a> shows how it hears in short pieces. The predictor is an{' '}
+        <a href="/lstm/">LSTM</a>. <a href="/wav2vec2/">Wav2Vec2</a> uses the CTC rule instead.
       </p>
       <h2>Recordings</h2>
       <SpeechCredit cut="We use the first 3.6 seconds." />

@@ -494,7 +494,7 @@ function Reading({ model, credit }: { model: Pack<ModelMeta>; credit: string }) 
         memory from its gates, and the enlarged motion. The other maps, the gates and the guesses were saved from PyTorch.
       </p>
       <p>
-        More to explore: <a href="#/gru">GRU</a> explains the gates, <a href="#/resnet">ResNet</a> the shortcuts in the encoder.
+        More to explore: <a href="/gru/">GRU</a> explains the gates, <a href="/resnet/">ResNet</a> the shortcuts in the encoder.
       </p>
       <p className="xp-source">Photo of the chosen pair: {credit}</p>
     </>

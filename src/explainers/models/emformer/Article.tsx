@@ -56,7 +56,7 @@ export function Article({ meta: m }: { meta: Meta }) {
       <h2>What is real on this page?</h2>
       <p>
         This is the encoder of torchaudio’s <code>EMFORMER_RNNT_BASE_LIBRISPEECH</code>. We ran it in PyTorch {m.torch} and saved the shares of
-        all 8 heads in all {m.layers} layers. Queries and keys are saved for layer {m.open + 1}. The text comes from the <a href="#/rnnt">RNN-T</a>{' '}
+        all 8 heads in all {m.layers} layers. Queries and keys are saved for layer {m.open + 1}. The text comes from the <a href="/rnnt/">RNN-T</a>{' '}
         parts that belong to it, always taking the best answer.
       </p>
       <h2>The experiment</h2>
@@ -77,8 +77,8 @@ export function Article({ meta: m }: { meta: Meta }) {
       </p>
       <h2>Related explainers</h2>
       <p>
-        <a href="#/rnnt">RNN-T</a> shows how the text is written from these numbers. <a href="#/transformer">Transformer</a> explains attention
-        step by step. <a href="#/wav2vec2">Wav2Vec2</a> hears the whole recording at once, and was trained that way.
+        <a href="/rnnt/">RNN-T</a> shows how the text is written from these numbers. <a href="/transformer/">Transformer</a> explains attention
+        step by step. <a href="/wav2vec2/">Wav2Vec2</a> hears the whole recording at once, and was trained that way.
       </p>
       <h2>Recordings</h2>
       <SpeechCredit cut="We use all 7 seconds." />
