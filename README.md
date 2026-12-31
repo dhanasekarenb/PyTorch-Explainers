@@ -2,6 +2,8 @@
 
 **Try it online: [pytorch-explainers.pages.dev](https://pytorch-explainers.pages.dev)**
 
+<a href="https://pytorch-explainers.pages.dev"><img src="docs/demo.gif" alt="Demo: clicking a ResNet filter and block to see their real numbers, then GPT-2 writing a text one piece at a time" width="900"></a>
+
 67 interactive pages that open up neural networks: most of them are models from torchvision and torchaudio or layers from `torch.nn`, and 14 are famous models from elsewhere. Each page draws one network on one screen, and you click a part to see the real numbers behind it.
 
 <img src="public/explainers-data/covers/resnet.jpg" alt="ResNet: a photo of a cup flows from left to right through the layers" width="400"> <img src="public/explainers-data/covers/gpt2.jpg" alt="GPT-2: attention inside one block" width="400">
